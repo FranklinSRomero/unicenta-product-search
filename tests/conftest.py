@@ -61,6 +61,14 @@ def temp_config() -> AppConfig:
 
 
 @pytest.fixture
+def sample_catalog() -> CatalogSnapshot:
+    """CatalogSnapshot con productos de muestra."""
+    from tests.fixtures.sample_products import build_sample_catalog
+
+    return build_sample_catalog(version=1)
+
+
+@pytest.fixture
 def mock_db() -> MagicMock:
     """DatabaseConnection mockeado para pruebas sin base real.
 

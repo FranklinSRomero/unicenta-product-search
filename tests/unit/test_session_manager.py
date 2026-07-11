@@ -68,6 +68,36 @@ class TestCatalogFixtures:
         assert isinstance(empty_catalog.vocabulary, frozenset)
         assert empty_catalog.vocabulary == frozenset()
 
+    def test_token_index_values_are_immutable(self, empty_catalog):
+        """Los valores de token_index deben ser FrozenSet[int] (inmutables)."""
+        for val in empty_catalog.token_index.values():
+            assert isinstance(val, frozenset)
+
+    def test_all_index_values_are_frozenset(self, sample_catalog):
+        """Todos los índices deben tener valores FrozenSet[int]."""
+        catalog = sample_catalog
+        # Verificar todos los índices
+        for name in ("token_index", "category_index", "supplier_index",
+                      "uom_index", "stock_index", "price_ranges"):
+            idx = getattr(catalog, name)
+            assert isinstance(idx, dict)
+            for val in idx.values():
+                assert isinstance(val, frozenset), \
+                    f"{name}.values() debe ser frozenset, got {type(val)}"
+        assert isinstance(catalog.vocabulary, frozenset)
+
+    def test_frozenset_prevents_mutation(self, sample_catalog):
+        """Los frozensets en índices deben rechazar mutación."""
+        catalog = sample_catalog
+        for val in catalog.token_index.values():
+            with pytest.raises(AttributeError):
+                val.add(999)
+            with pytest.raises(AttributeError):
+                val.remove(0)
+            with pytest.raises(AttributeError):
+                val.discard(0)
+            break  # Probar solo el primer valor
+
 
 class TestSearchSession:
     """Tests para SearchSession."""

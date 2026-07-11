@@ -7,6 +7,7 @@ from typing import List, Optional
 from PyQt5.QtCore import QSettings, Qt
 from PyQt5.QtGui import QCloseEvent, QKeySequence
 from PyQt5.QtWidgets import (
+    QAction,
     QApplication,
     QLabel,
     QMainWindow,
@@ -18,6 +19,7 @@ from PyQt5.QtWidgets import (
     QWidget,
 )
 
+from consulta_productos.config.settings import DatabaseConfig
 from consulta_productos.database import DatabaseConnection, ProductRepository
 from consulta_productos.domain.catalog import CatalogSnapshot
 from consulta_productos.domain.product import Product
@@ -35,6 +37,12 @@ from consulta_productos.search import (
 from consulta_productos.search.session_manager import SearchSessionManager
 from consulta_productos.ui.widgets.facet_panel import FacetPanel
 from consulta_productos.ui.widgets.result_view import ResultTableView
+from consulta_productos.ui.dialogs import (
+    AboutDialog,
+    ConnectionDialog,
+    ProductDetailDialog,
+    SettingsDialog,
+)
 from consulta_productos.ui.widgets.search_bar import SearchBar
 
 logger = logging.getLogger(__name__)
@@ -102,6 +110,9 @@ class MainWindow(QMainWindow):
         # Barra de estado
         self._setup_status_bar()
 
+        # Barra de menú
+        self._setup_menu()
+
         # Estado inicial
         self.update_status(0, 0.0)
 
@@ -118,6 +129,46 @@ class MainWindow(QMainWindow):
         QShortcut(QKeySequence("Ctrl+F"), self, self._search_bar.set_focus)
         QShortcut(QKeySequence("Escape"), self, self._search_bar.clear)
         QShortcut(QKeySequence("Ctrl+Q"), self, self.close)
+
+    def _setup_menu(self) -> None:
+        """Configurar barra de menú."""
+        menubar = self.menuBar()
+        if menubar is None:
+            return
+
+        # Menú Configuración
+        config_menu = menubar.addMenu("&Configuración")
+        if config_menu is not None:
+            connection_action = QAction("&Conexión...", self)
+            connection_action.setShortcut(QKeySequence("Ctrl+Shift+C"))
+            connection_action.triggered.connect(self._show_connection_dialog)
+            config_menu.addAction(connection_action)
+
+            preferences_action = QAction("&Preferencias...", self)
+            preferences_action.setShortcut(QKeySequence("Ctrl+,"))
+            preferences_action.triggered.connect(self._show_settings_dialog)
+            config_menu.addAction(preferences_action)
+
+            config_menu.addSeparator()
+
+            exit_action = QAction("&Salir", self)
+            exit_action.setShortcut(QKeySequence("Ctrl+Q"))
+            exit_action.triggered.connect(self._close_app)
+            config_menu.addAction(exit_action)
+
+        # Menú Ayuda
+        help_menu = menubar.addMenu("&Ayuda")
+        if help_menu is not None:
+            about_action = QAction("&Acerca de...", self)
+            about_action.triggered.connect(self._show_about_dialog)
+            help_menu.addAction(about_action)
+
+    @staticmethod
+    def _close_app() -> None:
+        """Cerrar la aplicación."""
+        app = QApplication.instance()
+        if app is not None:
+            app.quit()
 
     def _setup_connections(self) -> None:
         """Conectar señales entre widgets."""
@@ -216,9 +267,55 @@ class MainWindow(QMainWindow):
         self._status_label.setText(f"Error: {error_msg}")
 
     def _on_product_activated(self, product: Product) -> None:
-        """Manejar doble clic en producto."""
+        """Manejar doble clic en producto — mostrar ProductDetailDialog."""
         logger.debug("Producto activado: %s - %s", product.code, product.name)
-        # TODO: Mostrar detalle del producto
+        dialog = ProductDetailDialog(product, parent=self)
+        dialog.exec_()
+
+    # --- Diálogos ---
+
+    def _show_connection_dialog(self) -> None:
+        """Mostrar diálogo de conexión."""
+        from consulta_productos.config.settings import settings
+
+        dialog = ConnectionDialog(settings.database, parent=self)
+        dialog.connection_accepted.connect(self._on_connection_accepted)
+        dialog.exec_()
+
+    def _on_connection_accepted(self, config: DatabaseConfig) -> None:
+        """Manejar conexión aceptada."""
+        from consulta_productos.config.settings import settings
+
+        settings.database = config
+        settings.save()
+        logger.info("Configuración de conexión actualizada")
+        QMessageBox.information(
+            self,
+            "Conexión",
+            "Configuración de conexión guardada.\nReinicie la aplicación para aplicar los cambios.",
+        )
+
+    def _show_settings_dialog(self) -> None:
+        """Mostrar diálogo de preferencias."""
+        from consulta_productos.config.settings import settings
+
+        dialog = SettingsDialog(config=settings, parent=self)
+        if dialog.exec_() == SettingsDialog.DialogCode.Accepted:
+            applied = dialog.get_settings()
+            if applied is not None:
+                from consulta_productos.config.settings import settings as app_settings
+
+                app_settings.max_search_results = applied.max_search_results
+                app_settings.debounce_ms = applied.debounce_ms
+                app_settings.search_workers = applied.search_workers
+                app_settings.visible_columns = applied.visible_columns
+                app_settings.save()
+                logger.info("Configuración actualizada")
+
+    def _show_about_dialog(self) -> None:
+        """Mostrar diálogo Acerca de."""
+        dialog = AboutDialog(parent=self)
+        dialog.exec_()
 
     # --- Estado ---
 

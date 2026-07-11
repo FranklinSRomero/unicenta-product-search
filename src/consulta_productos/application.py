@@ -8,7 +8,8 @@ from typing import Optional
 from PyQt5.QtCore import QCoreApplication, Qt
 from PyQt5.QtWidgets import QApplication
 
-from consulta_productos.config import ensure_dirs, get_resource_path
+from consulta_productos.config import ensure_dirs, get_resource_path, settings
+from consulta_productos.database import DatabaseConnection
 from consulta_productos.logging.setup import setup_logging
 from consulta_productos.ui.main_window import MainWindow
 
@@ -23,7 +24,6 @@ class ConsultaProductosApp:
     def run(self, argv: list[str]) -> int:
         """Ejecutar aplicación."""
         # Configurar high DPI antes de crear QApplication
-        # Los atributos pueden no estar disponibles en todas las versiones de PyQt5
         for attr_name, attr_value in (
             ("AA_EnableHighDpiScaling", 0x00008000),
             ("AA_UseHighDpiPixmaps", 0x00002000),
@@ -40,8 +40,9 @@ class ConsultaProductosApp:
         self._app.setOrganizationName("Frank")
         self._app.setOrganizationDomain("consultaproductos.local")
 
-        # Crear directorios
+        # Crear directorios y cargar configuración
         ensure_dirs()
+        settings.load()
 
         # Configurar logging
         setup_logging()
@@ -51,8 +52,12 @@ class ConsultaProductosApp:
         # Cargar estilos
         self._load_stylesheet()
 
+        # Crear conexión a BD
+        db_config = settings.database
+        conn = DatabaseConnection(db_config)
+
         # Crear ventana principal
-        self._main_window = MainWindow()
+        self._main_window = MainWindow(db_connection=conn)
         self._main_window.show()
 
         logger.info("Ventana principal mostrada")

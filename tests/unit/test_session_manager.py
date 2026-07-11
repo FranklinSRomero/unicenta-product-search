@@ -4,7 +4,6 @@ from __future__ import annotations
 from datetime import datetime
 
 import pytest
-from consulta_productos.domain.catalog import CatalogSnapshot
 from consulta_productos.domain.search_query import (
     FilterState,
     SearchRequest,
@@ -17,14 +16,10 @@ from consulta_productos.search.session_manager import SearchSessionManager
 
 @pytest.fixture
 def empty_catalog():
-    return CatalogSnapshot(
-        version="test-v1",
-        products=[],
-        categories=[],
-        suppliers=[],
-        tokens_by_id={},
-        ids_by_token={},
-    )
+    """CatalogSnapshot vacío construido con CatalogBuilder."""
+    from consulta_productos.domain.catalog import CatalogBuilder
+
+    return CatalogBuilder(version=1).build()
 
 
 @pytest.fixture
@@ -44,6 +39,34 @@ def engine_stub(mocker):
     engine._catalog = mocker.MagicMock()
     engine._catalog.version = 1
     return engine
+
+
+class TestCatalogFixtures:
+    """Tests para fixtures de CatalogSnapshot."""
+
+    def test_empty_catalog_uses_builder(self, empty_catalog):
+        """empty_catalog debe construirse con CatalogBuilder, no manualmente."""
+        from consulta_productos.domain.catalog import CatalogSnapshot
+
+        assert isinstance(empty_catalog, CatalogSnapshot)
+        assert empty_catalog.version == 1
+        assert empty_catalog.count == 0
+        assert empty_catalog.products == ()
+        assert isinstance(empty_catalog.token_index, dict)
+        # Verificar que token_index values son FrozenSet[int]
+        for val in empty_catalog.token_index.values():
+            assert isinstance(val, frozenset)
+
+    def test_empty_catalog_has_all_indexes(self, empty_catalog):
+        """empty_catalog debe tener todos los índices como dicts vacíos."""
+        assert empty_catalog.token_index == {}
+        assert empty_catalog.category_index == {}
+        assert empty_catalog.supplier_index == {}
+        assert empty_catalog.uom_index == {}
+        assert empty_catalog.stock_index == {}
+        assert empty_catalog.price_ranges == {}
+        assert isinstance(empty_catalog.vocabulary, frozenset)
+        assert empty_catalog.vocabulary == frozenset()
 
 
 class TestSearchSession:

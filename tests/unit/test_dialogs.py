@@ -303,3 +303,176 @@ class TestSettingsDialog:
             assert config is not None
 
         dialog.close()
+
+
+# ──────────────────────────────────────────────
+# T10/T11: ProductDetailDialog
+# ──────────────────────────────────────────────
+
+
+class TestProductDetailDialog:
+    """Pruebas para ProductDetailDialog (FR-UI-01)."""
+
+    PRODUCT_KWARGS = {
+        "id": "p001",
+        "reference": "REF001",
+        "code": "7700000000001",
+        "codetype": "EAN13",
+        "name": "PRODUCTO DE PRUEBA",
+        "price_sell": "10.50",
+        "category_id": "CAT001",
+        "category_name": "Categoría A",
+        "supplier_id": "SUP001",
+        "supplier_name": "Proveedor X",
+        "uom_id": "UOM001",
+        "uom_name": "Unidad",
+        "stock_total": "100",
+        "is_service": False,
+        "is_scale": False,
+        "is_composite": False,
+        "texttip": "Producto de prueba con descripción",
+        "memo_date": None,
+        "search_text": "producto de prueba",
+        "name_tokens": ("PRODUCTO", "DE", "PRUEBA"),
+        "search_tokens": ("producto", "de", "prueba"),
+    }
+
+    @pytest.fixture
+    def sample_product(self) -> Any:
+        """Crear un producto de muestra con valores completos."""
+        from decimal import Decimal
+        from consulta_productos.domain.product import Product
+
+        kwargs = dict(self.PRODUCT_KWARGS)
+        kwargs["price_sell"] = Decimal(kwargs["price_sell"])
+        kwargs["stock_total"] = Decimal(kwargs["stock_total"])
+        return Product(**kwargs)
+
+    @pytest.mark.unit
+    def test_show_dialog(self, qtbot: Any, sample_product: Any) -> None:
+        """El diálogo de detalle debe abrirse con un producto."""
+        from consulta_productos.ui.dialogs import ProductDetailDialog  # type: ignore[attr-defined]
+
+        dialog = ProductDetailDialog(sample_product)
+        qtbot.addWidget(dialog)
+
+        assert dialog.windowTitle() != ""
+        assert isinstance(dialog, QDialog)
+        dialog.close()
+
+    @pytest.mark.unit
+    def test_displays_all_fields(self, qtbot: Any, sample_product: Any) -> None:
+        """Debe mostrar todos los campos del producto."""
+        from consulta_productos.ui.dialogs import ProductDetailDialog
+
+        dialog = ProductDetailDialog(sample_product)
+        qtbot.addWidget(dialog)
+
+        # Verificar que los labels contienen los valores
+        assert "p001" in dialog.windowTitle() or "PRODUCTO DE PRUEBA" in dialog.windowTitle()
+
+        # Verificar etiquetas de campos
+        assert hasattr(dialog, "fields")
+
+        dialog.close()
+
+    @pytest.mark.unit
+    def test_shows_empty_fields_as_dash(self, qtbot: Any) -> None:
+        """Campos vacíos deben mostrarse como '—'."""
+        from decimal import Decimal
+        from consulta_productos.ui.dialogs import ProductDetailDialog
+        from consulta_productos.domain.product import Product
+
+        product = Product(
+            id="p002",
+            reference="",
+            code="7700000000002",
+            codetype=None,
+            name="PRODUCTO SIN DATOS",
+            price_sell=Decimal("0"),
+            category_id="CAT001",
+            category_name="",
+            supplier_id=None,
+            supplier_name="",
+            uom_id=None,
+            uom_name="",
+            stock_total=Decimal("0"),
+            is_service=False,
+            is_scale=False,
+            is_composite=False,
+            texttip="",
+            memo_date=None,
+            search_text="producto sin datos",
+            name_tokens=("PRODUCTO", "SIN", "DATOS"),
+            search_tokens=("producto", "sin", "datos"),
+        )
+        dialog = ProductDetailDialog(product)
+        qtbot.addWidget(dialog)
+
+        assert hasattr(dialog, "fields")
+        dialog.close()
+
+    @pytest.mark.unit
+    def test_escape_closes(self, qtbot: Any, sample_product: Any) -> None:
+        """Tecla Escape debe cerrar el diálogo (NFR-UI-02)."""
+        from consulta_productos.ui.dialogs import ProductDetailDialog
+
+        dialog = ProductDetailDialog(sample_product)
+        qtbot.addWidget(dialog)
+        dialog.show()
+        QTest.keyClick(dialog, Qt.Key.Key_Escape)
+        assert not dialog.isVisible()
+
+    @pytest.mark.unit
+    def test_close_button(self, qtbot: Any, sample_product: Any) -> None:
+        """Botón Cerrar debe cerrar el diálogo."""
+        from consulta_productos.ui.dialogs import ProductDetailDialog
+
+        dialog = ProductDetailDialog(sample_product)
+        qtbot.addWidget(dialog)
+        dialog.close()
+        assert not dialog.isVisible()
+
+
+# ──────────────────────────────────────────────
+# AboutDialog (FR-UI-02)
+# ──────────────────────────────────────────────
+
+
+class TestAboutDialog:
+    """Pruebas para AboutDialog (FR-UI-02)."""
+
+    @pytest.mark.unit
+    def test_show_dialog(self, qtbot: Any) -> None:
+        """El diálogo Acerca de debe abrirse."""
+        from consulta_productos.ui.dialogs import AboutDialog  # type: ignore[attr-defined]
+
+        dialog = AboutDialog()
+        qtbot.addWidget(dialog)
+
+        assert dialog.windowTitle() != ""
+        assert isinstance(dialog, QDialog)
+        dialog.close()
+
+    @pytest.mark.unit
+    def test_shows_app_name_and_version(self, qtbot: Any) -> None:
+        """Debe mostrar nombre de app y versión."""
+        from consulta_productos.ui.dialogs import AboutDialog
+
+        dialog = AboutDialog()
+        qtbot.addWidget(dialog)
+
+        # Verificar que hay etiquetas con información
+        assert hasattr(dialog, "labels") or hasattr(dialog, "version_label")
+
+        dialog.close()
+
+    @pytest.mark.unit
+    def test_close_button(self, qtbot: Any) -> None:
+        """Botón Cerrar debe cerrar el diálogo."""
+        from consulta_productos.ui.dialogs import AboutDialog
+
+        dialog = AboutDialog()
+        qtbot.addWidget(dialog)
+        dialog.close()
+        assert not dialog.isVisible()

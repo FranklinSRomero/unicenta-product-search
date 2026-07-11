@@ -5,7 +5,7 @@ description = "Aplicación de escritorio para consulta de productos en MariaDB"
 readme = "README.md"
 requires-python = "==3.8.*"
 dependencies = [
-    "PyQt5==5.15.10",
+    "pyqt5==5.15.10",
     "PyMySQL==1.1.0",
     "rapidfuzz==3.9.1",
     "python-dotenv==1.0.1",
@@ -90,7 +90,7 @@ ignore = [
     "E501", "B008", "C901", "T201", "T203", "PTH123",
     "UP006", "UP007", "UP037", "B904", "SIM105", "SIM108",
 ]
-per-file-ignores = { "tests/**/*" = ["S101", "T201", "T203"] }
+per-file-ignores = { "tests/**/*" = ["S101", "T201", "T203", "ARG001", "ARG002", "ARG005"] }
 
 [tool.ruff.format]
 quote-style = "double"
@@ -108,4 +108,15 @@ exclude-lines = [
     "raise AssertionError",
     "raise NotImplementedError",
     "if __name__ == .__main__.:",
+]
+
+[dependency-groups]
+dev = [
+    "mypy==1.8.0",
+    "pytest>=7.4.4",
+    "pytest-mock>=3.14.1",
+    "pytest-qt>=4.2.0",
+    "ruff>=0.1.14",
+    "types-pymysql>=1.0.10",
+    "types-pyyaml>=6.0.12",
 ]

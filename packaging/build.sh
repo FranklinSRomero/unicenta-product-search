@@ -191,14 +191,14 @@ phase_zip() {
 
     log_info "Fase 4: Comprimiendo onedir..."
 
-    if [ ! -d "$onedir_path" ]; then
-        log_error "Onedir no encontrado: $onedir_path"
-        return 3
-    fi
-
     if [ "$DRY_RUN" = true ]; then
         log_info "[DRY-RUN] zip -r \"$DIST_DIR/$ONEDIR_NAME.zip\" \"$ONEDIR_NAME\""
         return 0
+    fi
+
+    if [ ! -d "$onedir_path" ]; then
+        log_error "Onedir no encontrado: $onedir_path"
+        return 3
     fi
 
     cd "$DIST_DIR"

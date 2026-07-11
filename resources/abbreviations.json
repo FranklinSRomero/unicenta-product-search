@@ -1,0 +1,80 @@
+{
+  "global": {
+    "und": "unidad",
+    "unds": "unidades",
+    "unid": "unidad",
+    "uni": "unidad",
+    "pqte": "paquete",
+    "paqte": "paquete",
+    "pqt": "paquete",
+    "pza": "pieza",
+    "pzas": "piezas",
+    "pcs": "piezas",
+    "hj": "hoja",
+    "hjs": "hojas",
+    "gr": "gramos",
+    "grs": "gramos",
+    "gms": "gramos",
+    "kg": "kilogramos",
+    "ml": "mililitros",
+    "lt": "litros",
+    "lts": "litros",
+    "mm": "milimetros",
+    "cm": "centimetros",
+    "mts": "metros",
+    "pulg": "pulgadas",
+    "caja x": "caja por",
+    "paq x": "paquete por"
+  },
+  "context_sensitive": {
+    "pq": {
+      "possible_expansions": [
+        "pequeno",
+        "paquete"
+      ],
+      "rule": "No expandir sin contexto. Si está junto a cantidad o asterisco, preferir paquete; si modifica tamaño, preferir pequeño."
+    },
+    "med": {
+      "possible_expansions": [
+        "mediano",
+        "mediana"
+      ],
+      "rule": "Resolver por el sustantivo o tratar como raíz 'median'."
+    },
+    "grd": {
+      "possible_expansions": [
+        "grande"
+      ],
+      "rule": "Expansión segura en nombres de producto."
+    },
+    "ref": {
+      "possible_expansions": [
+        "referencia"
+      ],
+      "rule": "Marcador de identificador; asignar peso bajo y proteger el token siguiente."
+    },
+    "p": {
+      "possible_expansions": [
+        "paquete",
+        "precio",
+        "pagina"
+      ],
+      "rule": "No expandir globalmente."
+    },
+    "c": {
+      "possible_expansions": [
+        "caja",
+        "con"
+      ],
+      "rule": "No expandir globalmente."
+    },
+    "m": {
+      "possible_expansions": [
+        "metros",
+        "mediano",
+        "materias"
+      ],
+      "rule": "Resolver solo mediante patrón o contexto."
+    }
+  }
+}

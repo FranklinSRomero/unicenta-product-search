@@ -1,0 +1,386 @@
+{
+  "version": 1,
+  "policy": "Protected brand terms; do not fuzzy-correct unless alias is explicit.",
+  "brands": [
+    {
+      "canonical": "Offi-Esco",
+      "aliases": [
+        "offi-esco",
+        "offiesco",
+        "oe"
+      ],
+      "observed_product_count": 474,
+      "protected": true
+    },
+    {
+      "canonical": "Primavera",
+      "aliases": [
+        "primavera",
+        "primaver"
+      ],
+      "observed_product_count": 243,
+      "protected": true
+    },
+    {
+      "canonical": "Faber-Castell",
+      "aliases": [
+        "faber castell",
+        "faber",
+        "castell",
+        "castel"
+      ],
+      "observed_product_count": 126,
+      "protected": true
+    },
+    {
+      "canonical": "Norma",
+      "aliases": [
+        "norma"
+      ],
+      "observed_product_count": 98,
+      "protected": true
+    },
+    {
+      "canonical": "Pelikan",
+      "aliases": [
+        "pelikan",
+        "pelika"
+      ],
+      "observed_product_count": 98,
+      "protected": true
+    },
+    {
+      "canonical": "Trendy",
+      "aliases": [
+        "trendy"
+      ],
+      "observed_product_count": 83,
+      "protected": true
+    },
+    {
+      "canonical": "Scribe",
+      "aliases": [
+        "scribe",
+        "scrib",
+        "scribre"
+      ],
+      "observed_product_count": 63,
+      "protected": true
+    },
+    {
+      "canonical": "Klip",
+      "aliases": [
+        "klip",
+        "klipp"
+      ],
+      "observed_product_count": 60,
+      "protected": true
+    },
+    {
+      "canonical": "Kilométrico",
+      "aliases": [
+        "kilometrico",
+        "kilom",
+        "kilome"
+      ],
+      "observed_product_count": 54,
+      "protected": true
+    },
+    {
+      "canonical": "Maped",
+      "aliases": [
+        "maped",
+        "mape"
+      ],
+      "observed_product_count": 46,
+      "protected": true
+    },
+    {
+      "canonical": "Unicolor",
+      "aliases": [
+        "unicolor"
+      ],
+      "observed_product_count": 41,
+      "protected": true
+    },
+    {
+      "canonical": "Pointer",
+      "aliases": [
+        "pointer",
+        "poiner"
+      ],
+      "observed_product_count": 37,
+      "protected": true
+    },
+    {
+      "canonical": "Kores",
+      "aliases": [
+        "kores"
+      ],
+      "observed_product_count": 35,
+      "protected": true
+    },
+    {
+      "canonical": "Lukis",
+      "aliases": [
+        "lukis"
+      ],
+      "observed_product_count": 27,
+      "protected": true
+    },
+    {
+      "canonical": "Botero",
+      "aliases": [
+        "botero"
+      ],
+      "observed_product_count": 24,
+      "protected": true
+    },
+    {
+      "canonical": "Triton",
+      "aliases": [
+        "triton"
+      ],
+      "observed_product_count": 23,
+      "protected": true
+    },
+    {
+      "canonical": "BIC",
+      "aliases": [
+        "bic"
+      ],
+      "observed_product_count": 22,
+      "protected": true
+    },
+    {
+      "canonical": "Edding",
+      "aliases": [
+        "edding"
+      ],
+      "observed_product_count": 21,
+      "protected": true
+    },
+    {
+      "canonical": "Kiut",
+      "aliases": [
+        "kiut",
+        "kiutt"
+      ],
+      "observed_product_count": 20,
+      "protected": true
+    },
+    {
+      "canonical": "Sharpie",
+      "aliases": [
+        "sharpie"
+      ],
+      "observed_product_count": 20,
+      "protected": true
+    },
+    {
+      "canonical": "Engol",
+      "aliases": [
+        "engol"
+      ],
+      "observed_product_count": 19,
+      "protected": true
+    },
+    {
+      "canonical": "Q Nota",
+      "aliases": [
+        "q nota"
+      ],
+      "observed_product_count": 19,
+      "protected": true
+    },
+    {
+      "canonical": "Expresarte",
+      "aliases": [
+        "expresarte",
+        "xpresarte"
+      ],
+      "observed_product_count": 18,
+      "protected": true
+    },
+    {
+      "canonical": "Karité",
+      "aliases": [
+        "karite"
+      ],
+      "observed_product_count": 14,
+      "protected": true
+    },
+    {
+      "canonical": "Maxell",
+      "aliases": [
+        "maxell"
+      ],
+      "observed_product_count": 13,
+      "protected": true
+    },
+    {
+      "canonical": "Pilot",
+      "aliases": [
+        "pilot"
+      ],
+      "observed_product_count": 13,
+      "protected": true
+    },
+    {
+      "canonical": "Rumatex",
+      "aliases": [
+        "rumatex"
+      ],
+      "observed_product_count": 10,
+      "protected": true
+    },
+    {
+      "canonical": "Sempertex",
+      "aliases": [
+        "sempertex"
+      ],
+      "observed_product_count": 9,
+      "protected": true
+    },
+    {
+      "canonical": "Jean Book",
+      "aliases": [
+        "jean book"
+      ],
+      "observed_product_count": 8,
+      "protected": true
+    },
+    {
+      "canonical": "Nessan",
+      "aliases": [
+        "nessan"
+      ],
+      "observed_product_count": 8,
+      "protected": true
+    },
+    {
+      "canonical": "Paper Mate",
+      "aliases": [
+        "paper mate"
+      ],
+      "observed_product_count": 8,
+      "protected": true
+    },
+    {
+      "canonical": "Fabrifolder",
+      "aliases": [
+        "fabrifolder"
+      ],
+      "observed_product_count": 7,
+      "protected": true
+    },
+    {
+      "canonical": "Belpapel",
+      "aliases": [
+        "belpapel",
+        "belpa"
+      ],
+      "observed_product_count": 5,
+      "protected": true
+    },
+    {
+      "canonical": "M&G",
+      "aliases": [
+        "m&g",
+        "m/g"
+      ],
+      "observed_product_count": 5,
+      "protected": true
+    },
+    {
+      "canonical": "Rairan",
+      "aliases": [
+        "rairan"
+      ],
+      "observed_product_count": 5,
+      "protected": true
+    },
+    {
+      "canonical": "Romano",
+      "aliases": [
+        "romano"
+      ],
+      "observed_product_count": 4,
+      "protected": true
+    },
+    {
+      "canonical": "Artesco",
+      "aliases": [
+        "artesco"
+      ],
+      "observed_product_count": 3,
+      "protected": true
+    },
+    {
+      "canonical": "Mistic Face",
+      "aliases": [
+        "mistic face"
+      ],
+      "observed_product_count": 3,
+      "protected": true
+    },
+    {
+      "canonical": "Master Touch",
+      "aliases": [
+        "master touch"
+      ],
+      "observed_product_count": 2,
+      "protected": true
+    },
+    {
+      "canonical": "Princó",
+      "aliases": [
+        "princo"
+      ],
+      "observed_product_count": 2,
+      "protected": true
+    },
+    {
+      "canonical": "Tris",
+      "aliases": [
+        "tris",
+        "tr1s"
+      ],
+      "observed_product_count": 2,
+      "protected": true
+    },
+    {
+      "canonical": "Calderón",
+      "aliases": [
+        "calderon"
+      ],
+      "observed_product_count": 1,
+      "protected": true
+    },
+    {
+      "canonical": "Fulton's",
+      "aliases": [
+        "fulton's",
+        "fulton"
+      ],
+      "observed_product_count": 1,
+      "protected": true
+    },
+    {
+      "canonical": "Samsung",
+      "aliases": [
+        "samsung"
+      ],
+      "observed_product_count": 1,
+      "protected": true
+    },
+    {
+      "canonical": "Staedtler",
+      "aliases": [
+        "staedtler"
+      ],
+      "observed_product_count": 1,
+      "protected": true
+    }
+  ]
+}

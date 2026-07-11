@@ -1,0 +1,215 @@
+{
+  "version": 1,
+  "families": [
+    {
+      "id": "escritura",
+      "label": "Escritura",
+      "terms": [
+        "boligrafo",
+        "esfero",
+        "lapicero",
+        "lapiz",
+        "portaminas",
+        "marcador",
+        "micropunta",
+        "plumon",
+        "resaltador",
+        "corrector"
+      ]
+    },
+    {
+      "id": "papel_cuadernos",
+      "label": "Papel y cuadernos",
+      "terms": [
+        "cuaderno",
+        "agenda",
+        "libreta",
+        "block",
+        "bloc",
+        "papel",
+        "cartulina",
+        "cartilla",
+        "cuadernillo",
+        "hoja"
+      ]
+    },
+    {
+      "id": "archivo",
+      "label": "Archivo y organización",
+      "terms": [
+        "carpeta",
+        "archivador",
+        "az",
+        "legajador",
+        "catalogo",
+        "bolsillo catalogo",
+        "planillero",
+        "sobre"
+      ]
+    },
+    {
+      "id": "adhesivos",
+      "label": "Adhesivos",
+      "terms": [
+        "pegante",
+        "adhesivo",
+        "pegamento",
+        "silicona",
+        "cinta",
+        "colbon"
+      ]
+    },
+    {
+      "id": "corte_medicion",
+      "label": "Corte y medición",
+      "terms": [
+        "tijera",
+        "bisturi",
+        "cutter",
+        "regla",
+        "escuadra",
+        "compas",
+        "transportador",
+        "cortador"
+      ]
+    },
+    {
+      "id": "oficina",
+      "label": "Accesorios de oficina",
+      "terms": [
+        "grapadora",
+        "cosedora",
+        "grapa",
+        "gancho cosedora",
+        "perforadora",
+        "sacaganchos",
+        "clip",
+        "chinche"
+      ]
+    },
+    {
+      "id": "arte",
+      "label": "Arte y pintura",
+      "terms": [
+        "acrilico",
+        "acritela",
+        "tempera",
+        "acuarela",
+        "oleo",
+        "pincel",
+        "brocha",
+        "lienzo",
+        "paleta"
+      ]
+    },
+    {
+      "id": "manualidades",
+      "label": "Manualidades y maquetas",
+      "terms": [
+        "foamy",
+        "fomi",
+        "icopor",
+        "balso",
+        "carton",
+        "arcilla",
+        "aserrin",
+        "maqueta",
+        "plastilina",
+        "masa moldeable"
+      ]
+    },
+    {
+      "id": "juguetes",
+      "label": "Juguetes",
+      "terms": [
+        "carro",
+        "muneca",
+        "rompecabezas",
+        "puzzle",
+        "armotodo",
+        "bloques",
+        "peluche",
+        "robot",
+        "piano",
+        "xilofono"
+      ]
+    },
+    {
+      "id": "didacticos",
+      "label": "Didácticos y lectura",
+      "terms": [
+        "abaco",
+        "billete didactico",
+        "cartilla",
+        "cuento",
+        "atlas",
+        "diccionario",
+        "libro",
+        "tabla periodica"
+      ]
+    },
+    {
+      "id": "fiestas_regalos",
+      "label": "Fiestas y regalos",
+      "terms": [
+        "globo",
+        "bomba",
+        "banderin",
+        "vela",
+        "bolsa regalo",
+        "caja regalo",
+        "papel regalo",
+        "moña",
+        "cinta regalo",
+        "tarjeta"
+      ]
+    },
+    {
+      "id": "cabello_accesorios",
+      "label": "Cabello y accesorios",
+      "terms": [
+        "balaca",
+        "diadema",
+        "caiman",
+        "pinza",
+        "bamba",
+        "colero",
+        "moña",
+        "arete",
+        "collar",
+        "pulsera"
+      ]
+    },
+    {
+      "id": "maquillaje",
+      "label": "Maquillaje",
+      "terms": [
+        "brillo labial",
+        "gloss",
+        "rubor",
+        "base",
+        "corrector",
+        "sombra",
+        "delineador",
+        "pestanina",
+        "iluminador",
+        "polvo",
+        "brocha maquillaje"
+      ]
+    },
+    {
+      "id": "tecnologia",
+      "label": "Tecnología y accesorios",
+      "terms": [
+        "memoria usb",
+        "mouse",
+        "teclado",
+        "audifonos",
+        "cable",
+        "cargador",
+        "adaptador",
+        "wifi"
+      ]
+    }
+  ]
+}

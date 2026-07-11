@@ -1,0 +1,5040 @@
+{
+  "version": 1,
+  "policy": "Never activate automatically. Requires review.",
+  "spelling_candidates": [
+    {
+      "observed": "transparentes",
+      "proposed": "transparente",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 19,
+      "confidence": 0.96,
+      "simple_inflection_possible": true,
+      "examples": [
+        "NOTAS ADHESIVAS TRANSPARENTES"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "transformers",
+      "proposed": "transformer",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 8,
+      "confidence": 0.9565,
+      "simple_inflection_possible": true,
+      "examples": [
+        "CUADERNO COSIDO HEEPER 100H TRANSFORMERS CC"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "metalizados",
+      "proposed": "metalizado",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 5,
+      "canonical_frequency": 39,
+      "confidence": 0.9524,
+      "simple_inflection_possible": true,
+      "examples": [
+        "BOUQUET 3 GLOBLOS METALIZADOS",
+        "COLORES OE-141*18 METALIZADOS",
+        "FOAMY 4 CARTAS ESTAMPADO METALIZADOS"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "permanentes",
+      "proposed": "permanente",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 34,
+      "confidence": 0.9524,
+      "simple_inflection_possible": true,
+      "examples": [
+        "MARCADORES PERMANENTES  OE-520 *4"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "expressarte",
+      "proposed": "expresarte",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 15,
+      "confidence": 0.9524,
+      "simple_inflection_possible": false,
+      "examples": [
+        "caja tipo malietin pequeña craf expressarte"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "dinosaurios",
+      "proposed": "dinosaurio",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 12,
+      "confidence": 0.9524,
+      "simple_inflection_possible": true,
+      "examples": [
+        "mega dinosaurios colorear"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "matematica",
+      "proposed": "matematicas",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 2,
+      "canonical_frequency": 8,
+      "confidence": 0.9524,
+      "simple_inflection_possible": true,
+      "examples": [
+        "CAJA MATEMATICA PELIKAN",
+        "LOTERIA 6 CARTONES C/CD MATEMATICA"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "transforme",
+      "proposed": "transformer",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 8,
+      "confidence": 0.9524,
+      "simple_inflection_possible": false,
+      "examples": [
+        "ROBOT TRANSFORME TANQUE MILIT"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "boligrafos",
+      "proposed": "boligrafo",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 2,
+      "canonical_frequency": 261,
+      "confidence": 0.9474,
+      "simple_inflection_possible": true,
+      "examples": [
+        "BOLIGRAFOS  PRIMAVERA PERSONAJES",
+        "BOLIGRAFOS DIAMANTES SURTI"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "economicos",
+      "proposed": "economico",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 55,
+      "confidence": 0.9474,
+      "simple_inflection_possible": true,
+      "examples": [
+        "ANIMALES ECONOMICOS"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "portamina",
+      "proposed": "portaminas",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 34,
+      "confidence": 0.9474,
+      "simple_inflection_possible": true,
+      "examples": [
+        "PORTAMINA FABER CASTELL 0.7 POLY TRIANGULAR"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "iluminado",
+      "proposed": "iluminador",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 21,
+      "confidence": 0.9474,
+      "simple_inflection_possible": false,
+      "examples": [
+        "TECLADO MULTIMEDIA JYR RETRO ILUMINADO  MBLANCO"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "didacticos",
+      "proposed": "didactico",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 2,
+      "canonical_frequency": 16,
+      "confidence": 0.9474,
+      "simple_inflection_possible": true,
+      "examples": [
+        "MULTIJUEGOS  DIDACTICOS",
+        "SELLOS DIDACTICOS MUÑEQUITOS"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "cumplenos",
+      "proposed": "cumpleanos",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 15,
+      "confidence": 0.9474,
+      "simple_inflection_possible": false,
+      "examples": [
+        "FESTON FELIZ CUMPLEÑOS"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "geniosito",
+      "proposed": "geniositos",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 2,
+      "canonical_frequency": 14,
+      "confidence": 0.9474,
+      "simple_inflection_possible": true,
+      "examples": [
+        "COLOR GENIOSITO UNIPUNTA",
+        "CUADERNO ARGOLLADO GENIOSITO  105 /80"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "legajador",
+      "proposed": "legajadora",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 5,
+      "canonical_frequency": 12,
+      "confidence": 0.9474,
+      "simple_inflection_possible": true,
+      "examples": [
+        "CARPETA LEGAJADOR OFICIO KLIP",
+        "GANCHO LEGAJADOR  CAJA *20",
+        "GANCHO LEGAJADOR INSTITUCIONAL TRITON*1"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "cuadernos",
+      "proposed": "cuaderno",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 2,
+      "canonical_frequency": 452,
+      "confidence": 0.9412,
+      "simple_inflection_possible": true,
+      "examples": [
+        "ROTULO MARCAR CUADERNOS",
+        "ROTULOS CUADERNOS"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "marcadors",
+      "proposed": "marcador",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 212,
+      "confidence": 0.9412,
+      "simple_inflection_possible": true,
+      "examples": [
+        "paquete de marcadors pastel pelikan"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "repuestos",
+      "proposed": "repuesto",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 45,
+      "confidence": 0.9412,
+      "simple_inflection_possible": true,
+      "examples": [
+        "Perfilador Facial Con Repuestos REF PFT1779"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "respuesto",
+      "proposed": "repuesto",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 45,
+      "confidence": 0.9412,
+      "simple_inflection_possible": false,
+      "examples": [
+        "HOJA DE RESPUESTO 105"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "metalicos",
+      "proposed": "metalico",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 3,
+      "canonical_frequency": 34,
+      "confidence": 0.9412,
+      "simple_inflection_possible": true,
+      "examples": [
+        "CHINCHES METALICOS TRITON",
+        "CHINCHES METALICOS TRITON",
+        "CHINCHES METALICOS TRITON NARANJA"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "unicoolor",
+      "proposed": "unicolor",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 2,
+      "canonical_frequency": 33,
+      "confidence": 0.9412,
+      "simple_inflection_possible": false,
+      "examples": [
+        "PINCEL PLANO  UNICOOLOR NEGRO DEL 1 AL 6",
+        "PINCEL PLANO  UNICOOLOR NEGRO DEL 7 AL 12"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "adhesivos",
+      "proposed": "adhesivo",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 32,
+      "confidence": 0.9412,
+      "simple_inflection_possible": true,
+      "examples": [
+        "BANDERINES ADHESIVOS  PRIMEERA  STITSCH"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "cartillas",
+      "proposed": "cartilla",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 27,
+      "confidence": 0.9412,
+      "simple_inflection_possible": true,
+      "examples": [
+        "CARTILLAS DE TRABAJO MULTIPLICAR"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "plasticas",
+      "proposed": "plastica",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 27,
+      "confidence": 0.9412,
+      "simple_inflection_possible": true,
+      "examples": [
+        "SET DE ESPATULAS PLASTICAS"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "sencillos",
+      "proposed": "sencillo",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 24,
+      "confidence": 0.9412,
+      "simple_inflection_possible": true,
+      "examples": [
+        "CUENTOS SENCILLOS"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "escuadras",
+      "proposed": "escuadra",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 23,
+      "confidence": 0.9412,
+      "simple_inflection_possible": true,
+      "examples": [
+        "JUEGO DE ESCUADRAS*2 MODISTERIA PLASTICA"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "trensitos",
+      "proposed": "trensito",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 21,
+      "confidence": 0.9412,
+      "simple_inflection_possible": true,
+      "examples": [
+        "CREYONES JUMBO TRENSITOS *6"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "factuero",
+      "proposed": "facturero",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 18,
+      "confidence": 0.9412,
+      "simple_inflection_possible": false,
+      "examples": [
+        "FACTUERO  AUTOCOPIANTE 1/64"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "segurida",
+      "proposed": "seguridad",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 17,
+      "confidence": 0.9412,
+      "simple_inflection_possible": false,
+      "examples": [
+        "KIT SEGURIDA BOLSA PLASTICA"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "acriltela",
+      "proposed": "acritela",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 15,
+      "confidence": 0.9412,
+      "simple_inflection_possible": false,
+      "examples": [
+        "acriltela roseta color naranja"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "acuarelas",
+      "proposed": "acuarela",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 14,
+      "confidence": 0.9412,
+      "simple_inflection_possible": true,
+      "examples": [
+        "ACUARELAS AH ROYAL"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "maracado",
+      "proposed": "maracador",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 12,
+      "confidence": 0.9412,
+      "simple_inflection_possible": false,
+      "examples": [
+        "MARACADO 418 PELIKAN P600 MORADO X UND"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "adhesiva",
+      "proposed": "adhesivas",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 5,
+      "canonical_frequency": 9,
+      "confidence": 0.9412,
+      "simple_inflection_possible": true,
+      "examples": [
+        "CINTA  ADHESIVA 24*40 1\\\" OFIESCO TRANSPARENTE",
+        "CINTA HOLOGRAMICA ADHESIVA",
+        "NOTAS ADHESIVA  TRASLUCIDA *50 XINGLE"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "psencilla",
+      "proposed": "sencilla",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 8,
+      "confidence": 0.9412,
+      "simple_inflection_possible": false,
+      "examples": [
+        "COLOR MAGICOLOR PSENCILLA*6 NEON"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "marcado",
+      "proposed": "marcador",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 2,
+      "canonical_frequency": 212,
+      "confidence": 0.9333,
+      "simple_inflection_possible": false,
+      "examples": [
+        "MARCADO 420 PELIKAN AZUL",
+        "MARCADO 420 PELIKAN AZUL X UND"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "colorers",
+      "proposed": "colores",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 136,
+      "confidence": 0.9333,
+      "simple_inflection_possible": false,
+      "examples": [
+        "caja lapiz maped colorers pastel"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "pequenos",
+      "proposed": "pequeno",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 3,
+      "canonical_frequency": 100,
+      "confidence": 0.9333,
+      "simple_inflection_possible": true,
+      "examples": [
+        "ESPEJOS PEQUEÑOS ECONO",
+        "PINES PEQUEÑOS DIFERENTES  MOTIVOS",
+        "POMOS POR 5 PEQUEÑOS"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "pequenas",
+      "proposed": "pequena",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 3,
+      "canonical_frequency": 91,
+      "confidence": 0.9333,
+      "simple_inflection_possible": true,
+      "examples": [
+        "MANDALAS  PEQUEÑAS",
+        "plumas pequeñas de colores*20",
+        "sombras pequeñas /2299/8998/5522"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "carpetas",
+      "proposed": "carpeta",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 85,
+      "confidence": 0.9333,
+      "simple_inflection_possible": true,
+      "examples": [
+        "MALETIN CARPETAS OE825"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "materas",
+      "proposed": "materias",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 42,
+      "confidence": 0.9333,
+      "simple_inflection_possible": false,
+      "examples": [
+        "MATERAS FINAS"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "materia",
+      "proposed": "materias",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 42,
+      "confidence": 0.9333,
+      "simple_inflection_possible": true,
+      "examples": [
+        "agenda 7 materia crazy design"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "platica",
+      "proposed": "plastica",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 27,
+      "confidence": 0.9333,
+      "simple_inflection_possible": false,
+      "examples": [
+        "paleta platica redonda 27038"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "peluches",
+      "proposed": "peluche",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 4,
+      "canonical_frequency": 25,
+      "confidence": 0.9333,
+      "simple_inflection_possible": true,
+      "examples": [
+        "CARPETA ESCOLAR PELUCHES",
+        "CUADERNO COCIDO PELUCHES  RAYADO",
+        "CUADERNO COSIDO 102-2 M/MEDIA NORMA 2019 P30 PELUCHES"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "sencill",
+      "proposed": "sencillo",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 24,
+      "confidence": 0.9333,
+      "simple_inflection_possible": false,
+      "examples": [
+        "COLOR SCRIBE SENCILL*13+2 P48 CAJA X15"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "liquidas",
+      "proposed": "liquida",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 22,
+      "confidence": 0.9333,
+      "simple_inflection_possible": true,
+      "examples": [
+        "Sombras Liquidas Space Cosmic REF SSC1799"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "imagene",
+      "proposed": "imagenes",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 17,
+      "confidence": 0.9333,
+      "simple_inflection_possible": true,
+      "examples": [
+        "CUA. COSIDO 50-2 IMAGENE P*144 1078"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "malietin",
+      "proposed": "maletin",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 14,
+      "confidence": 0.9333,
+      "simple_inflection_possible": false,
+      "examples": [
+        "caja tipo malietin pequeña craf expressarte"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "espanola",
+      "proposed": "espanol",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 12,
+      "confidence": 0.9333,
+      "simple_inflection_possible": true,
+      "examples": [
+        "naipe baraja española econo"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "manilla",
+      "proposed": "manillas",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 12,
+      "confidence": 0.9333,
+      "simple_inflection_possible": true,
+      "examples": [
+        "SET COLLAR  Y MANILLA NIÑA"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "clasico",
+      "proposed": "clasicos",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 11,
+      "confidence": 0.9333,
+      "simple_inflection_possible": true,
+      "examples": [
+        "MOUSE USB JYR MOJR-034 NEGRO CLASICO"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "pestanas",
+      "proposed": "pestana",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 4,
+      "canonical_frequency": 11,
+      "confidence": 0.9333,
+      "simple_inflection_possible": true,
+      "examples": [
+        "PEGANTE PESTAÑAS PEQUEÑO",
+        "PERFILADOR DE CEJAS Y SEPARADOR DE PESTAÑAS  PF20",
+        "PESTAÑAS ENGOL"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "pulgadas",
+      "proposed": "pulgada",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 11,
+      "confidence": 0.9333,
+      "simple_inflection_possible": true,
+      "examples": [
+        "PASTA CATALOGO 2.5 PULGADAS"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "chinche",
+      "proposed": "chinches",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 3,
+      "canonical_frequency": 10,
+      "confidence": 0.9333,
+      "simple_inflection_possible": true,
+      "examples": [
+        "CHINCHE METALICO NEGRO",
+        "CHINCHE PLASTICO  AMARILLO",
+        "CHINCHE PLASTICO * 50 CAJA"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "loterias",
+      "proposed": "loteria",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 10,
+      "confidence": 0.9333,
+      "simple_inflection_possible": true,
+      "examples": [
+        "LOTERIAS  TABLAS Y VOCALES 6 X45"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "tarjetas",
+      "proposed": "tarjeta",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 4,
+      "canonical_frequency": 10,
+      "confidence": 0.9333,
+      "simple_inflection_possible": true,
+      "examples": [
+        "JUEGO LECTOR TARJETAS",
+        "TARJETAS DE INVITACION",
+        "TARJETAS NAVIDEÑAS"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "billetes",
+      "proposed": "billete",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 3,
+      "canonical_frequency": 9,
+      "confidence": 0.9333,
+      "simple_inflection_possible": true,
+      "examples": [
+        "BILLETES DIDCATICO PAQUETE mediano",
+        "MARCADOR BILLETES PELIKAN",
+        "PAQUETE BILLETES SURTIDO GRANDE"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "recorte",
+      "proposed": "recortes",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 2,
+      "canonical_frequency": 8,
+      "confidence": 0.9333,
+      "simple_inflection_possible": true,
+      "examples": [
+        "cheito recorte avanzado",
+        "recorte y pega con pachito"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "grandes",
+      "proposed": "grande",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 191,
+      "confidence": 0.9231,
+      "simple_inflection_possible": true,
+      "examples": [
+        "pincel abanico  grandes"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "colore",
+      "proposed": "colores",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 136,
+      "confidence": 0.9231,
+      "simple_inflection_possible": true,
+      "examples": [
+        "colore pastel  pelikan *12"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "colors",
+      "proposed": "colores",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 136,
+      "confidence": 0.9231,
+      "simple_inflection_possible": true,
+      "examples": [
+        "Lápiz De Cejas Bowie Wowie La Colors Warm Brown Ref CBG404"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "paquet",
+      "proposed": "paquete",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 2,
+      "canonical_frequency": 132,
+      "confidence": 0.9231,
+      "simple_inflection_possible": true,
+      "examples": [
+        "CARTULINA 1/8 PAQUET*10 BRISTOL P150/200 SURTIDO",
+        "CARTULINA 1/8 PAQUET*10 BRISTOL P150/200 SURTIDO"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "pquete",
+      "proposed": "paquete",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 2,
+      "canonical_frequency": 132,
+      "confidence": 0.9231,
+      "simple_inflection_possible": false,
+      "examples": [
+        "AGUJA  DE MANO N2 Y N3 COCER PQUETE POR 20",
+        "CHAQUIRA CABELLO PQUETE *20"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "pequen",
+      "proposed": "pequeno",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 100,
+      "confidence": 0.9231,
+      "simple_inflection_possible": false,
+      "examples": [
+        "PERFORADORA OE-342 2H PEQUEÑ TRANSLU"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "pequno",
+      "proposed": "pequeno",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 2,
+      "canonical_frequency": 100,
+      "confidence": 0.9231,
+      "simple_inflection_possible": false,
+      "examples": [
+        "AVIONETA MAQUIETA  PLASTICO PEQUÑO",
+        "TELARAÑA PAQUETE PEQUÑO"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "pequna",
+      "proposed": "pequena",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 91,
+      "confidence": 0.9231,
+      "simple_inflection_possible": false,
+      "examples": [
+        "caja regalo pequña brillante ref 545"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "mblanco",
+      "proposed": "blanco",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 89,
+      "confidence": 0.9231,
+      "simple_inflection_possible": false,
+      "examples": [
+        "TECLADO MULTIMEDIA JYR RETRO ILUMINADO  MBLANCO"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "pastels",
+      "proposed": "pastel",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 75,
+      "confidence": 0.9231,
+      "simple_inflection_possible": true,
+      "examples": [
+        "tiza chalk pastels x12"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "munecas",
+      "proposed": "muneca",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 2,
+      "canonical_frequency": 71,
+      "confidence": 0.9231,
+      "simple_inflection_possible": true,
+      "examples": [
+        "CUADERNO NORMA LA CASA DE MUÑECAS",
+        "MUÑECAS XMY8175 SONIDO ACCESORIOS"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "coleros",
+      "proposed": "colero",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 2,
+      "canonical_frequency": 53,
+      "confidence": 0.9231,
+      "simple_inflection_possible": true,
+      "examples": [
+        "COLEROS  PAR",
+        "COLEROS *4 DIJE"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "escribe",
+      "proposed": "scribe",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 4,
+      "canonical_frequency": 52,
+      "confidence": 0.9231,
+      "simple_inflection_possible": false,
+      "examples": [
+        "Leito Escribe",
+        "NACHO ESCRIBE A",
+        "beto lee y escribe"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "scribre",
+      "proposed": "scribe",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 52,
+      "confidence": 0.9231,
+      "simple_inflection_possible": false,
+      "examples": [
+        "CUADERNO MASTER SCRIBRE 100"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "ganchos",
+      "proposed": "gancho",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 3,
+      "canonical_frequency": 47,
+      "confidence": 0.9231,
+      "simple_inflection_possible": true,
+      "examples": [
+        "SACA GANCHOS TIPO PINZA OE-358",
+        "CAJA GANCHOS maroposa POR 50",
+        "TIRA GANCHOS COSEDORA* UNIDAD"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "brillos",
+      "proposed": "brillo",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 2,
+      "canonical_frequency": 44,
+      "confidence": 0.9231,
+      "simple_inflection_possible": true,
+      "examples": [
+        "Brillos De Los Recuerdos Intensamente Ref Dy2099",
+        "cartiluna estampada con brillos primavera"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "medina",
+      "proposed": "mediana",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 44,
+      "confidence": 0.9231,
+      "simple_inflection_possible": false,
+      "examples": [
+        "TIJERAS OE 230  OFICINA 8.5  MEDINA P144"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "pliegos",
+      "proposed": "pliego",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 43,
+      "confidence": 0.9231,
+      "simple_inflection_possible": true,
+      "examples": [
+        "PERGAMINO PLIEGOS"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "argoll",
+      "proposed": "argolla",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 39,
+      "confidence": 0.9231,
+      "simple_inflection_possible": true,
+      "examples": [
+        "CUADENO NORMA IMAG PEQUE ARGOLL 100 H CUADRI"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "capucho",
+      "proposed": "caucho",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 35,
+      "confidence": 0.9231,
+      "simple_inflection_possible": false,
+      "examples": [
+        "CAPUCHO PARA FLORES"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "cauchos",
+      "proposed": "caucho",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 3,
+      "canonical_frequency": 35,
+      "confidence": 0.9231,
+      "simple_inflection_possible": true,
+      "examples": [
+        "CARTUCHERA CAUCHOS SILICONA  JCS210-1",
+        "PAQUETE DE CAUCHOS  SURTIDO CABELLO PEQUEÑO",
+        "TARRO CAUCHOS GRUESOS"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "tijeras",
+      "proposed": "tijera",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 4,
+      "canonical_frequency": 33,
+      "confidence": 0.9231,
+      "simple_inflection_possible": true,
+      "examples": [
+        "TIJERAS  OFICINA 5",
+        "TIJERAS DE DISEÑO",
+        "TIJERAS OE 230  OFICINA 8.5  MEDINA P144"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "cuadro",
+      "proposed": "cuadros",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 5,
+      "canonical_frequency": 32,
+      "confidence": 0.9231,
+      "simple_inflection_possible": true,
+      "examples": [
+        "AGENDA CUADRO IMANTA PU-020 MARIPOSA MARIPOSA",
+        "CUADERNILLO PRIMAVERA CUADRO 1532",
+        "CUADRO DE DIAMANTES 20*20"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "compass",
+      "proposed": "compas",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 29,
+      "confidence": 0.9231,
+      "simple_inflection_possible": true,
+      "examples": [
+        "BRUJULA  AR3072 COMPASS"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "magicos",
+      "proposed": "magico",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 2,
+      "canonical_frequency": 28,
+      "confidence": 0.9231,
+      "simple_inflection_possible": true,
+      "examples": [
+        "CUBO RUBIK BLOQUES MAGICOS  3*3",
+        "MARCADORES MAGICOS KIUT"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "cuento",
+      "proposed": "cuentos",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 3,
+      "canonical_frequency": 25,
+      "confidence": 0.9231,
+      "simple_inflection_possible": true,
+      "examples": [
+        "CARTILLA CUENTO  PARA COLOREAR",
+        "CUENTOS MI PRIMER CUENTO",
+        "ENCAJABLE PARTES DEL CUENTO"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "tabler",
+      "proposed": "tablero",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 25,
+      "confidence": 0.9231,
+      "simple_inflection_possible": false,
+      "examples": [
+        "BORRADOR TABLER  / BOHO/YD.T FOMY"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "sticker",
+      "proposed": "stiker",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 5,
+      "canonical_frequency": 24,
+      "confidence": 0.9231,
+      "simple_inflection_possible": false,
+      "examples": [
+        "Caja grande en crudo con sticker",
+        "Caja madera sticker pequeña",
+        "Caja mediana en crudo con sticker"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "stikers",
+      "proposed": "stiker",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 24,
+      "confidence": 0.9231,
+      "simple_inflection_possible": true,
+      "examples": [
+        "STIKERS PARA UÑAS"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "laminas",
+      "proposed": "lamina",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 22,
+      "confidence": 0.9231,
+      "simple_inflection_possible": true,
+      "examples": [
+        "LAMINAS EDUCATIVAS"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "paletas",
+      "proposed": "paleta",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 19,
+      "confidence": 0.9231,
+      "simple_inflection_possible": true,
+      "examples": [
+        "PALO DE PALETAS DE COLORES  JUMBO"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "doctora",
+      "proposed": "doctor",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 3,
+      "canonical_frequency": 16,
+      "confidence": 0.9231,
+      "simple_inflection_possible": true,
+      "examples": [
+        "DOCTOR KIT DISPLAY DOCTORA",
+        "SET DOCTORA",
+        "SET DOCTORA"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "sonidos",
+      "proposed": "sonido",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 2,
+      "canonical_frequency": 16,
+      "confidence": 0.9231,
+      "simple_inflection_possible": true,
+      "examples": [
+        "BEBE CON SONIDOS Y MASCOTA",
+        "caja registradora pq con sonidos"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "rotulos",
+      "proposed": "rotulo",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 3,
+      "canonical_frequency": 15,
+      "confidence": 0.9231,
+      "simple_inflection_possible": true,
+      "examples": [
+        "ROTULOS CUADERNOS",
+        "ROTULOS PAQUETE",
+        "ROTULOS REFUERZO"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "diseno",
+      "proposed": "disenos",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 4,
+      "canonical_frequency": 14,
+      "confidence": 0.9231,
+      "simple_inflection_possible": true,
+      "examples": [
+        "LAPIZ PELIKAN JUMBO DISEÑO",
+        "LAPIZ PELIKAN JUMBO DISEÑO CAJA",
+        "ORGANIZADOR BLANCO DISEÑO"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "espejos",
+      "proposed": "espejo",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 14,
+      "confidence": 0.9231,
+      "simple_inflection_possible": true,
+      "examples": [
+        "ESPEJOS PEQUEÑOS ECONO"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "figura",
+      "proposed": "figuras",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 2,
+      "canonical_frequency": 14,
+      "confidence": 0.9231,
+      "simple_inflection_possible": true,
+      "examples": [
+        "BORRADOR FIGURA GUITARRA",
+        "CAUCHO CABELLO TARRO FIGURA"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "temper",
+      "proposed": "tempera",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 14,
+      "confidence": 0.9231,
+      "simple_inflection_possible": true,
+      "examples": [
+        "TEMPER PAYASITO 28G"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "bloque",
+      "proposed": "bloques",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 4,
+      "canonical_frequency": 12,
+      "confidence": 0.9231,
+      "simple_inflection_possible": true,
+      "examples": [
+        "BLOQUE  PAQUETE GRANDE * 100",
+        "BLOQUE LOGICOS DE MADERA",
+        "BLOQUE PAQUETE*50"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "bicolr",
+      "proposed": "bicolor",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 11,
+      "confidence": 0.9231,
+      "simple_inflection_possible": false,
+      "examples": [
+        "PLUMON OE 086 BICOLR JUMBO"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "gruesos",
+      "proposed": "grueso",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 2,
+      "canonical_frequency": 11,
+      "confidence": 0.9231,
+      "simple_inflection_possible": true,
+      "examples": [
+        "CARTON PRENSADO 3 MM GRUESOS * PLIEGO",
+        "TARRO CAUCHOS GRUESOS"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "caritas",
+      "proposed": "cartas",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 3,
+      "canonical_frequency": 10,
+      "confidence": 0.9231,
+      "simple_inflection_possible": false,
+      "examples": [
+        "BORRADOR  CARITAS *4",
+        "CAIMAN CARITAS",
+        "tajalapiz 1h/2915 caritas"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "carrros",
+      "proposed": "carros",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 10,
+      "confidence": 0.9231,
+      "simple_inflection_possible": false,
+      "examples": [
+        "SET CARRROS MELTACAR"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "lotera",
+      "proposed": "loteria",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 2,
+      "canonical_frequency": 10,
+      "confidence": 0.9231,
+      "simple_inflection_possible": false,
+      "examples": [
+        "PINZA LOTERA 51MM X 12 UNIT",
+        "PINZA LOTERA COLOR 25MM"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "transporatdor",
+      "proposed": "transportador",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 10,
+      "confidence": 0.9231,
+      "simple_inflection_possible": false,
+      "examples": [
+        "TRANSPORATDOR 18 C BRAZO"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "broches",
+      "proposed": "broche",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 9,
+      "confidence": 0.9231,
+      "simple_inflection_possible": true,
+      "examples": [
+        "AGENDA PERSONAJES CON BROCHES"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "fiestas",
+      "proposed": "fiesta",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 9,
+      "confidence": 0.9231,
+      "simple_inflection_possible": true,
+      "examples": [
+        "BOMBA TODO FIESTAS FELIZ CUMPLE"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "rompecabrzas",
+      "proposed": "rompecabezas",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 34,
+      "confidence": 0.9167,
+      "simple_inflection_possible": false,
+      "examples": [
+        "ROMPECABRZAS 3D  MOTO"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "transparentr",
+      "proposed": "transparente",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 19,
+      "confidence": 0.9167,
+      "simple_inflection_possible": false,
+      "examples": [
+        "cinta transparentr de 1/2 pulgada dispensador 12*40 celux"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "portaretarto",
+      "proposed": "portaretrato",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 14,
+      "confidence": 0.9167,
+      "simple_inflection_possible": false,
+      "examples": [
+        "PORTARETARTO YL234-1 10*15"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "cuadriculada",
+      "proposed": "cuadriculado",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 13,
+      "confidence": 0.9167,
+      "simple_inflection_possible": false,
+      "examples": [
+        "HOJA CUADRICULADA CARTA"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "gande",
+      "proposed": "grande",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 191,
+      "confidence": 0.9091,
+      "simple_inflection_possible": false,
+      "examples": [
+        "BOLSA DE REGALO GANDE L NAVIDAD PRIMAVERA"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "pappel",
+      "proposed": "papel",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 136,
+      "confidence": 0.9091,
+      "simple_inflection_possible": false,
+      "examples": [
+        "pappel fotografico adhesivo x 20 a4"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "mader",
+      "proposed": "madera",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 130,
+      "confidence": 0.9091,
+      "simple_inflection_possible": true,
+      "examples": [
+        "MARIMBA MADER AGRANDE 2331"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "fabeer",
+      "proposed": "faber",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 123,
+      "confidence": 0.9091,
+      "simple_inflection_possible": false,
+      "examples": [
+        "ESFERO NARANJA FABEER"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "fgaber",
+      "proposed": "faber",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 123,
+      "confidence": 0.9091,
+      "simple_inflection_possible": false,
+      "examples": [
+        "PORTAMINAS FGABER LUMINUX 0.5"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "carita",
+      "proposed": "carta",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 4,
+      "canonical_frequency": 114,
+      "confidence": 0.9091,
+      "simple_inflection_possible": false,
+      "examples": [
+        "CALABAZA CARITA FELIZ",
+        "GORRO NAVIDAD CARITA LUZ",
+        "MONEDERO CARITA FELIZ"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "cuarta",
+      "proposed": "carta",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 114,
+      "confidence": 0.9091,
+      "simple_inflection_possible": false,
+      "examples": [
+        "block media cuarta cuadros"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "picel",
+      "proposed": "pincel",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 97,
+      "confidence": 0.9091,
+      "simple_inflection_possible": false,
+      "examples": [
+        "PICEL LENGUA DE GATO UNICOLOR X6"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "colour",
+      "proposed": "color",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 2,
+      "canonical_frequency": 92,
+      "confidence": 0.9091,
+      "simple_inflection_possible": false,
+      "examples": [
+        "OLEOS *12 OIL COLOUR",
+        "SET MANILLAS COLOUR  FULL 11538"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "banco",
+      "proposed": "blanco",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 89,
+      "confidence": 0.9091,
+      "simple_inflection_possible": false,
+      "examples": [
+        "bomberos y banco maqueta"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "double",
+      "proposed": "doble",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 83,
+      "confidence": 0.9091,
+      "simple_inflection_possible": false,
+      "examples": [
+        "USB DOUBLE GAME PAD"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "trend",
+      "proposed": "trendy",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 83,
+      "confidence": 0.9091,
+      "simple_inflection_possible": false,
+      "examples": [
+        "MUÑECA TREND GIRL"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "puntas",
+      "proposed": "punta",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 2,
+      "canonical_frequency": 77,
+      "confidence": 0.9091,
+      "simple_inflection_possible": true,
+      "examples": [
+        "PORTA BORRADOR 5 PUNTAS AROMA FINO",
+        "PORTA BORRADOR 5 puntas"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "pastl",
+      "proposed": "pastel",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 75,
+      "confidence": 0.9091,
+      "simple_inflection_possible": false,
+      "examples": [
+        "corrector 3D OE-259 PASTL 7ML"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "resaltadores",
+      "proposed": "resaltador",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 5,
+      "canonical_frequency": 65,
+      "confidence": 0.9091,
+      "simple_inflection_possible": true,
+      "examples": [
+        "RESALTADORES MINI",
+        "RESALTADORES OE 532 * CAJA",
+        "RESALTADORES OE-533*5"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "sobres",
+      "proposed": "sobre",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 54,
+      "confidence": 0.9091,
+      "simple_inflection_possible": true,
+      "examples": [
+        "LLUVIA DE SOBRES"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "smbra",
+      "proposed": "sombra",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 2,
+      "canonical_frequency": 53,
+      "confidence": 0.9091,
+      "simple_inflection_possible": false,
+      "examples": [
+        "SMBRA FRUTAS TRDY REF C06-09 REF PEACH",
+        "SMBRA VALENTINE TRDY REF SV15"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "ancho",
+      "proposed": "gancho",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 2,
+      "canonical_frequency": 47,
+      "confidence": 0.9091,
+      "simple_inflection_possible": false,
+      "examples": [
+        "CINTA ESTAMOPADA DE PAPEL 3CM ANCHO",
+        "gancho adhesivo grande ancho"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "juegos",
+      "proposed": "juego",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 3,
+      "canonical_frequency": 45,
+      "confidence": 0.9091,
+      "simple_inflection_possible": true,
+      "examples": [
+        "JUEGOS CJA TIO RICO , MONOP Y OTROS",
+        "JUEGOS DE ARETE Y CADENA EN BOTELLA",
+        "juegos de memoria"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "barrra",
+      "proposed": "barra",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 44,
+      "confidence": 0.9091,
+      "simple_inflection_possible": false,
+      "examples": [
+        "pegante en barrra 40 grs si pega"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "cosio",
+      "proposed": "cosido",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 44,
+      "confidence": 0.9091,
+      "simple_inflection_possible": false,
+      "examples": [
+        "CUADERNO COSIO 100-2 M/MEDIA SCRIB 2019 P30 MINNIE 2899"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "plego",
+      "proposed": "pliego",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 2,
+      "canonical_frequency": 43,
+      "confidence": 0.9091,
+      "simple_inflection_possible": false,
+      "examples": [
+        "PAPEL SILUETA  PLEGO BLANCO",
+        "PAPEL SILUETA * PLEGO FUCSIA"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "plumo",
+      "proposed": "plumon",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 42,
+      "confidence": 0.9091,
+      "simple_inflection_possible": false,
+      "examples": [
+        "DELINIADOR PLUMO PUMPED"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "klippp",
+      "proposed": "klipp",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 39,
+      "confidence": 0.9091,
+      "simple_inflection_possible": false,
+      "examples": [
+        "TAJALAPIZ  2 SER KLIPPP"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "libres",
+      "proposed": "libre",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 2,
+      "canonical_frequency": 39,
+      "confidence": 0.9091,
+      "simple_inflection_possible": true,
+      "examples": [
+        "BOLSO  MAMOS LIBRES",
+        "BOLSO MANOS LIBRES OE-3800"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "claculadora",
+      "proposed": "calculadora",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 2,
+      "canonical_frequency": 37,
+      "confidence": 0.9091,
+      "simple_inflection_possible": false,
+      "examples": [
+        "CLACULADORA OE 960 12 DIGITOS DUAL",
+        "CLACULADORA OE-964 12 DIGITOS DUAL"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "maouse",
+      "proposed": "mouse",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 32,
+      "confidence": 0.9091,
+      "simple_inflection_possible": false,
+      "examples": [
+        "maouse alambrico genius"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "mousse",
+      "proposed": "mouse",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 32,
+      "confidence": 0.9091,
+      "simple_inflection_possible": true,
+      "examples": [
+        "Base Mousse Ref BMT1675"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "grams",
+      "proposed": "gramos",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 31,
+      "confidence": 0.9091,
+      "simple_inflection_possible": false,
+      "examples": [
+        "PAPEL  PERGAMINO PLIEGLO 90 GRAMS"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "cuasernillo",
+      "proposed": "cuadernillo",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 30,
+      "confidence": 0.9091,
+      "simple_inflection_possible": false,
+      "examples": [
+        "CUASERNILLO TAQUIGRAFIA HOMBRE"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "copas",
+      "proposed": "compas",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 29,
+      "confidence": 0.9091,
+      "simple_inflection_possible": false,
+      "examples": [
+        "caja copas de 2 vino"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "kilimetrico",
+      "proposed": "kilometrico",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 27,
+      "confidence": 0.9091,
+      "simple_inflection_possible": false,
+      "examples": [
+        "KILIMETRICO * CAJA  RETRACTIL INKJOY COLORES"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "supoer",
+      "proposed": "super",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 26,
+      "confidence": 0.9091,
+      "simple_inflection_possible": false,
+      "examples": [
+        "CHEITO SUPOER LECTURA 47"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "bombas",
+      "proposed": "bomba",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 4,
+      "canonical_frequency": 24,
+      "confidence": 0.9091,
+      "simple_inflection_possible": true,
+      "examples": [
+        "INFLADOR BOMBAS",
+        "INFLADOR BOMBAS  ECO",
+        "INFLADOR BOMBAS ECONOMICO"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "tiker",
+      "proposed": "stiker",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 24,
+      "confidence": 0.9091,
+      "simple_inflection_possible": false,
+      "examples": [
+        "ROTULO CUADERNO HOJAS TIKER"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "fogografico",
+      "proposed": "fotografico",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 23,
+      "confidence": 0.9091,
+      "simple_inflection_possible": false,
+      "examples": [
+        "PAPEL FOGOGRAFICO JOJO A4 X20"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "fotografica",
+      "proposed": "fotografico",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 2,
+      "canonical_frequency": 23,
+      "confidence": 0.9091,
+      "simple_inflection_possible": false,
+      "examples": [
+        "impresion calidad fotografica",
+        "impresion fotografica calibre grueso onix"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "dorad",
+      "proposed": "dorado",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 22,
+      "confidence": 0.9091,
+      "simple_inflection_possible": false,
+      "examples": [
+        "GLOBO LETERO DORAD"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "eding",
+      "proposed": "edding",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 21,
+      "confidence": 0.9091,
+      "simple_inflection_possible": false,
+      "examples": [
+        "MARCADOR EDING 363 BORRABLE ROJO"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "letra",
+      "proposed": "letras",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 4,
+      "canonical_frequency": 21,
+      "confidence": 0.9091,
+      "simple_inflection_possible": true,
+      "examples": [
+        "LETRA DE CAMBIO POR UNIDAD",
+        "MEJORA LETRA *3",
+        "TALONARIO LETRA DE CAMBIO 100H BICO"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "cancha",
+      "proposed": "ancha",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 5,
+      "canonical_frequency": 20,
+      "confidence": 0.9091,
+      "simple_inflection_possible": false,
+      "examples": [
+        "CANCHA BASQUEBOL ARO PARED",
+        "CANCHA DE FUTBOL Y BALONCESTO MAQUETA",
+        "MAQUETA CANCHA FUTBOL"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "mestro",
+      "proposed": "metro",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 20,
+      "confidence": 0.9091,
+      "simple_inflection_possible": false,
+      "examples": [
+        "AGENDA DIARIA MESTRO 2025"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "aleta",
+      "proposed": "paleta",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 19,
+      "confidence": 0.9091,
+      "simple_inflection_possible": false,
+      "examples": [
+        "aleta para carpeta celugia"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "lienea",
+      "proposed": "linea",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 19,
+      "confidence": 0.9091,
+      "simple_inflection_possible": false,
+      "examples": [
+        "COMPAS CONICO LIENEA AZUL"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "lineal",
+      "proposed": "linea",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 19,
+      "confidence": 0.9091,
+      "simple_inflection_possible": false,
+      "examples": [
+        "LUZ LED  LINEAL"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "lineas",
+      "proposed": "linea",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 4,
+      "canonical_frequency": 19,
+      "confidence": 0.9091,
+      "simple_inflection_possible": true,
+      "examples": [
+        "CARTILLA CHIQUI LINEAS Y PUNTOS 2",
+        "CARTILLA CHIQUI PUNTOS LINEAS Y TRAZOS PRE-ESCOLAR 1",
+        "CARTILLA CHIQUI PUNTOS Y LINEAS 3"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "retrac",
+      "proposed": "retra",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 3,
+      "canonical_frequency": 18,
+      "confidence": 0.9091,
+      "simple_inflection_possible": false,
+      "examples": [
+        "BOLIGRAFO KILO RETRAC 100 WRAPS/CAND UNIDAD",
+        "BOLIGRAFO KILOM RETRAC 100 AZUL TURQUESA CAJA X 12",
+        "BOLIGRAFO KILOM RETRAC 100 AZUL TURQUESAUNIDAD"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "prime",
+      "proposed": "primer",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 2,
+      "canonical_frequency": 16,
+      "confidence": 0.9091,
+      "simple_inflection_possible": false,
+      "examples": [
+        "BOLIGRAFO RETRACTIL PRIME 0,7 FABER CASTELL",
+        "CONTORNO EN POLVO KARITE PRIME AND FINE REF 23089-47"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "royals",
+      "proposed": "royal",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 14,
+      "confidence": 0.9091,
+      "simple_inflection_possible": true,
+      "examples": [
+        "MUÑECA BARBIE ROYALS"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "globos",
+      "proposed": "globo",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 2,
+      "canonical_frequency": 13,
+      "confidence": 0.9091,
+      "simple_inflection_possible": true,
+      "examples": [
+        "BUQUET PERSONAJES 5 GLOBOS",
+        "GLOBOS LETRAS"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "glossy",
+      "proposed": "gloss",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 13,
+      "confidence": 0.9091,
+      "simple_inflection_possible": false,
+      "examples": [
+        "TINTA GLOSSY BEAUTY GLAZED REF B102"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "piplot",
+      "proposed": "pilot",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 13,
+      "confidence": 0.9091,
+      "simple_inflection_possible": false,
+      "examples": [
+        "MARCADOR PIPLOT 400"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "trazo",
+      "proposed": "trazos",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 3,
+      "canonical_frequency": 12,
+      "confidence": 0.9091,
+      "simple_inflection_possible": true,
+      "examples": [
+        "ESFERO 0.7 GEL OE-051 TRAZO FINO",
+        "MArcador trazo fino doricolor",
+        "PAPEL MANIFOL TRAZO PLIEGO"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "hologramado",
+      "proposed": "hologramada",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 3,
+      "canonical_frequency": 11,
+      "confidence": 0.9091,
+      "simple_inflection_possible": false,
+      "examples": [
+        "MOÑO MAGICO NAVIDAD HOLOGRAMADO",
+        "PAPEL HOLOGRAMADO 50*70",
+        "PAPEL HOLOGRAMADO NAVIDAD"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "stich",
+      "proposed": "stitch",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 4,
+      "canonical_frequency": 11,
+      "confidence": 0.9091,
+      "simple_inflection_possible": false,
+      "examples": [
+        "AGENDA  PLANEADOR  PRIMAVERA STICH",
+        "BOLIGRAFO BORRABLE STICH",
+        "BRILLO STICH"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "caras",
+      "proposed": "cartas",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 10,
+      "confidence": 0.9091,
+      "simple_inflection_possible": false,
+      "examples": [
+        "COLORES FABER  CARAS 12+3"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "etern",
+      "proposed": "eterna",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 10,
+      "confidence": 0.9091,
+      "simple_inflection_possible": true,
+      "examples": [
+        "CARPETA LEGAJADORA CARTA  PLASTICA ETERN"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "fraco",
+      "proposed": "franco",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 10,
+      "confidence": 0.9091,
+      "simple_inflection_possible": false,
+      "examples": [
+        "bordeador vitral fraco - bordeador"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "payper",
+      "proposed": "paper",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 10,
+      "confidence": 0.9091,
+      "simple_inflection_possible": false,
+      "examples": [
+        "CUADERNO 50 HOJAS PAYPER"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "terna",
+      "proposed": "eterna",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 10,
+      "confidence": 0.9091,
+      "simple_inflection_possible": false,
+      "examples": [
+        "MARCADOR METALIZADO POR 6 POINTER TERNA"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "leitos",
+      "proposed": "leito",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 9,
+      "confidence": 0.9091,
+      "simple_inflection_possible": true,
+      "examples": [
+        "LEITOS IMAGENES EDUCATIVAS"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "monasa",
+      "proposed": "monas",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 9,
+      "confidence": 0.9091,
+      "simple_inflection_possible": true,
+      "examples": [
+        "ESFERO 8 MONASA"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "monasn",
+      "proposed": "monas",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 9,
+      "confidence": 0.9091,
+      "simple_inflection_possible": false,
+      "examples": [
+        "set balaca  caiman y moñasn iña roro 166"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "oreja",
+      "proposed": "orejas",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 2,
+      "canonical_frequency": 9,
+      "confidence": 0.9091,
+      "simple_inflection_possible": true,
+      "examples": [
+        "EAR CUFF  PEARCING OREJA",
+        "EAR CUFF OREJA"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "vitra",
+      "proposed": "vitral",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 9,
+      "confidence": 0.9091,
+      "simple_inflection_possible": false,
+      "examples": [
+        "vitra metal"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "agujas",
+      "proposed": "aguja",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 8,
+      "confidence": 0.9091,
+      "simple_inflection_possible": true,
+      "examples": [
+        "PAQUETE  DE AGUJAS ROSE N1"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "lasser",
+      "proposed": "laser",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 8,
+      "confidence": 0.9091,
+      "simple_inflection_possible": false,
+      "examples": [
+        "PISTOLA L/DARDO HID.GEL LASSER 716A"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "matemacicas",
+      "proposed": "matematicas",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 8,
+      "confidence": 0.9091,
+      "simple_inflection_possible": false,
+      "examples": [
+        "CHIQUI MATEMACICAS C"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "matematicos",
+      "proposed": "matematicas",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 8,
+      "confidence": 0.9091,
+      "simple_inflection_possible": false,
+      "examples": [
+        "leito problemas matematicos multiplicacion y division"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "mattel",
+      "proposed": "matte",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 2,
+      "canonical_frequency": 8,
+      "confidence": 0.9091,
+      "simple_inflection_possible": false,
+      "examples": [
+        "CUA. COSIDO 100-2 PRIMAVERA PC*48 INFANTIL MATTEL 1979",
+        "CUA. COSIDO 50-2 PRIMAVERA P*48 INFANTIL MATTEL 1981"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "medico",
+      "proposed": "medio",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 2,
+      "canonical_frequency": 8,
+      "confidence": 0.9091,
+      "simple_inflection_possible": false,
+      "examples": [
+        "SET   MEDICO 666-443",
+        "SET ACCESORIOS MEDICO"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "metali",
+      "proposed": "metal",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 8,
+      "confidence": 0.9091,
+      "simple_inflection_possible": false,
+      "examples": [
+        "velas dor/plat *10 metali"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "music",
+      "proposed": "musica",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 8,
+      "confidence": 0.9091,
+      "simple_inflection_possible": true,
+      "examples": [
+        "PIANO COCODRILO  MUSIC"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "perfiladores",
+      "proposed": "perfilador",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 8,
+      "confidence": 0.9091,
+      "simple_inflection_possible": true,
+      "examples": [
+        "perfiladores *2"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "sumer",
+      "proposed": "summer",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 8,
+      "confidence": 0.9091,
+      "simple_inflection_possible": false,
+      "examples": [
+        "CUADERNO 50 H SUMER"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "trnsformenr",
+      "proposed": "transformer",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 8,
+      "confidence": 0.9091,
+      "simple_inflection_possible": false,
+      "examples": [
+        "CAMION TRNSFORMENR /339"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "matalizado",
+      "proposed": "metalizado",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 39,
+      "confidence": 0.9,
+      "simple_inflection_possible": false,
+      "examples": [
+        "ACRILICO  MATALIZADO CAFE"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "metliazado",
+      "proposed": "metalizado",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 39,
+      "confidence": 0.9,
+      "simple_inflection_possible": false,
+      "examples": [
+        "GLOBO  METLIAZADO CORAZON"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "escarchada",
+      "proposed": "escarchado",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 5,
+      "canonical_frequency": 29,
+      "confidence": 0.9,
+      "simple_inflection_possible": false,
+      "examples": [
+        "CARTULINA MIRELLADA (ESCARCHADA) 1/2",
+        "COSMETIQUERA ESCARCHADA",
+        "COSMETIQUERA ESCARCHADA"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "impresiones",
+      "proposed": "impresion",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 27,
+      "confidence": 0.9,
+      "simple_inflection_possible": true,
+      "examples": [
+        "IMPRESIONES    A COLOR"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "estamparada",
+      "proposed": "estampada",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 22,
+      "confidence": 0.9,
+      "simple_inflection_possible": false,
+      "examples": [
+        "TIJERA ESCOLAR ESTAMPARADA PRIMV NIÑO"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "planillera",
+      "proposed": "planillero",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 2,
+      "canonical_frequency": 22,
+      "confidence": 0.9,
+      "simple_inflection_possible": false,
+      "examples": [
+        "TABLA PLANILLERA CAJA KLIP",
+        "TABLA PLANILLERA PLASTICA"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "pergamamino",
+      "proposed": "pergamino",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 15,
+      "confidence": 0.9,
+      "simple_inflection_possible": false,
+      "examples": [
+        "paquete pergamamino 90 gramos *50"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "geometrica",
+      "proposed": "geometrico",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 14,
+      "confidence": 0.9,
+      "simple_inflection_possible": false,
+      "examples": [
+        "CAJA MATLICA  GEOMETRICA 9 PIEZAS"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "alambrico",
+      "proposed": "inalambrico",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 11,
+      "confidence": 0.9,
+      "simple_inflection_possible": false,
+      "examples": [
+        "maouse alambrico genius"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "profesion",
+      "proposed": "profesional",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 11,
+      "confidence": 0.9,
+      "simple_inflection_possible": false,
+      "examples": [
+        "REGLA 30CM LINEA AZUL PROFESION 501 P480"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "marcadores",
+      "proposed": "marcador",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 5,
+      "canonical_frequency": 212,
+      "confidence": 0.8889,
+      "simple_inflection_possible": true,
+      "examples": [
+        "MARCADORES PERMANENTES  OE-520 *4",
+        "MARCADORES MAGICOS KIUT",
+        "MARCADORES METALIZADOS OE-100 DOBLE PUNTA"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "laiz",
+      "proposed": "lapiz",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 168,
+      "confidence": 0.8889,
+      "simple_inflection_possible": false,
+      "examples": [
+        "CAJA LAÌZ NORMA GRAFITO"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "ngro",
+      "proposed": "negro",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 151,
+      "confidence": 0.8889,
+      "simple_inflection_possible": false,
+      "examples": [
+        "TINTA SELLOS SPEKTRA NGRO 30CM3"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "blok",
+      "proposed": "block",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 128,
+      "confidence": 0.8889,
+      "simple_inflection_possible": false,
+      "examples": [
+        "BLOK PERGAMINO EN 1/8 DE 42 GRS"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "cara",
+      "proposed": "carta",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 114,
+      "confidence": 0.8889,
+      "simple_inflection_possible": false,
+      "examples": [
+        "PAPEL FOTOGRAFICO DOBLE CARA"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "olor",
+      "proposed": "color",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 92,
+      "confidence": 0.8889,
+      "simple_inflection_possible": false,
+      "examples": [
+        "TREMENTINA  DE BAJO OLOR 120ML"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "paraq",
+      "proposed": "para",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 88,
+      "confidence": 0.8889,
+      "simple_inflection_possible": false,
+      "examples": [
+        "DIADEMA PARAQ PC NEGRO JEDEL JD-0808"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "minie",
+      "proposed": "mini",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 78,
+      "confidence": 0.8889,
+      "simple_inflection_possible": true,
+      "examples": [
+        "CAJA PRIMAVERA  L CON PESTAÑA MINIE"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "minis",
+      "proposed": "mini",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 78,
+      "confidence": 0.8889,
+      "simple_inflection_possible": true,
+      "examples": [
+        "POMO *2 MINIS"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "cartilina",
+      "proposed": "cartulina",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 2,
+      "canonical_frequency": 71,
+      "confidence": 0.8889,
+      "simple_inflection_possible": false,
+      "examples": [
+        "CARTILINA CALIPSO 1/2",
+        "CARTILINA LINO 180"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "fomy",
+      "proposed": "foamy",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 2,
+      "canonical_frequency": 70,
+      "confidence": 0.8889,
+      "simple_inflection_possible": false,
+      "examples": [
+        "BORRADOR TABLER  / BOHO/YD.T FOMY",
+        "BORRADOR TABLERO ECONOMICO FOMY"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "resaltor",
+      "proposed": "resaltador",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 65,
+      "confidence": 0.8889,
+      "simple_inflection_possible": false,
+      "examples": [
+        "RESALTOR EDDING 200"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "finos",
+      "proposed": "fino",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 56,
+      "confidence": 0.8889,
+      "simple_inflection_possible": true,
+      "examples": [
+        "SET DE PINCEL*3 FINOS L7540-1"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "tint",
+      "proposed": "tinta",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 2,
+      "canonical_frequency": 51,
+      "confidence": 0.8889,
+      "simple_inflection_possible": true,
+      "examples": [
+        "Base Queen Face Tint BQF2053",
+        "Tinta Gloss Tint Trendy REF TGT1896 corazon"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "finas",
+      "proposed": "fina",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 50,
+      "confidence": 0.8889,
+      "simple_inflection_possible": true,
+      "examples": [
+        "MATERAS FINAS"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "jugo",
+      "proposed": "juego",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 2,
+      "canonical_frequency": 45,
+      "confidence": 0.8889,
+      "simple_inflection_possible": false,
+      "examples": [
+        "FRASCO JUGO GORDO",
+        "FRASCO JUGO GRANDE"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "cubok",
+      "proposed": "cubo",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 42,
+      "confidence": 0.8889,
+      "simple_inflection_possible": false,
+      "examples": [
+        "CUBOK RUBIK ECO"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "cubos",
+      "proposed": "cubo",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 2,
+      "canonical_frequency": 42,
+      "confidence": 0.8889,
+      "simple_inflection_possible": true,
+      "examples": [
+        "CUBOS MADERA",
+        "ROMPECABEZAS  CUBOS"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "arcollado",
+      "proposed": "argollado",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 39,
+      "confidence": 0.8889,
+      "simple_inflection_possible": false,
+      "examples": [
+        "CUADERNO ARCOLLADO LUKI 5 MATERIAS"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "argollada",
+      "proposed": "argollado",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 39,
+      "confidence": 0.8889,
+      "simple_inflection_possible": false,
+      "examples": [
+        "agenda argollada 5m/105 p/dura primavera flower"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "siliconada",
+      "proposed": "silicona",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 4,
+      "canonical_frequency": 37,
+      "confidence": 0.8889,
+      "simple_inflection_possible": false,
+      "examples": [
+        "ESACARAPELA SILICONADA  SENCILLA",
+        "ESCARAPELA  HORIZONTAL SILICONADA",
+        "ESCARAPELA SILICONADA HORIZONTAL Y VERTICAL"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "siliconado",
+      "proposed": "silicona",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 4,
+      "canonical_frequency": 37,
+      "confidence": 0.8889,
+      "simple_inflection_possible": false,
+      "examples": [
+        "CAUCHO SILICONADO COLORES",
+        "CAUCHO SILICONADO UNIDAD",
+        "PORTA CARNET VERTICAL SILICONADO SENCILLO"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "monop",
+      "proposed": "mono",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 35,
+      "confidence": 0.8889,
+      "simple_inflection_possible": false,
+      "examples": [
+        "JUEGOS CJA TIO RICO , MONOP Y OTROS"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "monos",
+      "proposed": "mono",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 35,
+      "confidence": 0.8889,
+      "simple_inflection_possible": true,
+      "examples": [
+        "CINTA DE PAPEL  MOÑOS"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "plastifica",
+      "proposed": "plastica",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 27,
+      "confidence": 0.8889,
+      "simple_inflection_possible": false,
+      "examples": [
+        "AZ CAETA PLASTIFICA OFFIESCO"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "luki",
+      "proposed": "lukis",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 26,
+      "confidence": 0.8889,
+      "simple_inflection_possible": true,
+      "examples": [
+        "CUADERNO ARCOLLADO LUKI 5 MATERIAS"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "telas",
+      "proposed": "tela",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 2,
+      "canonical_frequency": 25,
+      "confidence": 0.8889,
+      "simple_inflection_possible": true,
+      "examples": [
+        "TINTA IRIS  PARA TELAS NEGRO",
+        "TINTA IRIS PARA TELAS AZUL"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "eescuadras",
+      "proposed": "escuadra",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 23,
+      "confidence": 0.8889,
+      "simple_inflection_possible": false,
+      "examples": [
+        "JUEGO D EESCUADRAS DE 45 Y 60 GRADOS"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "moana",
+      "proposed": "mona",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 22,
+      "confidence": 0.8889,
+      "simple_inflection_possible": false,
+      "examples": [
+        "CUADERNO MOANA"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "qnota",
+      "proposed": "nota",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 5,
+      "canonical_frequency": 21,
+      "confidence": 0.8889,
+      "simple_inflection_possible": false,
+      "examples": [
+        "CUA. COSIDO 100-3 QNOTA 4006 P90",
+        "CUA. COSIDO 50-2 QNOTA P*150 MASCULINO 4012",
+        "CUADERNO QNOTA 105 ARG"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "boloa",
+      "proposed": "bola",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 20,
+      "confidence": 0.8889,
+      "simple_inflection_possible": false,
+      "examples": [
+        "BOLOA DE ICOPOR NUMERO 8"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "ceja",
+      "proposed": "cejas",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 20,
+      "confidence": 0.8889,
+      "simple_inflection_possible": true,
+      "examples": [
+        "LAPIZ  CEJA CON  CEPILLO"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "enmascar",
+      "proposed": "enmascarar",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 20,
+      "confidence": 0.8889,
+      "simple_inflection_possible": false,
+      "examples": [
+        "CINTA DE ENMASCAR OE 36*30"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "pano",
+      "proposed": "plano",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 20,
+      "confidence": 0.8889,
+      "simple_inflection_possible": false,
+      "examples": [
+        "PAÑO DESMAQUILLANTE  *10"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "plan",
+      "proposed": "plano",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 20,
+      "confidence": 0.8889,
+      "simple_inflection_possible": false,
+      "examples": [
+        "PUC PLAN UNICO DE CUENTAS"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "kilo",
+      "proposed": "kilom",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 4,
+      "canonical_frequency": 19,
+      "confidence": 0.8889,
+      "simple_inflection_possible": false,
+      "examples": [
+        "BOLIGRAFO KILO RETRAC 100 WRAPS/CAND UNIDAD",
+        "CAJA BOLIGRAFO RECTRATIL KILO",
+        "CAJA BOLIGRAFO RECTRATIL KILO"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "cady",
+      "proposed": "candy",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 18,
+      "confidence": 0.8889,
+      "simple_inflection_possible": false,
+      "examples": [
+        "HDD CADY DELGADO"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "cand",
+      "proposed": "candy",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 18,
+      "confidence": 0.8889,
+      "simple_inflection_possible": false,
+      "examples": [
+        "boligrafo kilometrico 100 cand/ tapa rojo"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "clicp",
+      "proposed": "clip",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 18,
+      "confidence": 0.8889,
+      "simple_inflection_possible": false,
+      "examples": [
+        "SET ETERNA LOTERO, CLICP"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "clips",
+      "proposed": "clip",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 2,
+      "canonical_frequency": 18,
+      "confidence": 0.8889,
+      "simple_inflection_possible": true,
+      "examples": [
+        "CLIPS PAPEL SEA GULL COLOR",
+        "CLIPS PARA PAPEL DE COLORES RECUBIERTO EN VINILO"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "kiutt",
+      "proposed": "kiut",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 2,
+      "canonical_frequency": 18,
+      "confidence": 0.8889,
+      "simple_inflection_possible": false,
+      "examples": [
+        "AGENDA DIARIA KIUTT",
+        "boligrafo kiutt x3 negro"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "polo",
+      "proposed": "polvo",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 2,
+      "canonical_frequency": 18,
+      "confidence": 0.8889,
+      "simple_inflection_possible": false,
+      "examples": [
+        "BOLIGRAFO  POLO  CAJA",
+        "ESFERO GEL POLO"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "tessa",
+      "proposed": "tesa",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 18,
+      "confidence": 0.8889,
+      "simple_inflection_possible": true,
+      "examples": [
+        "cinta aslante negra tessa"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "bilsillos",
+      "proposed": "bolsillos",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 16,
+      "confidence": 0.8889,
+      "simple_inflection_possible": false,
+      "examples": [
+        "CARTUCHERA  DOS BILSILLOS PRIMAVERA 632"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "didactica",
+      "proposed": "didactico",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 4,
+      "canonical_frequency": 16,
+      "confidence": 0.8889,
+      "simple_inflection_possible": false,
+      "examples": [
+        "FORMAS DIDACTICA MONERVA PAQUETE *30",
+        "MONEDA DIDACTICA *70",
+        "MONEDA DIDACTICA*48"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "meno",
+      "proposed": "menor",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 16,
+      "confidence": 0.8889,
+      "simple_inflection_possible": false,
+      "examples": [
+        "tacos  meno marfil"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "raya",
+      "proposed": "rayas",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 3,
+      "canonical_frequency": 15,
+      "confidence": 0.8889,
+      "simple_inflection_possible": true,
+      "examples": [
+        "AGENDA ARGOLLA CAPIBARA RAYA",
+        "ROLLO TIQUETEADO BLANCO / RAYA",
+        "ROLLO TIQUETEADO RAYA *10"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "reparador",
+      "proposed": "separador",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 3,
+      "canonical_frequency": 15,
+      "confidence": 0.8889,
+      "simple_inflection_possible": false,
+      "examples": [
+        "Brillo Reparador Rosas Trendy REF HRT1461",
+        "Brillo Reparador Rosas Trendy REF HRT1461",
+        "Reparador De Labios Power Lips Ref PW15"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "bebes",
+      "proposed": "bebe",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 14,
+      "confidence": 0.8889,
+      "simple_inflection_possible": true,
+      "examples": [
+        "CUADERNO BEBES LLORONES/904"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "socco",
+      "proposed": "soco",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 2,
+      "canonical_frequency": 14,
+      "confidence": 0.8889,
+      "simple_inflection_possible": false,
+      "examples": [
+        "CINTA TRANSPARENTE 24*40 SOCCO",
+        "cinta invisible 12 mm socco"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "flour",
+      "proposed": "flor",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 2,
+      "canonical_frequency": 13,
+      "confidence": 0.8889,
+      "simple_inflection_possible": false,
+      "examples": [
+        "Polvos Sueltos Traslúcidos Trendy Bakery Flour Ref BF23",
+        "Polvos Sueltos Traslúcidos Trendy Bakery Flour Ref BF23"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "dinosaur",
+      "proposed": "dinosaurio",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 12,
+      "confidence": 0.8889,
+      "simple_inflection_possible": false,
+      "examples": [
+        "TRANSFORMER DINOSAUR WORL"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "lana",
+      "proposed": "lanza",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 2,
+      "canonical_frequency": 12,
+      "confidence": 0.8889,
+      "simple_inflection_possible": false,
+      "examples": [
+        "LANA  ESCOLAR * UNIDAD",
+        "LANA ESCOLAR MASTER"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "matel",
+      "proposed": "mate",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 12,
+      "confidence": 0.8889,
+      "simple_inflection_possible": false,
+      "examples": [
+        "cuaderno 50 matel pr"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "famma",
+      "proposed": "fama",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 11,
+      "confidence": 0.8889,
+      "simple_inflection_possible": false,
+      "examples": [
+        "cuaderno economica famma"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "pombo",
+      "proposed": "pomo",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 3,
+      "canonical_frequency": 11,
+      "confidence": 0.8889,
+      "simple_inflection_possible": false,
+      "examples": [
+        "Clasicos de pombo",
+        "FABULAS  RAFA POMBO",
+        "RAFAEL POMBO"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "pomos",
+      "proposed": "pomo",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 4,
+      "canonical_frequency": 11,
+      "confidence": 0.8889,
+      "simple_inflection_possible": true,
+      "examples": [
+        "BEAUTY BLENDER  POMOS 207",
+        "POMOS *4 MT 205",
+        "POMOS /2019"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "alas",
+      "proposed": "atlas",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 2,
+      "canonical_frequency": 10,
+      "confidence": 0.8889,
+      "simple_inflection_possible": false,
+      "examples": [
+        "ALAS MARIPOSA CON SONIDO",
+        "MUÑECA ANGEL FIBRA ALAS"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "argo",
+      "proposed": "largo",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 2,
+      "canonical_frequency": 10,
+      "confidence": 0.8889,
+      "simple_inflection_possible": false,
+      "examples": [
+        "CUADERNO ARGO 5M/85 1503 DAMA",
+        "CUADERNO ARGO/ JEANBOOK NORMA"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "cracf",
+      "proposed": "craf",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 10,
+      "confidence": 0.8889,
+      "simple_inflection_possible": false,
+      "examples": [
+        "BOLSA REGALO CRACF SENCILLA MEDIANA"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "craff",
+      "proposed": "craf",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 3,
+      "canonical_frequency": 10,
+      "confidence": 0.8889,
+      "simple_inflection_possible": false,
+      "examples": [
+        "CARTON MICROCORRUGADO PLIEGO CRAFF",
+        "CARTON MICROCORRUGADO POR  1/2 \\\" color craff y colores\\\"",
+        "bolsa regalo craff mediana"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "hada",
+      "proposed": "hadas",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 2,
+      "canonical_frequency": 10,
+      "confidence": 0.8889,
+      "simple_inflection_possible": true,
+      "examples": [
+        "MUÑECA HADA",
+        "MUÑECA HADA MARIPOSA"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "lago",
+      "proposed": "largo",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 10,
+      "confidence": 0.8889,
+      "simple_inflection_possible": false,
+      "examples": [
+        "MAQUETA LAGO *2 UNIDADES"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "masvulino",
+      "proposed": "masculino",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 10,
+      "confidence": 0.8889,
+      "simple_inflection_possible": false,
+      "examples": [
+        "cuaderno 7 m masvulino"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "aroma",
+      "proposed": "roma",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 3,
+      "canonical_frequency": 9,
+      "confidence": 0.8889,
+      "simple_inflection_possible": false,
+      "examples": [
+        "BOLIGARFO  OE-165 AROMA",
+        "BORRADOR  MINAS AROMA NIMA",
+        "PORTA BORRADOR 5 PUNTAS AROMA FINO"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "bols",
+      "proposed": "bolso",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 9,
+      "confidence": 0.8889,
+      "simple_inflection_possible": false,
+      "examples": [
+        "CARTUCHERA NIÑA 2 BOLS OSO HAVE A NICE DAY"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "caio",
+      "proposed": "casio",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 9,
+      "confidence": 0.8889,
+      "simple_inflection_possible": false,
+      "examples": [
+        "calculadora caio 815 azul"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "lito",
+      "proposed": "leito",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 9,
+      "confidence": 0.8889,
+      "simple_inflection_possible": false,
+      "examples": [
+        "REVISTERO LITO ARCHIVO CARTON"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "tacos",
+      "proposed": "taco",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 2,
+      "canonical_frequency": 9,
+      "confidence": 0.8889,
+      "simple_inflection_possible": true,
+      "examples": [
+        "TACOS DE PAPEL BOND",
+        "tacos  meno marfil"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "pata",
+      "proposed": "plata",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 8,
+      "confidence": 0.8889,
+      "simple_inflection_possible": false,
+      "examples": [
+        "encrespador myk pata ancha"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "plas",
+      "proposed": "pilas",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 8,
+      "confidence": 0.8889,
+      "simple_inflection_possible": false,
+      "examples": [
+        "lupa vidrtio marco plas 75mm"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "sopas",
+      "proposed": "sopa",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 8,
+      "confidence": 0.8889,
+      "simple_inflection_possible": true,
+      "examples": [
+        "MEGA SOPAS"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "trnaportador",
+      "proposed": "transportador",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 10,
+      "confidence": 0.88,
+      "simple_inflection_possible": false,
+      "examples": [
+        "TRNAPORTADOR LINEA AZUL 180°"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "cuadermo",
+      "proposed": "cuaderno",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 452,
+      "confidence": 0.875,
+      "simple_inflection_possible": false,
+      "examples": [
+        "cuadermo argolla primavera 105 disney"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "cuaderni",
+      "proposed": "cuaderno",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 452,
+      "confidence": 0.875,
+      "simple_inflection_possible": false,
+      "examples": [
+        "CUADERNI EL CID  100 HOJAS CUADROS"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "primave",
+      "proposed": "primavera",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 238,
+      "confidence": 0.875,
+      "simple_inflection_possible": false,
+      "examples": [
+        "CUA. PRE SCHOOL B 1780/1784 PRIMAVE P*48"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "tajaliz",
+      "proposed": "tajalapiz",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 103,
+      "confidence": 0.875,
+      "simple_inflection_possible": false,
+      "examples": [
+        "TAJALIZ CONEJO"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "aclilico",
+      "proposed": "acrilico",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 47,
+      "confidence": 0.875,
+      "simple_inflection_possible": false,
+      "examples": [
+        "PLANILLERO 1/2 ACLILICO MODEL"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "acrilica",
+      "proposed": "acrilico",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 47,
+      "confidence": 0.875,
+      "simple_inflection_possible": false,
+      "examples": [
+        "PALETA  ACRILICA"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "elastico",
+      "proposed": "plastico",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 44,
+      "confidence": 0.875,
+      "simple_inflection_possible": false,
+      "examples": [
+        "NAILON ELASTICO no 6"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "tampado",
+      "proposed": "estampado",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 39,
+      "confidence": 0.875,
+      "simple_inflection_possible": false,
+      "examples": [
+        "PAPEL CELOFAN 1/2 TAMPADO *10"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "silocona",
+      "proposed": "silicona",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 37,
+      "confidence": 0.875,
+      "simple_inflection_possible": false,
+      "examples": [
+        "PISTOLA SILOCONA PQ"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "solicona",
+      "proposed": "silicona",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 37,
+      "confidence": 0.875,
+      "simple_inflection_possible": false,
+      "examples": [
+        "pistola pequeña solicona"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "sulicona",
+      "proposed": "silicona",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 37,
+      "confidence": 0.875,
+      "simple_inflection_possible": false,
+      "examples": [
+        "SULICONA LIQUIDA 30M"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "metallic",
+      "proposed": "metalico",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 34,
+      "confidence": 0.875,
+      "simple_inflection_possible": false,
+      "examples": [
+        "COLORES METALLIC FABER CASTEL"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "cuadritos",
+      "proposed": "cuadros",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 2,
+      "canonical_frequency": 32,
+      "confidence": 0.875,
+      "simple_inflection_possible": false,
+      "examples": [
+        "CUADERNO GENIOSITOS CUADRITOS",
+        "cuaderno cosido cuadritos  B papyer"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "catologo",
+      "proposed": "catalogo",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 30,
+      "confidence": 0.875,
+      "simple_inflection_possible": false,
+      "examples": [
+        "PASTA CATOLOGO 0.5P"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "elastica",
+      "proposed": "plastica",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 27,
+      "confidence": 0.875,
+      "simple_inflection_possible": false,
+      "examples": [
+        "BANDA ELASTICA CAUCHO *3"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "impreso",
+      "proposed": "impresion",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 2,
+      "canonical_frequency": 27,
+      "confidence": 0.875,
+      "simple_inflection_possible": false,
+      "examples": [
+        "LIENZO IMPRESO 2020 280 + CAB + PINT",
+        "SOBRE PLASTICO IMPRESO PRIMAVERA"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "unicorn",
+      "proposed": "unicornio",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 26,
+      "confidence": 0.875,
+      "simple_inflection_possible": false,
+      "examples": [
+        "DELINIADOR UNICORN POP UNIDAD"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "infaltil",
+      "proposed": "infantil",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 2,
+      "canonical_frequency": 22,
+      "confidence": 0.875,
+      "simple_inflection_possible": false,
+      "examples": [
+        "MUÑECA INFALTIL CON ACCESORIOS",
+        "muñeca infaltil con accesorios"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "transito",
+      "proposed": "trensito",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 2,
+      "canonical_frequency": 21,
+      "confidence": 0.875,
+      "simple_inflection_possible": false,
+      "examples": [
+        "CODIGO NACIONAL DE TRANSITO",
+        "MAQUETA SEÑALES DE TRANSITO"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "escolares",
+      "proposed": "escolar",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 20,
+      "confidence": 0.875,
+      "simple_inflection_possible": true,
+      "examples": [
+        "CREYONES ESCOLARES *12 CORTO"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "maroposa",
+      "proposed": "mariposa",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 20,
+      "confidence": 0.875,
+      "simple_inflection_possible": false,
+      "examples": [
+        "CAJA GANCHOS maroposa POR 50"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "corazones",
+      "proposed": "corazon",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 2,
+      "canonical_frequency": 16,
+      "confidence": 0.875,
+      "simple_inflection_possible": true,
+      "examples": [
+        "CARTUCHERA CORAZONES OE-2130",
+        "paquete corazones en foamy"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "metailca",
+      "proposed": "metalica",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 16,
+      "confidence": 0.875,
+      "simple_inflection_possible": false,
+      "examples": [
+        "DOMINO DOBLE CAJA METAILCA"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "esacrcha",
+      "proposed": "escarcha",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 14,
+      "confidence": 0.875,
+      "simple_inflection_possible": false,
+      "examples": [
+        "GORRO NAVIDAD ESACRCHA"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "cuadrada",
+      "proposed": "cuadrado",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 2,
+      "canonical_frequency": 12,
+      "confidence": 0.875,
+      "simple_inflection_possible": false,
+      "examples": [
+        "PILA CUADRADA GREEN CELL 9V",
+        "PILA CUADRADA PANASONIC"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "surtidas",
+      "proposed": "surtidos",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 12,
+      "confidence": 0.875,
+      "simple_inflection_possible": false,
+      "examples": [
+        "NOTAS OE 374 SURTIDAS"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "unidedes",
+      "proposed": "unidades",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 12,
+      "confidence": 0.875,
+      "simple_inflection_possible": false,
+      "examples": [
+        "PAQUETE CARTULINA DEGRADE* 7 UNIDEDES"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "ceramico",
+      "proposed": "ceramica",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 9,
+      "confidence": 0.875,
+      "simple_inflection_possible": false,
+      "examples": [
+        "mugs ceramico con tapa 3295A"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "dhesiva",
+      "proposed": "adhesivas",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 9,
+      "confidence": 0.875,
+      "simple_inflection_possible": false,
+      "examples": [
+        "MOÑA DHESIVA PAQUETE *4"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "grapado",
+      "proposed": "grapadora",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 9,
+      "confidence": 0.875,
+      "simple_inflection_possible": false,
+      "examples": [
+        "CUADERNO MUSICA  GRAPADO"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "botacora",
+      "proposed": "bitacora",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 8,
+      "confidence": 0.875,
+      "simple_inflection_possible": false,
+      "examples": [
+        "botacora de lettering"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "capybara",
+      "proposed": "capibara",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 8,
+      "confidence": 0.875,
+      "simple_inflection_possible": false,
+      "examples": [
+        "RESALTADOR NIMI CAPYBARA"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "turqueza",
+      "proposed": "turquesa",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 8,
+      "confidence": 0.875,
+      "simple_inflection_possible": false,
+      "examples": [
+        "MARCADOR BORRAVBLE  OE 510AZUL TURQUEZA"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "trasnformers",
+      "proposed": "transformer",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 8,
+      "confidence": 0.8696,
+      "simple_inflection_possible": false,
+      "examples": [
+        "CUADERNO MASTER TRASNFORMERS"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "marcar",
+      "proposed": "marcador",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 212,
+      "confidence": 0.8571,
+      "simple_inflection_possible": false,
+      "examples": [
+        "ROTULO MARCAR CUADERNOS"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "grandote",
+      "proposed": "grande",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 191,
+      "confidence": 0.8571,
+      "simple_inflection_possible": false,
+      "examples": [
+        "NOÑO MAGICO GRANDOTE  N 50"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "coloreo",
+      "proposed": "colores",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 2,
+      "canonical_frequency": 136,
+      "confidence": 0.8571,
+      "simple_inflection_possible": false,
+      "examples": [
+        "COLOREO *6 NEGRO Y BLANCO PEQUEÑO",
+        "KIT COLOREO CAIMAN"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "colours",
+      "proposed": "colores",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 136,
+      "confidence": 0.8571,
+      "simple_inflection_possible": false,
+      "examples": [
+        "resaltador mini pastel colours edding"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "oficiooe",
+      "proposed": "oficio",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 2,
+      "canonical_frequency": 102,
+      "confidence": 0.8571,
+      "simple_inflection_possible": false,
+      "examples": [
+        "CARPETA LEGAJADORA OFICIOOE 809",
+        "CARPETA LEGAJADORA OFICIOOE 809 PASTEL"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "pinceles",
+      "proposed": "pincel",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 4,
+      "canonical_frequency": 97,
+      "confidence": 0.8571,
+      "simple_inflection_possible": true,
+      "examples": [
+        "BROCHAS Y PINCELES SZ385",
+        "BROCHAS Y PINCELES  7PCS MAKEUP",
+        "JUEGO PINCELES*6 UNICOLOR"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "prlikan",
+      "proposed": "pelikan",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 97,
+      "confidence": 0.8571,
+      "simple_inflection_possible": false,
+      "examples": [
+        "LAPIZ PRLIKAN ROJO"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "borrar",
+      "proposed": "borrador",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 96,
+      "confidence": 0.8571,
+      "simple_inflection_possible": false,
+      "examples": [
+        "plantilla para borrar metalica"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "pequela",
+      "proposed": "pequena",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 91,
+      "confidence": 0.8571,
+      "simple_inflection_possible": false,
+      "examples": [
+        "CAJA CINTA CRAF PEQUELA"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "prquena",
+      "proposed": "pequena",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 2,
+      "canonical_frequency": 91,
+      "confidence": 0.8571,
+      "simple_inflection_possible": false,
+      "examples": [
+        "BOLSA REGALE PRQUEÑA PRIMAVERA NAVIDAD",
+        "CAJA REGALO TROQUELADA PRQUEÑA"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "cartones",
+      "proposed": "carton",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 5,
+      "canonical_frequency": 56,
+      "confidence": 0.8571,
+      "simple_inflection_possible": true,
+      "examples": [
+        "BINGO 48 CARTONES 90 NUMEROS",
+        "LOTERIA 6 CARTONES C/CD ANIMAL INGLES ESPAÑOL",
+        "LOTERIA 6 CARTONES C/CD FRUTAS"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "raqueta",
+      "proposed": "maqueta",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 47,
+      "confidence": 0.8571,
+      "simple_inflection_possible": false,
+      "examples": [
+        "RAQUETA PIMPON MESA"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "cepollo",
+      "proposed": "cepillo",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 46,
+      "confidence": 0.8571,
+      "simple_inflection_possible": false,
+      "examples": [
+        "cepollo fino"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "plasti",
+      "proposed": "plastico",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 2,
+      "canonical_frequency": 44,
+      "confidence": 0.8571,
+      "simple_inflection_possible": false,
+      "examples": [
+        "PLASTI,ASA POR UNIDAD",
+        "plasti masa parchesitos"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "pionter",
+      "proposed": "pointer",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 36,
+      "confidence": 0.8571,
+      "simple_inflection_possible": false,
+      "examples": [
+        "minas pionter 2.0"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "cartucho",
+      "proposed": "caucho",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 2,
+      "canonical_frequency": 35,
+      "confidence": 0.8571,
+      "simple_inflection_possible": false,
+      "examples": [
+        "CARTUCHO MARCADOR BORRABLE OE-506 NEGRO",
+        "CARTUCHO REPUESTO  BORRABLE  OE 505 ROJO"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "cauchola",
+      "proposed": "caucho",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 35,
+      "confidence": 0.8571,
+      "simple_inflection_possible": false,
+      "examples": [
+        "PEGANTE CAUCHOLA"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "caudros",
+      "proposed": "cuadros",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 32,
+      "confidence": 0.8571,
+      "simple_inflection_possible": false,
+      "examples": [
+        "block caudros imagenes"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "cuartos",
+      "proposed": "cuadros",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 32,
+      "confidence": 0.8571,
+      "simple_inflection_possible": false,
+      "examples": [
+        "CARTULINA EN CUARTOS NEGRA"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "surtida",
+      "proposed": "surtido",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 2,
+      "canonical_frequency": 31,
+      "confidence": 0.8571,
+      "simple_inflection_possible": false,
+      "examples": [
+        "CAJA SURTIDA OFIESCO",
+        "PLUMIGRAFO *12 CAJA SURTIDA"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "catalo",
+      "proposed": "catalogo",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 30,
+      "confidence": 0.8571,
+      "simple_inflection_possible": false,
+      "examples": [
+        "bolsilo catalo oficio delgado"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "cuentas",
+      "proposed": "cuentos",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 25,
+      "confidence": 0.8571,
+      "simple_inflection_possible": false,
+      "examples": [
+        "PUC PLAN UNICO DE CUENTAS"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "stickers",
+      "proposed": "stiker",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 3,
+      "canonical_frequency": 24,
+      "confidence": 0.8571,
+      "simple_inflection_possible": false,
+      "examples": [
+        "STICKERS NUMEROS 3D",
+        "Sobre Mascarilla Stickers Para Acne Happy Clean Ref HC16",
+        "Sobre Mascarilla Stickers Para Acné Happy Clean Ref HC16"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "fotografia",
+      "proposed": "fotografico",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 2,
+      "canonical_frequency": 23,
+      "confidence": 0.8571,
+      "simple_inflection_possible": false,
+      "examples": [
+        "PAQUETE PAPEL FOTOGRAFIA 135 G",
+        "papel fotografia onix *20 hojas"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "decorado",
+      "proposed": "dorado",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 4,
+      "canonical_frequency": 22,
+      "confidence": 0.8571,
+      "simple_inflection_possible": false,
+      "examples": [
+        "CEPILLO ENGOL DECORADO",
+        "DEPILADOR ENGOL DECORADO",
+        "GANCHO MADERA DECORADO"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "difuminador",
+      "proposed": "iluminador",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 2,
+      "canonical_frequency": 21,
+      "confidence": 0.8571,
+      "simple_inflection_possible": false,
+      "examples": [
+        "Lápiz Iluminador de Cejas con Difuminador Trendy  Liner Ref GB11",
+        "difuminador bomeijia"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "lecturas",
+      "proposed": "letras",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 3,
+      "canonical_frequency": 21,
+      "confidence": 0.8571,
+      "simple_inflection_possible": false,
+      "examples": [
+        "CHEITO LECTURAS DE PRIMARIA",
+        "MIS PRIMERAS LECTURAS 19",
+        "mis mprimeras lecturas"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "escolra",
+      "proposed": "escolar",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 20,
+      "confidence": 0.8571,
+      "simple_inflection_possible": false,
+      "examples": [
+        "TIJERA ESCOLRA OE-236"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "sharpee",
+      "proposed": "sharpie",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 20,
+      "confidence": 0.8571,
+      "simple_inflection_possible": false,
+      "examples": [
+        "sharpee  verde limon"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "sherpie",
+      "proposed": "sharpie",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 20,
+      "confidence": 0.8571,
+      "simple_inflection_possible": false,
+      "examples": [
+        "MARACADOR SHERPIE P144 MAGENTA X UND"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "libetra",
+      "proposed": "libreta",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 19,
+      "confidence": 0.8571,
+      "simple_inflection_possible": false,
+      "examples": [
+        "LIBETRA MINI  GY 1113"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "panoleta",
+      "proposed": "paleta",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 4,
+      "canonical_frequency": 19,
+      "confidence": 0.8571,
+      "simple_inflection_possible": false,
+      "examples": [
+        "BAMBA MOÑO PAÑOLETA",
+        "BAMBA PAÑOLETA J-107",
+        "PINZA PAÑOLETA"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "redonda",
+      "proposed": "redondo",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 19,
+      "confidence": 0.8571,
+      "simple_inflection_possible": false,
+      "examples": [
+        "paleta platica redonda 27038"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "tecaldo",
+      "proposed": "teclado",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 19,
+      "confidence": 0.8571,
+      "simple_inflection_possible": false,
+      "examples": [
+        "TECALDO+ MOUSE INALAMBRICO CBE-10 KEYWIN"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "numerico",
+      "proposed": "numero",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 18,
+      "confidence": 0.8571,
+      "simple_inflection_possible": false,
+      "examples": [
+        "TECLADO NUMERICO"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "payaso",
+      "proposed": "payasito",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 2,
+      "canonical_frequency": 18,
+      "confidence": 0.8571,
+      "simple_inflection_possible": false,
+      "examples": [
+        "NARIZ  DE CAUCHO PAYASO RATON",
+        "NARIZ DE PAYASO ESPUMA"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "fashiom",
+      "proposed": "fashion",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 16,
+      "confidence": 0.8571,
+      "simple_inflection_possible": false,
+      "examples": [
+        "fashiom jewelry set moñas  A 909"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "manivela",
+      "proposed": "manila",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 16,
+      "confidence": 0.8571,
+      "simple_inflection_possible": false,
+      "examples": [
+        "TAJALAPIZ MANIVELA ABEJA"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "primeera",
+      "proposed": "primer",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 16,
+      "confidence": 0.8571,
+      "simple_inflection_possible": false,
+      "examples": [
+        "BANDERINES ADHESIVOS  PRIMEERA  STITSCH"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "primeras",
+      "proposed": "primer",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 3,
+      "canonical_frequency": 16,
+      "confidence": 0.8571,
+      "simple_inflection_possible": true,
+      "examples": [
+        "MIS PRIMERAS LECTURAS 19",
+        "MIS PRIMERAS FABULAS",
+        "MIS PRIMERAS FABULAS 2"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "primeros",
+      "proposed": "primer",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 16,
+      "confidence": 0.8571,
+      "simple_inflection_possible": false,
+      "examples": [
+        "LEITO MIS PRIMEROS TRAZOS"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "animal",
+      "proposed": "animales",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 3,
+      "canonical_frequency": 15,
+      "confidence": 0.8571,
+      "simple_inflection_possible": true,
+      "examples": [
+        "ANIMAL PUZZLE DINOSAURIO",
+        "LOTERIA 6 CARTONES C/CD ANIMAL INGLES ESPAÑOL",
+        "MARIMBA MADERA ANIMAL"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "caballo",
+      "proposed": "cabello",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 14,
+      "confidence": 0.8571,
+      "simple_inflection_possible": false,
+      "examples": [
+        "ARMO  CABALLO  GRANJA 24305 79P"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "disedno",
+      "proposed": "disenos",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 14,
+      "confidence": 0.8571,
+      "simple_inflection_possible": false,
+      "examples": [
+        "PINZA TICTAC DISEDÑO"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "geometricas",
+      "proposed": "geometrico",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 14,
+      "confidence": 0.8571,
+      "simple_inflection_possible": false,
+      "examples": [
+        "figuras geometricas foamy pointer"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "sellitos",
+      "proposed": "sellos",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 13,
+      "confidence": 0.8571,
+      "simple_inflection_possible": false,
+      "examples": [
+        "SET SELLITOS ESCOLAR"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "femeni",
+      "proposed": "femenino",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 12,
+      "confidence": 0.8571,
+      "simple_inflection_possible": false,
+      "examples": [
+        "CUADERNO MASTER SCRIBE  FEMENI"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "grafito",
+      "proposed": "grafico",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 2,
+      "canonical_frequency": 12,
+      "confidence": 0.8571,
+      "simple_inflection_possible": false,
+      "examples": [
+        "CAJA LAÌZ NORMA GRAFITO",
+        "LAPIZ NORMA GRAFITO P1440"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "incolor",
+      "proposed": "bicolor",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 2,
+      "canonical_frequency": 11,
+      "confidence": 0.8571,
+      "simple_inflection_possible": false,
+      "examples": [
+        "COLOR INCOLOR SCRIBE",
+        "COLOR SCRIBE  INCOLOR *15 D/PUNTA"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "carteras",
+      "proposed": "cartas",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 10,
+      "confidence": 0.8571,
+      "simple_inflection_possible": false,
+      "examples": [
+        "COSMETIQUERA * 5 CARTERAS"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "pompones",
+      "proposed": "pompon",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 2,
+      "canonical_frequency": 10,
+      "confidence": 0.8571,
+      "simple_inflection_possible": true,
+      "examples": [
+        "POMPONES COLORES PASTEL",
+        "paquete pompones de colores"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "tamgram",
+      "proposed": "tangram",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 3,
+      "canonical_frequency": 10,
+      "confidence": 0.8571,
+      "simple_inflection_possible": false,
+      "examples": [
+        "TAMGRAM MADERA 14*14",
+        "tamgram madera 11*11",
+        "tamgram madera 20 * 20"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "coronita",
+      "proposed": "corona",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 9,
+      "confidence": 0.8571,
+      "simple_inflection_possible": false,
+      "examples": [
+        "CAJA CERVEZA CORONITA"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "delgada",
+      "proposed": "delgado",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 3,
+      "canonical_frequency": 8,
+      "confidence": 0.8571,
+      "simple_inflection_possible": false,
+      "examples": [
+        "BALSO LAMINA 2*100*5 DELGADA",
+        "SILICONA DELGADA",
+        "silicona barra delgada offiesco 800 grs"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "fruticas",
+      "proposed": "frutas",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 3,
+      "canonical_frequency": 8,
+      "confidence": 0.8571,
+      "simple_inflection_possible": false,
+      "examples": [
+        "Kit Suero Y Brillo Fruticas Ref KSB2285",
+        "Kit Suero Y Brillo Fruticas Ref KSB2285",
+        "PORTAMINAS DE FRUTICAS"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "kilometr",
+      "proposed": "kilome",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 2,
+      "canonical_frequency": 8,
+      "confidence": 0.8571,
+      "simple_inflection_possible": false,
+      "examples": [
+        "BOLIGRAFO KILOMETR RECTRACTIL 100 COLORES SURTIDOS",
+        "BOLIGRAFO KILOMETR RETRACTIL 100  CAJA"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "llavera",
+      "proposed": "llavero",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 8,
+      "confidence": 0.8571,
+      "simple_inflection_possible": false,
+      "examples": [
+        "LLAVERA CAPIBARA"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "matematico",
+      "proposed": "matematicas",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 2,
+      "canonical_frequency": 8,
+      "confidence": 0.8571,
+      "simple_inflection_possible": false,
+      "examples": [
+        "MONOSILABO MATEMATICO",
+        "TAJALAPIZ  CON SELLO MATEMATICO"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "cartuvera",
+      "proposed": "cartuchera",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 92,
+      "confidence": 0.8421,
+      "simple_inflection_possible": false,
+      "examples": [
+        "CARTUVERA NIÑA A-2221"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "ergonomico",
+      "proposed": "economico",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 2,
+      "canonical_frequency": 55,
+      "confidence": 0.8421,
+      "simple_inflection_possible": false,
+      "examples": [
+        "CAJA *6 LAPIZ ERGONOMICO",
+        "LAPIZ ERGONOMICO PRIMAVERA"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "ergonomica",
+      "proposed": "economica",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 29,
+      "confidence": 0.8421,
+      "simple_inflection_possible": false,
+      "examples": [
+        "TIJERA ERGONOMICA M&M"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "didacticas",
+      "proposed": "didactico",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 16,
+      "confidence": 0.8421,
+      "simple_inflection_possible": false,
+      "examples": [
+        "cartas didacticas DOS"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "hologram",
+      "proposed": "hologramada",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 11,
+      "confidence": 0.8421,
+      "simple_inflection_possible": false,
+      "examples": [
+        "BOLSA REGALO HOLOGRAM JUMBO"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "coleccion",
+      "proposed": "collection",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 3,
+      "canonical_frequency": 8,
+      "confidence": 0.8421,
+      "simple_inflection_possible": false,
+      "examples": [
+        "CARRO COLECCION *1",
+        "CARRO COLECCION *15",
+        "CARRO COLECCION *3"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "coleecion",
+      "proposed": "collection",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 8,
+      "confidence": 0.8421,
+      "simple_inflection_possible": false,
+      "examples": [
+        "CARROS *3 COLEECION"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "periodista",
+      "proposed": "periodica",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 8,
+      "confidence": 0.8421,
+      "simple_inflection_possible": false,
+      "examples": [
+        "ESCARAPELA PERIODISTA 1034 DE 14.5*11"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "tematica",
+      "proposed": "matematicas",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 8,
+      "confidence": 0.8421,
+      "simple_inflection_possible": false,
+      "examples": [
+        "loteria tematica 2702"
+      ],
+      "approved": false
+    },
+    {
+      "observed": "transfor",
+      "proposed": "transformer",
+      "candidate_type": "spelling_alias_candidate",
+      "frequency": 1,
+      "canonical_frequency": 8,
+      "confidence": 0.8421,
+      "simple_inflection_possible": false,
+      "examples": [
+        "CARRO BOMBERO TRANSFOR 9915"
+      ],
+      "approved": false
+    }
+  ],
+  "semantic_candidates": [
+    {
+      "observed": "papel para diploma",
+      "proposed": [
+        "opalina",
+        "pergamino"
+      ],
+      "candidate_type": "use_case",
+      "confidence": 0.78,
+      "evidence": "Relación de uso; requiere validación comercial.",
+      "approved": false
+    },
+    {
+      "observed": "papel para cartel",
+      "proposed": [
+        "cartulina",
+        "papel kraft",
+        "papel bond"
+      ],
+      "candidate_type": "use_case",
+      "confidence": 0.72,
+      "evidence": "Relación de uso; depende del tipo de cartel.",
+      "approved": false
+    },
+    {
+      "observed": "algo para pegar icopor",
+      "proposed": [
+        "pegante para icopor",
+        "adhesivo para poliestireno"
+      ],
+      "candidate_type": "use_case",
+      "confidence": 0.82,
+      "evidence": "Relación funcional; validar productos compatibles.",
+      "approved": false
+    }
+  ]
+}

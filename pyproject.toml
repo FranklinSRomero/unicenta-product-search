@@ -1,0 +1,111 @@
+[project]
+name = "consulta-productos"
+version = "0.1.0"
+description = "Aplicación de escritorio para consulta de productos en MariaDB"
+readme = "README.md"
+requires-python = "==3.8.*"
+dependencies = [
+    "PyQt5==5.15.10",
+    "PyMySQL==1.1.0",
+    "rapidfuzz==3.9.1",
+    "python-dotenv==1.0.1",
+    "pyyaml==6.0.1",
+    "packaging==23.2",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest==7.4.4",
+    "pytest-qt==4.2.0",
+    "pytest-cov==4.1.0",
+    "mypy==1.8.0",
+    "types-PyMySQL==1.0.10",
+    "types-PyYAML==6.0.12",
+    "ruff==0.1.14",
+    "pyinstaller==6.3.0",
+]
+
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["consulta_productos*"]
+
+[tool.mypy]
+python_version = "3.8"
+strict = true
+warn_unused_configs = true
+warn_unreachable = true
+show_error_codes = true
+pretty = true
+disallow_any_generics = true
+disallow_subclassing_any = true
+no_implicit_optional = true
+warn_return_any = true
+namespace_packages = true
+explicit_package_bases = true
+mypy_path = "src"
+
+[[tool.mypy.overrides]]
+module = "PyQt5.*"
+ignore_missing_imports = true
+
+[[tool.mypy.overrides]]
+module = "pymysql.*"
+ignore_missing_imports = true
+
+[[tool.mypy.overrides]]
+module = "rapidfuzz.*"
+ignore_missing_imports = true
+
+[[tool.mypy.overrides]]
+module = "dotenv.*"
+ignore_missing_imports = true
+
+[[tool.mypy.overrides]]
+module = "yaml"
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = "test_*.py"
+python_classes = "Test*"
+python_functions = "test_*"
+addopts = "-v --strict-markers --strict-config -x"
+markers = [
+    "unit: Unit tests",
+    "integration: Integration tests",
+    "performance: Performance tests",
+]
+
+[tool.ruff]
+target-version = "py38"
+line-length = 120
+select = [
+    "E", "F", "I", "N", "W", "UP", "B", "C4", "SIM", "T20", "ARG", "PTH",
+]
+ignore = [
+    "E501", "B008", "C901", "T201", "T203", "PTH123",
+    "UP006", "UP007", "UP037", "B904", "SIM105", "SIM108",
+]
+per-file-ignores = { "tests/**/*" = ["S101", "T201", "T203"] }
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
+skip-magic-trailing-comma = false
+
+[tool.coverage.run]
+source = ["src/consulta_productos"]
+omit = ["tests/*", "src/consulta_productos/__main__.py"]
+
+[tool.coverage.report]
+exclude-lines = [
+    "pragma: no cover",
+    "def __repr__",
+    "raise AssertionError",
+    "raise NotImplementedError",
+    "if __name__ == .__main__.:",
+]

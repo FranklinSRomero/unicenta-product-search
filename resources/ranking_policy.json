@@ -1,0 +1,21 @@
+{
+  "code_exact": 1000,
+  "reference_exact": 950,
+  "code_prefix": 880,
+  "reference_prefix": 850,
+  "name_exact": 800,
+  "name_prefix": 750,
+  "full_phrase_in_name": 700,
+  "all_terms_in_name": 600,
+  "name_and_category": 500,
+  "name_and_supplier": 450,
+  "literal_synonym": 350,
+  "use_case_expansion": 300,
+  "fuzzy_match_min": 200,
+  "fuzzy_match_max": 299,
+  "penalties": {
+    "missing_query_term": -120,
+    "fuzzy_edit": -35,
+    "only_description_match": -80
+  }
+}

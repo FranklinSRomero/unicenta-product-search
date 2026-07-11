@@ -1,0 +1,206 @@
+{
+  "version": 1,
+  "presentations": [
+    {
+      "canonical": "caja",
+      "aliases": [
+        "box"
+      ],
+      "observed_product_count": 338
+    },
+    {
+      "canonical": "set",
+      "aliases": [
+        "juego"
+      ],
+      "observed_product_count": 199
+    },
+    {
+      "canonical": "unidad",
+      "aliases": [
+        "und",
+        "unid",
+        "uni"
+      ],
+      "observed_product_count": 185
+    },
+    {
+      "canonical": "paquete",
+      "aliases": [
+        "pqte",
+        "paqte",
+        "pack"
+      ],
+      "observed_product_count": 150
+    },
+    {
+      "canonical": "bolsa",
+      "aliases": [
+        "bag"
+      ],
+      "observed_product_count": 132
+    },
+    {
+      "canonical": "block",
+      "aliases": [
+        "bloc"
+      ],
+      "observed_product_count": 128
+    },
+    {
+      "canonical": "hojas",
+      "aliases": [
+        "hjs"
+      ],
+      "observed_product_count": 68
+    },
+    {
+      "canonical": "kit",
+      "aliases": [],
+      "observed_product_count": 66
+    },
+    {
+      "canonical": "gramos",
+      "aliases": [
+        "gr",
+        "grs"
+      ],
+      "observed_product_count": 55
+    },
+    {
+      "canonical": "milimetros",
+      "aliases": [
+        "mm"
+      ],
+      "observed_product_count": 55
+    },
+    {
+      "canonical": "sobre",
+      "aliases": [],
+      "observed_product_count": 54
+    },
+    {
+      "canonical": "hoja",
+      "aliases": [
+        "hj"
+      ],
+      "observed_product_count": 43
+    },
+    {
+      "canonical": "pliego",
+      "aliases": [],
+      "observed_product_count": 43
+    },
+    {
+      "canonical": "centimetros",
+      "aliases": [
+        "cm"
+      ],
+      "observed_product_count": 37
+    },
+    {
+      "canonical": "blister",
+      "aliases": [
+        "blíster"
+      ],
+      "observed_product_count": 31
+    },
+    {
+      "canonical": "estuche",
+      "aliases": [
+        "case"
+      ],
+      "observed_product_count": 31
+    },
+    {
+      "canonical": "metros",
+      "aliases": [
+        "mt",
+        "mts"
+      ],
+      "observed_product_count": 26
+    },
+    {
+      "canonical": "piezas",
+      "aliases": [
+        "pcs",
+        "pza",
+        "pzas"
+      ],
+      "observed_product_count": 20
+    },
+    {
+      "canonical": "rollo",
+      "aliases": [
+        "roll"
+      ],
+      "observed_product_count": 20
+    },
+    {
+      "canonical": "mililitros",
+      "aliases": [
+        "ml"
+      ],
+      "observed_product_count": 19
+    },
+    {
+      "canonical": "resma",
+      "aliases": [],
+      "observed_product_count": 15
+    },
+    {
+      "canonical": "tarro",
+      "aliases": [],
+      "observed_product_count": 11
+    },
+    {
+      "canonical": "botella",
+      "aliases": [],
+      "observed_product_count": 9
+    },
+    {
+      "canonical": "combo",
+      "aliases": [],
+      "observed_product_count": 6
+    },
+    {
+      "canonical": "tubo",
+      "aliases": [],
+      "observed_product_count": 5
+    },
+    {
+      "canonical": "docena",
+      "aliases": [
+        "12 unidades"
+      ],
+      "observed_product_count": 4
+    },
+    {
+      "canonical": "frasco",
+      "aliases": [],
+      "observed_product_count": 4
+    },
+    {
+      "canonical": "par",
+      "aliases": [
+        "pareja"
+      ],
+      "observed_product_count": 3
+    },
+    {
+      "canonical": "libra",
+      "aliases": [
+        "lb"
+      ],
+      "observed_product_count": 2
+    },
+    {
+      "canonical": "litros",
+      "aliases": [
+        "lt",
+        "lts"
+      ],
+      "observed_product_count": 0
+    }
+  ]
+}

@@ -68,6 +68,18 @@ ignore_missing_imports = true
 module = "yaml"
 ignore_missing_imports = true
 
+[[tool.mypy.overrides]]
+module = "packaging.*"
+ignore_missing_imports = true
+
+[[tool.mypy.overrides]]
+module = "winreg"
+ignore_missing_imports = true
+
+[[tool.mypy.overrides]]
+module = "ctypes.*"
+ignore_missing_imports = true
+
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 python_files = "test_*.py"

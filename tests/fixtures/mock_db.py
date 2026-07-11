@@ -59,7 +59,7 @@ def patch_database_connection(
 
 
 @pytest.fixture(scope="function")
-def mock_db() -> MagicMock:
+def mock_db() -> Generator[MagicMock, None, None]:
     """Fixture pytest que provee un DatabaseConnection mockeado.
 
     La conexion mockeada devuelve resultados vacios por defecto.

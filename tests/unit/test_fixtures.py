@@ -1,6 +1,8 @@
 """Pruebas unitarias para fixtures compartidos (conftest + mock_db)."""
 from __future__ import annotations
 
+from typing import Any
+
 import pytest
 from consulta_productos.config.settings import AppConfig, DatabaseConfig
 from consulta_productos.domain.catalog import CatalogSnapshot
@@ -60,7 +62,7 @@ class TestMockDb:
             assert mock_conn.test_connection() is True
 
     @pytest.mark.unit
-    def test_mock_db_fixture(self, mock_db) -> None:
+    def test_mock_db_fixture(self, mock_db: Any) -> None:
         """mock_db fixture debe proveer un DatabaseConnection mockeado."""
         assert mock_db.test_connection() is True
         assert mock_db.execute() == []
@@ -89,7 +91,7 @@ class TestSharedFixtures:
         assert sample_result.session_id == "s001"
 
     @pytest.mark.unit
-    def test_engine_stub_fixture(self, engine_stub) -> None:
+    def test_engine_stub_fixture(self, engine_stub: Any) -> None:
         """engine_stub debe ser un mock de SearchEngine."""
         from consulta_productos.search.engine import SearchEngine
 

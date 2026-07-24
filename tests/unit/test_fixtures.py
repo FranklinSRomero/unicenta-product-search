@@ -36,8 +36,10 @@ class TestTempConfig:
         assert temp_config.max_search_results == 100
 
     @pytest.mark.unit
-    def test_load_applies_database_environment_overrides(self, monkeypatch: pytest.MonkeyPatch, tmp_path: Path) -> None:
-        """Las variables de entorno permiten configurar una instalación sin guardar secretos."""
+    def test_load_applies_database_environment_overrides(
+        self, monkeypatch: pytest.MonkeyPatch, tmp_path: Path
+    ) -> None:
+        """Las variables de entorno prevalecen sobre archivo y almacén seguro."""
         monkeypatch.setattr(AppConfig, "config_file", tmp_path / "missing-config.json")
         monkeypatch.setenv("DB_HOST", "database.example.test")
         monkeypatch.setenv("DB_PORT", "3307")
@@ -82,6 +84,7 @@ class TestMockDb:
     def test_patch_database_connection_context(self) -> None:
         """patch_database_connection debe parchear DatabaseConnection."""
         with patch_database_connection() as mock_conn:
+
             assert mock_conn.test_connection() is True
 
     @pytest.mark.unit
@@ -116,12 +119,11 @@ class TestSharedFixtures:
     @pytest.mark.unit
     def test_engine_stub_fixture(self, engine_stub: Any) -> None:
         """engine_stub debe ser un mock de SearchEngine."""
+
         # Debe tener _catalog con version
         assert engine_stub._catalog.version == 1
 
         # search() debe devolver SearchResult
-        from consulta_productos.domain.search_query import SearchResult as SearchResultType
-
         result = engine_stub.search()
-        assert isinstance(result, SearchResultType)
+        assert isinstance(result, SearchResult)
         assert result.total_count == 1

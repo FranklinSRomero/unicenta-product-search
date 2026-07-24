@@ -26,9 +26,10 @@ _COLUMNS_SPEC: Dict[str, str] = {
     "code": "Código",
     "name": "Nombre",
     "reference": "Referencia",
-    "price_sell": "Precio",
+    "price_sell": "Precio de venta",
     "stock_total": "Stock",
     "uom_name": "UOM",
+    "product_type": "Tipo / Combo",
     "category_name": "Categoría",
     "supplier_name": "Proveedor",
 }
@@ -55,7 +56,6 @@ class SettingsDialog(_BaseDialog):
         self.setWindowTitle("Configuración")
         self.setMinimumWidth(480)
         self.setMinimumHeight(380)
-        self.setModal(True)
 
         self._setup_ui()
         self._load_settings()

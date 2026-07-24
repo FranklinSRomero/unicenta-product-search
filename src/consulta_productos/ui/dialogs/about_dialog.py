@@ -29,11 +29,10 @@ class AboutDialog(_BaseDialog):
 
         app = QApplication.instance()
         app_name = app.applicationName() if app is not None else "ConsultaProductos"
-        app_version = app.applicationVersion() if app is not None else "0.1.0"
+        app_version = app.applicationVersion() if app is not None else "0.1.1"
 
         self.setWindowTitle(f"Acerca de {app_name}")
         self.setMinimumWidth(360)
-        self.setModal(True)
 
         # Título
         title = QLabel(app_name)

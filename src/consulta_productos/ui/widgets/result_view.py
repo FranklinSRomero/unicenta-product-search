@@ -15,14 +15,18 @@ from PyQt5.QtWidgets import (
 )
 
 from consulta_productos.domain.product import Product
+from consulta_productos.domain.product_sort import ProductSortState
 from consulta_productos.ui.widgets.product_model import ProductTableModel
+
+_ASCENDING_ORDER = getattr(Qt, "AscendingOrder")  # noqa: B009
+_DESCENDING_ORDER = getattr(Qt, "DescendingOrder")  # noqa: B009
+_SELECTED_STATE = getattr(QStyle, "State_Selected")  # noqa: B009
 
 _STOCK_COLORS = {
     "POSITIVO": QColor("#2e7d32"),
     "NEGATIVO": QColor("#c62828"),
     "CERO": QColor("#757575"),
 }
-_SELECTED_STATE = getattr(QStyle, "State_Selected")  # noqa: B009
 
 
 class ProductDelegate(QStyledItemDelegate):
@@ -64,6 +68,8 @@ class ResultTableView(QTableView):
     def __init__(self, parent: Optional[QWidget] = None) -> None:
         super().__init__(parent)
         self._model = ProductTableModel(self)
+        self._sort_column = ProductTableModel.COL_NAME
+        self._sort_order = _ASCENDING_ORDER
         self.setModel(self._model)
         self.setItemDelegate(ProductDelegate(self))
 
@@ -83,8 +89,15 @@ class ResultTableView(QTableView):
         if header is not None:
             header.setStretchLastSection(True)
             header.setSectionsClickable(True)
+            header.setSortIndicatorShown(True)
+            header.setSortIndicator(self._sort_column, self._sort_order)
+            header.sectionClicked.connect(self._on_header_clicked)
             for col in range(len(ProductTableModel.COLUMNS)):
                 header.resizeSection(col, ProductTableModel.COLUMNS[col][1])
+
+        # El precio de compra es información sensible y permanece oculto
+        # hasta que el usuario lo revele expresamente.
+        self.setColumnHidden(ProductTableModel.COL_PRICE_BUY, True)
 
         # Conexiones
         self.doubleClicked.connect(self._on_double_clicked)
@@ -94,6 +107,18 @@ class ResultTableView(QTableView):
         self._model.set_products(products)
         self.resizeRowsToContents()
 
+    def set_purchase_price_visible(self, visible: bool) -> None:
+        """Mostrar u ocultar la columna de precio de compra."""
+        self.setColumnHidden(ProductTableModel.COL_PRICE_BUY, not visible)
+
+    def set_visible_columns(self, column_keys: List[str]) -> None:
+        """Aplicar preferencias de columnas sin revelar precio de compra."""
+        visible = set(column_keys)
+        for index, key in enumerate(ProductTableModel.COLUMN_KEYS):
+            if key == "price_buy":
+                continue
+            self.setColumnHidden(index, key not in visible)
+
     def product_at(self, row: int) -> Optional[Product]:
         return self._model.product_at(row)
 
@@ -102,6 +127,28 @@ class ResultTableView(QTableView):
         return self._model.products
 
     # --- Internos ---
+
+    def _on_header_clicked(self, column: int) -> None:
+        """Ordenar al hacer clic y alternar la dirección en clics sucesivos."""
+        if not 0 <= column < len(ProductTableModel.COLUMN_KEYS):
+            return
+
+        key = ProductTableModel.COLUMN_KEYS[column]
+        current_state = ProductSortState(
+            key=ProductTableModel.COLUMN_KEYS[self._sort_column],
+            descending=self._sort_order == _DESCENDING_ORDER,
+        )
+        next_state = current_state.next_for(key)
+
+        self._sort_column = column
+        self._sort_order = (
+            _DESCENDING_ORDER if next_state.descending else _ASCENDING_ORDER
+        )
+        self._model.sort(self._sort_column, self._sort_order)
+
+        header = self.horizontalHeader()
+        if header is not None:
+            header.setSortIndicator(self._sort_column, self._sort_order)
 
     def _on_double_clicked(self, index: QModelIndex) -> None:
         product = self._model.product_at(index.row())

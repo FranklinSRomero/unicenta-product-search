@@ -39,6 +39,7 @@ class TestConnectionDialog:
         assert hasattr(dialog, "database_edit")
         assert hasattr(dialog, "user_edit")
         assert hasattr(dialog, "password_edit")
+        assert hasattr(dialog, "remember_password_check")
         assert hasattr(dialog, "location_edit")
 
         dialog.close()
@@ -60,8 +61,25 @@ class TestConnectionDialog:
         assert dialog.database_edit.text() == "mydb"
         assert dialog.user_edit.text() == "admin"
         assert dialog.password_edit.text() == "secret"
+        assert dialog.remember_password_check.isChecked() is True
         assert dialog.location_edit.text() == "5"
 
+        dialog.close()
+
+
+    @pytest.mark.unit
+    def test_remember_password_preference_updates_config(self, qtbot: Any) -> None:
+        """La casilla debe controlar si la credencial se persiste tras conectar."""
+        from consulta_productos.ui.dialogs import ConnectionDialog
+
+        config = DatabaseConfig(remember_password=True)
+        dialog = ConnectionDialog(config)
+        qtbot.addWidget(dialog)
+
+        dialog.remember_password_check.setChecked(False)
+        dialog._on_field_changed()
+
+        assert dialog._modified_config.remember_password is False
         dialog.close()
 
     @pytest.mark.unit
@@ -297,6 +315,7 @@ class TestSettingsDialog:
                 break
 
         if config_ok:
+            dialog.accept()
             config = dialog.get_settings()
             assert config is not None
 

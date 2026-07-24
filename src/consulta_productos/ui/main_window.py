@@ -9,12 +9,14 @@ from PyQt5.QtGui import QCloseEvent, QKeySequence
 from PyQt5.QtWidgets import (
     QAction,
     QApplication,
+    QHBoxLayout,
     QLabel,
     QMainWindow,
     QMessageBox,
     QShortcut,
     QSplitter,
     QStatusBar,
+    QToolButton,
     QVBoxLayout,
     QWidget,
 )
@@ -73,6 +75,13 @@ class MainWindow(QMainWindow):
         self._status_label = QLabel("Inicializando...")
         self._count_label = QLabel("")
         self._time_label = QLabel("")
+        self._purchase_price_toggle = QToolButton()
+        self._purchase_price_toggle.setText("👁 Precio compra")
+        self._purchase_price_toggle.setCheckable(True)
+        self._purchase_price_toggle.setChecked(False)
+        self._purchase_price_toggle.setToolTip(
+            "Mostrar temporalmente la columna de precio de compra"
+        )
 
         self._setup_ui()
         self._setup_shortcuts()
@@ -95,8 +104,11 @@ class MainWindow(QMainWindow):
         main_layout.setContentsMargins(8, 8, 8, 8)
         main_layout.setSpacing(6)
 
-        # Barra de búsqueda
-        main_layout.addWidget(self._search_bar)
+        # Barra de búsqueda y control de información sensible
+        search_row = QHBoxLayout()
+        search_row.addWidget(self._search_bar, 1)
+        search_row.addWidget(self._purchase_price_toggle)
+        main_layout.addLayout(search_row)
 
         # Splitter: facetas | resultados
         splitter = QSplitter(Qt.Horizontal)  # type: ignore[attr-defined]
@@ -175,6 +187,9 @@ class MainWindow(QMainWindow):
         self._search_bar.search_requested.connect(self._on_search)
         self._facet_panel.filter_changed.connect(self._on_filter_changed)
         self._result_view.product_activated.connect(self._on_product_activated)
+        self._purchase_price_toggle.toggled.connect(
+            self._on_purchase_price_visibility_changed
+        )
 
     # --- Inicialización ---
 
@@ -198,7 +213,14 @@ class MainWindow(QMainWindow):
                 protector=ProtectedPatternMatcher(),
             )
 
-            self._session_manager = SearchSessionManager(engine=engine)
+            from consulta_productos.config.settings import settings
+
+            self._result_view.set_visible_columns(list(settings.visible_columns))
+            self._session_manager = SearchSessionManager(
+                engine=engine,
+                debounce_ms=settings.debounce_ms,
+                max_workers=settings.search_workers,
+            )
             self._session_manager.result_ready.connect(self._on_result_ready)
             self._session_manager.search_error.connect(self._on_search_error)
             self._session_id = self._session_manager.create_session()
@@ -207,6 +229,8 @@ class MainWindow(QMainWindow):
             self._count_label.setText(f"{count} productos")
             self._status_label.setText("Listo")
             logger.info("Catálogo cargado: %d productos", count)
+            # Cargar el catálogo inicial y sus facetas aunque no exista texto.
+            self._on_search("")
         except Exception as e:
             logger.error("Error al inicializar: %s", e)
             self._status_label.setText("Error de inicialización")
@@ -221,11 +245,6 @@ class MainWindow(QMainWindow):
             return
 
         query = query.strip()
-        if not query:
-            self._result_view.set_products([])
-            self.update_status(0, 0.0)
-            return
-
         self._session_manager.search(
             session_id=self._session_id,
             query=query,
@@ -236,7 +255,7 @@ class MainWindow(QMainWindow):
     def _on_filter_changed(self, filters: FilterState) -> None:
         """Manejar cambio de filtros."""
         query = self._search_bar.text.strip()
-        if not query or self._session_manager is None or self._session_id is None:
+        if self._session_manager is None or self._session_id is None:
             return
 
         self._session_manager.search(
@@ -266,6 +285,15 @@ class MainWindow(QMainWindow):
         logger.error("Error en búsqueda: %s", error_msg)
         self._status_label.setText(f"Error: {error_msg}")
 
+    def _on_purchase_price_visibility_changed(self, visible: bool) -> None:
+        """Revelar u ocultar el precio de compra de forma explícita."""
+        self._result_view.set_purchase_price_visible(visible)
+        self._purchase_price_toggle.setToolTip(
+            "Ocultar la columna de precio de compra"
+            if visible
+            else "Mostrar temporalmente la columna de precio de compra"
+        )
+
     def _on_product_activated(self, product: Product) -> None:
         """Manejar doble clic en producto — mostrar ProductDetailDialog."""
         logger.debug("Producto activado: %s - %s", product.code, product.name)
@@ -288,11 +316,31 @@ class MainWindow(QMainWindow):
 
         settings.database = config
         settings.save()
+        credential_saved = settings.remember_database_password()
         logger.info("Configuración de conexión actualizada")
+
+        if config.remember_password and not credential_saved:
+            QMessageBox.warning(
+                self,
+                "Conexión",
+                "La configuración se guardó, pero no fue posible recordar la "
+                "contraseña porque no hay un almacén seguro disponible.\n\n"
+                "En Linux instale 'secret-tool' (paquete libsecret) o continúe "
+                "usando la variable DB_PASSWORD.",
+            )
+            return
+
+        password_message = (
+            "La contraseña quedó guardada en el almacén seguro del sistema."
+            if config.remember_password
+            else "La contraseña guardada fue eliminada y solo se usará durante esta sesión."
+        )
         QMessageBox.information(
             self,
             "Conexión",
-            "Configuración de conexión guardada.\nReinicie la aplicación para aplicar los cambios.",
+            "Configuración de conexión guardada.\n"
+            f"{password_message}\n"
+            "Reinicie la aplicación para aplicar los cambios.",
         )
 
     def _show_settings_dialog(self) -> None:
@@ -300,7 +348,7 @@ class MainWindow(QMainWindow):
         from consulta_productos.config.settings import settings
 
         dialog = SettingsDialog(config=settings, parent=self)
-        if dialog.exec_() == SettingsDialog.DialogCode.Accepted:
+        if dialog.exec_() == SettingsDialog.Accepted:
             applied = dialog.get_settings()
             if applied is not None:
                 from consulta_productos.config.settings import settings as app_settings
@@ -310,6 +358,11 @@ class MainWindow(QMainWindow):
                 app_settings.search_workers = applied.search_workers
                 app_settings.visible_columns = applied.visible_columns
                 app_settings.save()
+                self._result_view.set_visible_columns(list(applied.visible_columns))
+                # La preferencia de columnas no revela automáticamente el precio de compra.
+                self._result_view.set_purchase_price_visible(
+                    self._purchase_price_toggle.isChecked()
+                )
                 logger.info("Configuración actualizada")
 
     def _show_about_dialog(self) -> None:

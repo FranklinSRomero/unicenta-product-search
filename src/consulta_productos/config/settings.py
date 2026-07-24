@@ -2,12 +2,21 @@
 from __future__ import annotations
 
 import json
+import logging
 import os
 from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Any, Dict, Optional, Tuple
 
 from dotenv import load_dotenv
+
+from consulta_productos.config.credential_store import (
+    CredentialStore,
+    CredentialStoreError,
+    create_credential_store,
+)
+
+logger = logging.getLogger(__name__)
 
 
 @dataclass
@@ -19,6 +28,7 @@ class DatabaseConfig:
     database: str = ""
     user: str = ""
     password: str = ""
+    remember_password: bool = True
     location_id: str = "0"
     connect_timeout: int = 5
     read_timeout: int = 30
@@ -41,6 +51,7 @@ class AppConfig:
             "price_sell",
             "stock_total",
             "uom_name",
+            "product_type",
         )
     )
     restore_sessions: bool = True
@@ -66,7 +77,7 @@ class AppConfig:
         return Path(base) / "ConsultaProductos" / "logs"
 
     def load(self) -> None:
-        """Cargar configuración desde archivo y variables de entorno."""
+        """Cargar configuración, secretos seguros y anulaciones de entorno."""
         load_dotenv()
         if self.config_file.exists():
             try:
@@ -80,11 +91,25 @@ class AppConfig:
         database.host = os.environ.get("DB_HOST", database.host)
         database.database = os.environ.get("DB_NAME", database.database)
         database.user = os.environ.get("DB_USER", database.user)
-        database.password = os.environ.get("DB_PASSWORD", database.password)
         database.location_id = os.environ.get("LOCATION_ID", database.location_id)
         env_port = os.environ.get("DB_PORT")
         if env_port and env_port.isdigit():
             database.port = int(env_port)
+
+        # DB_PASSWORD conserva prioridad para despliegues administrados.
+        # Si no existe, recuperar el secreto del almacén seguro del sistema.
+        env_password = os.environ.get("DB_PASSWORD")
+        if env_password is not None:
+            database.password = env_password
+        elif database.remember_password:
+            try:
+                store = self._create_credential_store()
+                if store.available:
+                    saved_password = store.load_password()
+                    if saved_password is not None:
+                        self.database.password = saved_password
+            except (CredentialStoreError, OSError) as exc:
+                logger.warning("No se pudo recuperar la contraseña guardada: %s", exc)
 
     def save(self) -> None:
         """Guardar configuración (sin contraseña)."""
@@ -94,6 +119,7 @@ class AppConfig:
             "port": self.database.port,
             "database": self.database.database,
             "user": self.database.user,
+            "remember_password": self.database.remember_password,
             "location_id": self.database.location_id,
             "connect_timeout": self.database.connect_timeout,
             "window_geometry": self.window_geometry,
@@ -106,11 +132,51 @@ class AppConfig:
         with open(self.config_file, "w", encoding="utf-8") as f:
             json.dump(data, f, indent=2)
 
+    def _create_credential_store(self) -> CredentialStore:
+        """Crear el almacén seguro correspondiente a la plataforma actual."""
+        return create_credential_store(self.config_dir)
+
+    def remember_database_password(self) -> bool:
+        """Guardar o eliminar la contraseña según la preferencia del usuario.
+
+        La contraseña nunca se escribe en ``config.json``. Devuelve ``True`` si
+        la operación solicitada quedó atendida y ``False`` si no existe un
+        backend seguro o este rechazó la operación.
+        """
+        store = self._create_credential_store()
+
+        if not self.database.remember_password:
+            if not store.available:
+                return True
+            try:
+                store.delete_password()
+                return True
+            except (CredentialStoreError, OSError) as exc:
+                logger.warning("No se pudo eliminar la contraseña guardada: %s", exc)
+                return False
+
+        if not store.available:
+            logger.warning("No hay un almacén seguro disponible para recordar la contraseña")
+            return False
+
+        try:
+            if self.database.password:
+                store.save_password(self.database.password)
+            else:
+                store.delete_password()
+            return True
+        except (CredentialStoreError, OSError) as exc:
+            logger.warning("No se pudo guardar la contraseña de forma segura: %s", exc)
+            return False
+
     def _apply_dict(self, data: Dict[str, Any]) -> None:
         self.database.host = data.get("host", self.database.host)
         self.database.port = data.get("port", self.database.port)
         self.database.database = data.get("database", self.database.database)
         self.database.user = data.get("user", self.database.user)
+        self.database.remember_password = data.get(
+            "remember_password", self.database.remember_password
+        )
         self.database.location_id = data.get("location_id", self.database.location_id)
         self.database.connect_timeout = data.get("connect_timeout", self.database.connect_timeout)
         self.window_geometry = tuple(data["window_geometry"]) if data.get("window_geometry") else None

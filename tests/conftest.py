@@ -86,11 +86,10 @@ def mock_db() -> MagicMock:
 @pytest.fixture
 def engine_stub(mocker: Any) -> Any:
     """Stub de SearchEngine que devuelve resultados predecibles."""
-    from consulta_productos.domain.search_query import SearchResult as SearchResultType
     from consulta_productos.search.engine import SearchEngine
 
     engine = mocker.MagicMock(spec=SearchEngine)
-    engine.search.return_value = SearchResultType(
+    engine.search.return_value = SearchResult(
         session_id="s0001",
         request_version=1,
         catalog_version=1,

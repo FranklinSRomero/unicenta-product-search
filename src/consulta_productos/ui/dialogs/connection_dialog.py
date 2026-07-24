@@ -7,6 +7,7 @@ from typing import Optional
 from PyQt5.QtCore import QObject, Qt, QThread, pyqtSignal, pyqtSlot
 from PyQt5.QtGui import QIntValidator
 from PyQt5.QtWidgets import (
+    QCheckBox,
     QDialogButtonBox,
     QFormLayout,
     QGroupBox,
@@ -64,6 +65,7 @@ class ConnectionDialog(_BaseDialog):
             database=config.database,
             user=config.user,
             password=config.password,
+            remember_password=config.remember_password,
             location_id=config.location_id,
         )
         self._modified_config = DatabaseConfig(
@@ -72,6 +74,7 @@ class ConnectionDialog(_BaseDialog):
             database=config.database,
             user=config.user,
             password=config.password,
+            remember_password=config.remember_password,
             location_id=config.location_id,
         )
         self._thread: Optional[QThread] = None
@@ -80,7 +83,6 @@ class ConnectionDialog(_BaseDialog):
 
         self.setWindowTitle("Conexión a Base de Datos")
         self.setMinimumWidth(420)
-        self.setModal(True)
 
         self._setup_ui()
 
@@ -114,6 +116,16 @@ class ConnectionDialog(_BaseDialog):
         self.password_edit.setPlaceholderText("contraseña")
         form.addRow("Contraseña:", self.password_edit)
 
+        self.remember_password_check = QCheckBox(
+            "Recordar contraseña de forma segura en este equipo"
+        )
+        self.remember_password_check.setChecked(self._config.remember_password)
+        self.remember_password_check.setToolTip(
+            "La contraseña no se guarda en config.json; se utiliza el almacén "
+            "seguro del sistema operativo."
+        )
+        form.addRow("", self.remember_password_check)
+
         self.location_edit = QLineEdit(self._config.location_id)
         self.location_edit.setPlaceholderText("0")
         form.addRow("ID Sucursal:", self.location_edit)
@@ -124,6 +136,7 @@ class ConnectionDialog(_BaseDialog):
         self.database_edit.textChanged.connect(self._on_field_changed)
         self.user_edit.textChanged.connect(self._on_field_changed)
         self.password_edit.textChanged.connect(self._on_field_changed)
+        self.remember_password_check.toggled.connect(self._on_field_changed)
         self.location_edit.textChanged.connect(self._on_field_changed)
 
         # Indicador de prueba
@@ -162,6 +175,7 @@ class ConnectionDialog(_BaseDialog):
         self._modified_config.database = self.database_edit.text()
         self._modified_config.user = self.user_edit.text()
         self._modified_config.password = self.password_edit.text()
+        self._modified_config.remember_password = self.remember_password_check.isChecked()
         self._modified_config.location_id = self.location_edit.text()
 
     def _on_connect(self) -> None:
@@ -200,6 +214,7 @@ class ConnectionDialog(_BaseDialog):
                 database=self._modified_config.database,
                 user=self._modified_config.user,
                 password=self._modified_config.password,
+                remember_password=self._modified_config.remember_password,
                 location_id=self._modified_config.location_id,
             )
             self.connection_accepted.emit(self._config)

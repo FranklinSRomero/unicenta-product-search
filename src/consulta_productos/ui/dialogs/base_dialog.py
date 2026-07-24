@@ -8,7 +8,6 @@ from PyQt5.QtWidgets import (
     QDialog,
     QDialogButtonBox,
     QHBoxLayout,
-    QLabel,
     QPushButton,
     QVBoxLayout,
     QWidget,
@@ -31,7 +30,7 @@ class _BaseDialog(QDialog):
         super().__init__(parent)
         self.setWindowFlags(self.windowFlags() | Qt.Dialog)  # type: ignore[attr-defined]
         self.setModal(True)
-        self.setAttribute(Qt.WidgetAttribute.WA_DeleteOnClose)
+        self.setAttribute(getattr(Qt, "WA_DeleteOnClose"))  # noqa: B009
 
     def center_on_parent(self) -> None:
         """Centrar el diálogo sobre el widget padre."""
@@ -70,9 +69,12 @@ class _BaseDialog(QDialog):
         else:
             button_box = QDialogButtonBox()
             for spec in buttons:
-                btn = cast(QPushButton, button_box.addButton(spec["texto"], spec["rol"]))
+                btn = cast(
+                    QPushButton,
+                    button_box.addButton(spec["texto"], spec["rol"]),
+                )
                 callback = spec.get("conectado")
-                if callback is not None and btn is not None:
+                if callback is not None:
                     btn.clicked.connect(callback)
         return button_box
 
@@ -91,17 +93,16 @@ class _BaseDialog(QDialog):
         layout.addWidget(content_widget)
         layout.addSpacing(8)
         layout.addWidget(button_box)
-        self.setLayout(layout)
 
     def _make_form_field(
         self,
-        label: str,
+        _label: str,
         widget: QWidget,
     ) -> QWidget:
         """Crear un campo de formulario con layout horizontal.
 
         Args:
-            label: Texto de la etiqueta.
+            _label: Texto de la etiqueta.
             widget: Widget de entrada (QLineEdit, QComboBox, etc.).
 
         Returns:
@@ -111,7 +112,6 @@ class _BaseDialog(QDialog):
         row = QWidget()
         layout = QHBoxLayout(row)
         layout.setContentsMargins(0, 0, 0, 0)
-        layout.addWidget(QLabel(label))
         layout.addWidget(widget, 1)
         return row
 

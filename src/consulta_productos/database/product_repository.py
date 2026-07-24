@@ -1,6 +1,7 @@
 """Repositorio de productos - carga desde MariaDB a modelos de dominio."""
 from __future__ import annotations
 
+from dataclasses import replace
 from logging import getLogger
 from typing import Any, Dict, List, Tuple
 
@@ -26,6 +27,7 @@ CATALOG_QUERY = """
         p.code,
         p.codetype,
         p.name,
+        p.pricebuy AS price_buy,
         p.pricesell AS price_sell,
         p.category AS category_id,
         c.name AS category_name,
@@ -49,6 +51,15 @@ CATALOG_QUERY = """
 """
 
 
+BUNDLE_QUERY = """
+    SELECT
+        product_bundle AS product_id,
+        COUNT(*) AS component_count
+    FROM products_bundle
+    GROUP BY product_bundle
+"""
+
+
 class ProductRepository:
     """Carga productos desde MariaDB y los convierte a modelos de dominio."""
 
@@ -60,9 +71,30 @@ class ProductRepository:
         """Cargar todos los productos desde la BD."""
         logger.info("Cargando catalogo desde BD (location=%s)...", self._location_id)
         rows = self._connection.execute(CATALOG_QUERY, (self._location_id,))
-        products = tuple(self._row_to_product(r) for r in rows)
-        logger.info("Catalogo cargado: %d productos", len(products))
-        return products
+        products = [self._row_to_product(r) for r in rows]
+
+        # uniCenta representa los combos en products_bundle, no mediante iscom.
+        # La consulta se mantiene separada para no multiplicar filas ni stock.
+        try:
+            bundle_rows = self._connection.execute(BUNDLE_QUERY)
+            bundle_counts = {
+                mysql_str(row.get("product_id")): int(row.get("component_count") or 0)
+                for row in bundle_rows
+            }
+            products = [
+                replace(
+                    product,
+                    is_bundle=product.id in bundle_counts,
+                    bundle_component_count=bundle_counts.get(product.id, 0),
+                )
+                for product in products
+            ]
+        except Exception as exc:
+            logger.warning("No se pudo consultar products_bundle: %s", exc)
+
+        result = tuple(products)
+        logger.info("Catalogo cargado: %d productos", len(result))
+        return result
 
     def build_catalog(self, version: int) -> CatalogSnapshot:
         """Cargar y construir CatalogSnapshot completo."""
@@ -91,6 +123,7 @@ def row_to_product(row: Dict[str, Any]) -> Product:
         codetype=mysql_str(row.get("codetype")) or None,
         name=name,
         price_sell=mysql_decimal(row.get("price_sell")),
+        price_buy=mysql_decimal(row.get("price_buy")),
         category_id=mysql_str(row.get("category_id", "")),
         category_name=mysql_str(row.get("category_name", "")),
         supplier_id=mysql_str(row.get("supplier_id")) or None,

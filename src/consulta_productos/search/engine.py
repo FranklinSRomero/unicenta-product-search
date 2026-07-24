@@ -3,7 +3,8 @@ from __future__ import annotations
 
 import time
 from collections import defaultdict
-from typing import Dict, List, Optional, Sequence, Set, Tuple
+from dataclasses import replace
+from typing import Dict, FrozenSet, List, Optional, Sequence, Set, Tuple
 
 from consulta_productos.domain.catalog import CatalogSnapshot
 from consulta_productos.domain.product import Product
@@ -11,6 +12,9 @@ from consulta_productos.domain.search_query import (
     Facet,
     FacetValue,
     FilterState,
+    PriceField,
+    PriceFilter,
+    PriceOperator,
     PriceRange,
     SearchRequest,
     SearchResult,
@@ -76,8 +80,13 @@ class SearchEngine:
         if not request.query.strip():
             return self._all_with_filters(request, t0)
 
-        # Pipeline
-        is_identifier = self._protector.is_code_or_ref_query(request.query)
+        # Pipeline. Los códigos de producto pueden ser numéricos y cortos
+        # (por ejemplo, "381" o "0542"), no solamente EAN de 8-14 dígitos.
+        normalized_query = request.query.strip()
+        is_identifier = (
+            self._protector.is_code_or_ref_query(request.query)
+            or normalized_query.isdigit()
+        )
         use_case_tokens: Tuple[str, ...] = ()
 
         # 1-2: Normalizar y tokenizar
@@ -99,10 +108,15 @@ class SearchEngine:
         filtered_tokens = self._stopwords.filter_tokens(
             expanded_tokens, is_identifier_query=is_identifier
         )
-        important_tokens = extract_important_tokens(filtered_tokens)
+        important_tokens = extract_important_tokens(
+            filtered_tokens,
+            min_length=1 if is_identifier else 2,
+            keep_numeric=is_identifier,
+        )
 
         if not important_tokens:
-            return self._all_with_filters(request, t0)
+            elapsed = (time.perf_counter() - t0) * 1000
+            return self._empty_result(request, elapsed)
 
         # 6: Matcheo
         matched_indices = self._match_tokens(important_tokens, is_identifier)
@@ -136,10 +150,6 @@ class SearchEngine:
         # 3. Filtrar
         filtered_indices = self._apply_filters(scored, request.filters)
 
-        if not filtered_indices:
-            elapsed = (time.perf_counter() - t0) * 1000
-            return self._empty_result(request, elapsed)
-
         # 4. Ordenar
         sorted_indices = self._sort_results(filtered_indices, request.sort_mode)
 
@@ -148,7 +158,7 @@ class SearchEngine:
         page = sorted_indices[: request.max_results]
 
         # 6. Facetas
-        facets = self._build_facets(page, request.filters)
+        facets = self._build_facets(tuple(scored.keys()), request.filters)
 
         elapsed = (time.perf_counter() - t0) * 1000
 
@@ -171,7 +181,20 @@ class SearchEngine:
         """
 
         def _match_one(token: str) -> Set[int]:
-            # Coincidencia exacta
+            # Para códigos y referencias, una coincidencia exacta debe prevalecer
+            # sobre los prefijos. Así, buscar "381" no incluye "3812".
+            if is_identifier:
+                exact_identifiers: Set[int] = set()
+                code_index = self._catalog.products_by_code.get(token)
+                reference_index = self._catalog.products_by_reference.get(token)
+                if code_index is not None:
+                    exact_identifiers.add(code_index)
+                if reference_index is not None:
+                    exact_identifiers.add(reference_index)
+                if exact_identifiers:
+                    return exact_identifiers
+
+            # Coincidencia exacta en el índice textual
             exact: Set[int] = set(self._catalog.token_index.get(token, frozenset()))
 
             # Coincidencia por prefijo
@@ -310,7 +333,9 @@ class SearchEngine:
             }
             if not any(mapped[s] == ps for s in filters.stock_states):
                 return False
-        if filters.price_range and not self._passes_price(product, filters.price_range):
+        if filters.price_range and not self._passes_price_range(product, filters.price_range):
+            return False
+        if filters.price_filter and not self._passes_price_filter(product, filters.price_filter):
             return False
         if filters.uoms and (not product.uom_id or product.uom_id not in filters.uoms):
             return False
@@ -318,13 +343,36 @@ class SearchEngine:
             return False
         return True
 
-    def _passes_price(self, product: Product, pr: PriceRange) -> bool:
-        price = float(product.price_sell)
-        if pr.min_price is not None and price < float(pr.min_price):
+    def _passes_price_range(self, product: Product, pr: PriceRange) -> bool:
+        """Compatibilidad con los rangos de precio heredados."""
+        price = product.price_sell
+        if pr.min_price is not None and price < pr.min_price:
             return False
-        if pr.max_price is not None and price > float(pr.max_price):
+        if pr.max_price is not None and price > pr.max_price:
             return False
         return True
+
+    @staticmethod
+    def _passes_price_filter(product: Product, price_filter: PriceFilter) -> bool:
+        """Aplicar una comparación monetaria sobre compra o venta."""
+        price = (
+            product.price_buy
+            if price_filter.field == PriceField.BUY
+            else product.price_sell
+        )
+        value = price_filter.value
+        operator = price_filter.operator
+
+        if operator == PriceOperator.LESS_THAN:
+            return price < value
+        if operator == PriceOperator.LESS_THAN_OR_EQUAL:
+            return price <= value
+        if operator == PriceOperator.EQUAL:
+            return price == value
+        if operator == PriceOperator.GREATER_THAN_OR_EQUAL:
+            return price >= value
+        if operator == PriceOperator.GREATER_THAN:
+            return price > value
 
     def _sort_results(self, scored: Dict[int, float], sort: SortMode) -> Sequence[int]:
         catalog = self._catalog
@@ -345,57 +393,157 @@ class SearchEngine:
             items.sort(key=lambda i: -float(catalog.products[i].stock_total))
         return items
 
-    def _build_facets(self, indices: Sequence[int], active_filters: FilterState) -> Tuple[Facet, ...]:
-        catalog = self._catalog
-        categories: Dict[str, int] = defaultdict(int)
-        suppliers: Dict[str, int] = defaultdict(int)
-        stock_states: Dict[str, int] = defaultdict(int)
-        uoms: Dict[str, int] = defaultdict(int)
-        product_types: Dict[str, int] = defaultdict(int)
+    def _build_facets(
+        self,
+        candidate_indices: Sequence[int],
+        active_filters: FilterState,
+    ) -> Tuple[Facet, ...]:
+        """Construir facetas sin colapsar el grupo que se está filtrando.
 
-        for idx in indices:
-            p = catalog.products[idx]
-            categories[p.category_id] += 1
-            if p.supplier_id:
-                suppliers[p.supplier_id] += 1
-            stock_states[p.stock_state] += 1
-            if p.uom_id:
-                uoms[p.uom_id] += 1
-            product_types[p.product_type_label] += 1
+        Cada grupo se calcula aplicando todos los filtros salvo el suyo. Esto
+        mantiene disponibles los demás valores de una faceta multiselección y
+        permite retirar filtros que actualmente producen cero resultados.
+        """
+        catalog = self._catalog
+
+        def products_for(filters: FilterState) -> List[Product]:
+            return [
+                catalog.products[idx]
+                for idx in candidate_indices
+                if self._passes_filter(catalog.products[idx], filters)
+            ]
+
+        def values_for(
+            counts: Dict[str, int],
+            labels: Dict[str, str],
+            selected: FrozenSet[str],
+        ) -> Tuple[FacetValue, ...]:
+            keys = set(counts) | set(selected)
+            ordered = sorted(
+                keys,
+                key=lambda key: (
+                    -counts.get(key, 0),
+                    labels.get(key, key).casefold(),
+                ),
+            )
+            return tuple(
+                FacetValue(
+                    key=key,
+                    label=labels.get(key, key),
+                    count=counts.get(key, 0),
+                    selected=key in selected,
+                )
+                for key in ordered
+            )
 
         facets: List[Facet] = []
-        if categories:
-            vals = tuple(
-                FacetValue(key=k, label=catalog.products[next(i for i in indices if catalog.products[i].category_id == k)].category_name, count=v, selected=k in active_filters.categories)
-                for k, v in sorted(categories.items(), key=lambda x: -x[1])
+
+        category_products = products_for(
+            replace(active_filters, categories=frozenset())
+        )
+        categories: Dict[str, int] = defaultdict(int)
+        category_labels: Dict[str, str] = {}
+        for product in category_products:
+            categories[product.category_id] += 1
+            category_labels[product.category_id] = product.category_name
+        if len(categories) > 1 or bool(active_filters.categories):
+            facets.append(
+                Facet(
+                    id="category",
+                    label="Categoria",
+                    values=values_for(
+                        categories,
+                        category_labels,
+                        active_filters.categories,
+                    ),
+                )
             )
-            facets.append(Facet(id="category", label="Categoria", values=vals))
-        if suppliers:
-            vals = tuple(
-                FacetValue(key=k, label=catalog.products[next(i for i in indices if catalog.products[i].supplier_id == k)].supplier_name, count=v, selected=k in active_filters.suppliers)
-                for k, v in sorted(suppliers.items(), key=lambda x: -x[1])
+
+        supplier_products = products_for(
+            replace(active_filters, suppliers=frozenset())
+        )
+        suppliers: Dict[str, int] = defaultdict(int)
+        supplier_labels: Dict[str, str] = {}
+        for product in supplier_products:
+            if product.supplier_id:
+                suppliers[product.supplier_id] += 1
+                supplier_labels[product.supplier_id] = product.supplier_name
+        if len(suppliers) > 1 or bool(active_filters.suppliers):
+            facets.append(
+                Facet(
+                    id="supplier",
+                    label="Proveedor",
+                    values=values_for(
+                        suppliers,
+                        supplier_labels,
+                        active_filters.suppliers,
+                    ),
+                )
             )
-            facets.append(Facet(id="supplier", label="Proveedor", values=vals))
-        stock_labels = {"POSITIVO": "Stock positivo", "CERO": "Sin stock", "NEGATIVO": "Stock negativo"}
-        selected_states = {s.value for s in active_filters.stock_states}
-        if stock_states:
-            vals = tuple(
-                FacetValue(key=k, label=stock_labels.get(k, k), count=v, selected=k.lower() in selected_states)
-                for k, v in sorted(stock_states.items(), key=lambda x: -x[1])
+
+        stock_products = products_for(
+            replace(active_filters, stock_states=frozenset())
+        )
+        stock_keys = {
+            "POSITIVO": StockState.POSITIVE.value,
+            "CERO": StockState.ZERO.value,
+            "NEGATIVO": StockState.NEGATIVE.value,
+        }
+        stock_labels = {
+            StockState.POSITIVE.value: "Stock positivo",
+            StockState.ZERO.value: "Sin stock",
+            StockState.NEGATIVE.value: "Stock negativo",
+        }
+        stock_counts: Dict[str, int] = defaultdict(int)
+        for product in stock_products:
+            stock_counts[stock_keys[product.stock_state]] += 1
+        selected_stock = frozenset(state.value for state in active_filters.stock_states)
+        if stock_counts or selected_stock:
+            facets.append(
+                Facet(
+                    id="stock_state",
+                    label="Stock",
+                    values=values_for(stock_counts, stock_labels, selected_stock),
+                )
             )
-            facets.append(Facet(id="stock", label="Stock", values=vals))
-        if uoms:
-            vals = tuple(
-                FacetValue(key=k, label=catalog.products[next(i for i in indices if catalog.products[i].uom_id == k)].uom_name, count=v, selected=k in active_filters.uoms)
-                for k, v in sorted(uoms.items(), key=lambda x: -x[1])
+
+        uom_products = products_for(replace(active_filters, uoms=frozenset()))
+        uoms: Dict[str, int] = defaultdict(int)
+        uom_labels: Dict[str, str] = {}
+        for product in uom_products:
+            if product.uom_id:
+                uoms[product.uom_id] += 1
+                uom_labels[product.uom_id] = product.uom_name
+        if len(uoms) > 1 or bool(active_filters.uoms):
+            facets.append(
+                Facet(
+                    id="uom",
+                    label="Unidad",
+                    values=values_for(uoms, uom_labels, active_filters.uoms),
+                )
             )
-            facets.append(Facet(id="uom", label="Unidad", values=vals))
-        if product_types:
-            vals = tuple(
-                FacetValue(key=k, label=k, count=v, selected=k in active_filters.product_types)
-                for k, v in sorted(product_types.items(), key=lambda x: -x[1])
+
+        type_products = products_for(
+            replace(active_filters, product_types=frozenset())
+        )
+        product_types: Dict[str, int] = defaultdict(int)
+        for product in type_products:
+            product_types[product.product_type_label] += 1
+        type_labels = {key: key for key in product_types}
+        if len(product_types) > 1 or bool(active_filters.product_types):
+            facets.append(
+                Facet(
+                    id="product_type",
+                    label="Tipo",
+                    values=values_for(
+                        product_types,
+                        type_labels,
+                        active_filters.product_types,
+                    ),
+                    multi_select=False,
+                )
             )
-            facets.append(Facet(id="type", label="Tipo", values=vals, multi_select=False))
+
         return tuple(facets)
 
     def _all_with_filters(self, request: SearchRequest, t0: float) -> SearchResult:
@@ -406,7 +554,7 @@ class SearchEngine:
         sorted_indices = self._sort_results(filtered, request.sort_mode)
         total_count = len(sorted_indices)
         page = sorted_indices[: request.max_results]
-        facets = self._build_facets(page, request.filters)
+        facets = self._build_facets(tuple(all_indices), request.filters)
         elapsed = (time.perf_counter() - t0) * 1000
         return SearchResult(
             session_id=request.session_id,

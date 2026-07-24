@@ -169,18 +169,17 @@ class TestSearchEngine:
         assert result.total_count == 10
 
     @pytest.mark.unit
-    def test_facet_category(self, engine: SearchEngine) -> None:
+    def test_single_value_category_facet_is_hidden(self, engine: SearchEngine) -> None:
         result = engine.search(_make_request(""))
         categories = [f for f in result.facets if f.id == "category"]
-        assert len(categories) == 1
-        assert categories[0].values[0].count == 10
+        assert categories == []
 
     @pytest.mark.unit
     def test_facet_stock(self, engine: SearchEngine) -> None:
         result = engine.search(_make_request(""))
-        stocks = [f for f in result.facets if f.id == "stock"]
+        stocks = [f for f in result.facets if f.id == "stock_state"]
         assert len(stocks) == 1
-        pos = next(v for v in stocks[0].values if v.key == "POSITIVO")
+        pos = next(v for v in stocks[0].values if v.key == StockState.POSITIVE.value)
         assert pos.count == 10
 
     @pytest.mark.unit
@@ -246,6 +245,75 @@ class TestSearchEngine:
     def test_search_by_code(self, engine: SearchEngine) -> None:
         result = engine.search(_make_request("code0000"))
         assert result.total_count >= 1
+
+    @pytest.mark.unit
+    def test_search_by_numeric_barcode_returns_only_matching_product(self) -> None:
+        products = [
+            _make_product("CUADERNO", code="7702111760837", reference="REF001", idx=0)[0],
+            _make_product("BOLIGRAFO", code="7702111760844", reference="REF002", idx=1)[0],
+        ]
+        engine = SearchEngine(_build_catalog(products), SynonymEngine())
+
+        result = engine.search(_make_request("7702111760837"))
+
+        assert result.total_count == 1
+        assert engine._catalog.products[result.product_indices[0]].code == "7702111760837"
+
+    @pytest.mark.unit
+    def test_search_by_short_numeric_product_code(self) -> None:
+        products = [
+            _make_product("RESALTADOR MINI", code="0542", reference="0542", idx=0)[0],
+            _make_product("DELINEADOR", code="381", reference="381", idx=1)[0],
+        ]
+        engine = SearchEngine(_build_catalog(products), SynonymEngine())
+
+        result = engine.search(_make_request("0542"))
+
+        assert result.total_count == 1
+        assert engine._catalog.products[result.product_indices[0]].code == "0542"
+
+    @pytest.mark.unit
+    def test_exact_numeric_code_does_not_include_longer_code_prefixes(self) -> None:
+        products = [
+            _make_product("DELINEADOR", code="381", reference="381", idx=0)[0],
+            _make_product("DELINEADOR REPUESTO", code="3812", reference="3812", idx=1)[0],
+        ]
+        engine = SearchEngine(_build_catalog(products), SynonymEngine())
+
+        result = engine.search(_make_request("381"))
+
+        assert result.total_count == 1
+        assert engine._catalog.products[result.product_indices[0]].code == "381"
+
+    @pytest.mark.unit
+    def test_search_by_numeric_reference_when_barcode_is_different(self) -> None:
+        products = [
+            _make_product(
+                "MICROPUNTA NARANJA",
+                code="4005401516156",
+                reference="166156",
+                idx=0,
+            )[0],
+            _make_product("MICROPUNTA AZUL", code="4005401516163", reference="166157", idx=1)[0],
+        ]
+        engine = SearchEngine(_build_catalog(products), SynonymEngine())
+
+        result = engine.search(_make_request("166156"))
+
+        assert result.total_count == 1
+        assert engine._catalog.products[result.product_indices[0]].reference == "166156"
+
+    @pytest.mark.unit
+    def test_unknown_numeric_identifier_returns_no_products(self) -> None:
+        products = [
+            _make_product("CUADERNO", code="7702111760837", reference="REF001", idx=0)[0],
+            _make_product("BOLIGRAFO", code="7702111760844", reference="REF002", idx=1)[0],
+        ]
+        engine = SearchEngine(_build_catalog(products), SynonymEngine())
+
+        result = engine.search(_make_request("9999999999999"))
+
+        assert result.total_count == 0
 
     @pytest.mark.unit
     def test_case_insensitive(self, engine: SearchEngine) -> None:

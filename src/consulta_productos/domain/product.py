@@ -32,6 +32,9 @@ class Product:
     search_text: str
     name_tokens: Tuple[str, ...]
     search_tokens: Tuple[str, ...]
+    price_buy: Decimal = Decimal("0")
+    is_bundle: bool = False
+    bundle_component_count: int = 0
 
     @property
     def stock_state(self) -> str:
@@ -45,6 +48,8 @@ class Product:
     @property
     def product_type_label(self) -> str:
         """Etiqueta de tipo de producto."""
+        if self.is_bundle:
+            return "Combo"
         if self.is_service:
             return "Servicio"
         if self.is_composite:

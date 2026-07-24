@@ -27,6 +27,19 @@ def tokenize_query(query: str) -> Tuple[str, ...]:
     return tokenize(normalized)
 
 
-def extract_important_tokens(tokens: Tuple[str, ...], min_length: int = 2) -> Tuple[str, ...]:
-    """Filtrar tokens muy cortos o numéricos puros."""
-    return tuple(t for t in tokens if len(t) >= min_length and not t.isdigit())
+def extract_important_tokens(
+    tokens: Tuple[str, ...],
+    min_length: int = 2,
+    keep_numeric: bool = False,
+) -> Tuple[str, ...]:
+    """Filtrar tokens poco útiles sin descartar identificadores numéricos.
+
+    Los números se omiten en búsquedas textuales generales para evitar ruido,
+    pero deben conservarse cuando la consulta completa representa un código o
+    una referencia de producto.
+    """
+    return tuple(
+        token
+        for token in tokens
+        if len(token) >= min_length and (keep_numeric or not token.isdigit())
+    )

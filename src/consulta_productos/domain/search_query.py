@@ -29,6 +29,32 @@ class PriceRange:
     max_price: Optional[Decimal] = None
 
 
+class PriceField(Enum):
+    """Campo monetario sobre el cual se aplica la comparación."""
+
+    SELL = "sell"
+    BUY = "buy"
+
+
+class PriceOperator(Enum):
+    """Operadores disponibles para el filtro monetario."""
+
+    LESS_THAN = "lt"
+    LESS_THAN_OR_EQUAL = "lte"
+    EQUAL = "eq"
+    GREATER_THAN_OR_EQUAL = "gte"
+    GREATER_THAN = "gt"
+
+
+@dataclass(frozen=True)
+class PriceFilter:
+    """Comparación exacta sobre precio de compra o de venta."""
+
+    field: PriceField
+    operator: PriceOperator
+    value: Decimal
+
+
 @dataclass(frozen=True)
 class FilterState:
     """Estado de filtros aplicados."""
@@ -37,12 +63,21 @@ class FilterState:
     suppliers: FrozenSet[str] = field(default_factory=frozenset)
     stock_states: FrozenSet[StockState] = field(default_factory=frozenset)
     price_range: Optional[PriceRange] = None
+    price_filter: Optional[PriceFilter] = None
     uoms: FrozenSet[str] = field(default_factory=frozenset)
     product_types: FrozenSet[str] = field(default_factory=frozenset)
 
     def is_empty(self) -> bool:
         return not any(
-            [self.categories, self.suppliers, self.stock_states, self.price_range, self.uoms, self.product_types]
+            [
+                self.categories,
+                self.suppliers,
+                self.stock_states,
+                self.price_range,
+                self.price_filter,
+                self.uoms,
+                self.product_types,
+            ]
         )
 
 

@@ -5,7 +5,6 @@ from typing import List, Optional
 
 from PyQt5.QtCore import QModelIndex, Qt, pyqtSignal
 from PyQt5.QtGui import QColor, QPainter
-
 from PyQt5.QtWidgets import (
     QAbstractItemView,
     QStyle,
@@ -23,6 +22,7 @@ _STOCK_COLORS = {
     "NEGATIVO": QColor("#c62828"),
     "CERO": QColor("#757575"),
 }
+_SELECTED_STATE = getattr(QStyle, "State_Selected")  # noqa: B009
 
 
 class ProductDelegate(QStyledItemDelegate):
@@ -41,7 +41,7 @@ class ProductDelegate(QStyledItemDelegate):
             painter.save()
             color = _STOCK_COLORS.get(product.stock_state, QColor("#212121"))
             palette = option.palette
-            if option.state & QStyle.State_Selected:
+            if option.state & _SELECTED_STATE:
                 painter.fillRect(option.rect, palette.highlight())
             else:
                 painter.fillRect(option.rect, palette.base())

@@ -8,12 +8,10 @@ from __future__ import annotations
 from typing import Any
 
 import pytest
+from consulta_productos.config.settings import DatabaseConfig
 from PyQt5.QtCore import Qt
 from PyQt5.QtTest import QTest
-from PyQt5.QtWidgets import QDialog, QDialogButtonBox, QLabel, QLineEdit
-
-from consulta_productos.config.settings import DatabaseConfig
-
+from PyQt5.QtWidgets import QDialog, QLineEdit
 
 # ──────────────────────────────────────────────
 # T06/T07: ConnectionDialog
@@ -83,8 +81,8 @@ class TestConnectionDialog:
     @pytest.mark.unit
     def test_connection_worker_tests_connection(self, mocker: Any) -> None:
         """ConnectionWorker.run debe llamar a test_connection()."""
-        from consulta_productos.ui.dialogs.connection_dialog import ConnectionWorker
         from consulta_productos.database.connection import DatabaseConnection
+        from consulta_productos.ui.dialogs.connection_dialog import ConnectionWorker
 
         config = DatabaseConfig(host="testhost")
         mock_conn = mocker.MagicMock(spec=DatabaseConnection)
@@ -102,8 +100,8 @@ class TestConnectionDialog:
     @pytest.mark.unit
     def test_connection_worker_reports_failure(self, mocker: Any) -> None:
         """ConnectionWorker.run debe emitir finished(False, error) en fallo."""
-        from consulta_productos.ui.dialogs.connection_dialog import ConnectionWorker
         from consulta_productos.database.connection import DatabaseConnection
+        from consulta_productos.ui.dialogs.connection_dialog import ConnectionWorker
 
         config = DatabaseConfig(host="badhost")
         mock_conn = mocker.MagicMock(spec=DatabaseConnection)
@@ -124,8 +122,8 @@ class TestConnectionDialog:
     @pytest.mark.unit
     def test_connection_worker_reports_success(self, mocker: Any) -> None:
         """ConnectionWorker.run debe emitir finished(True, '') en éxito."""
-        from consulta_productos.ui.dialogs.connection_dialog import ConnectionWorker
         from consulta_productos.database.connection import DatabaseConnection
+        from consulta_productos.ui.dialogs.connection_dialog import ConnectionWorker
 
         config = DatabaseConfig(host="goodhost")
         mock_conn = mocker.MagicMock(spec=DatabaseConnection)
@@ -341,6 +339,7 @@ class TestProductDetailDialog:
     def sample_product(self) -> Any:
         """Crear un producto de muestra con valores completos."""
         from decimal import Decimal
+
         from consulta_productos.domain.product import Product
 
         kwargs = dict(self.PRODUCT_KWARGS)
@@ -380,8 +379,9 @@ class TestProductDetailDialog:
     def test_shows_empty_fields_as_dash(self, qtbot: Any) -> None:
         """Campos vacíos deben mostrarse como '—'."""
         from decimal import Decimal
-        from consulta_productos.ui.dialogs import ProductDetailDialog
+
         from consulta_productos.domain.product import Product
+        from consulta_productos.ui.dialogs import ProductDetailDialog
 
         product = Product(
             id="p002",

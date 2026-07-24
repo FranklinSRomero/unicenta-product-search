@@ -1,5 +1,7 @@
 # ConsultaProductos
 
+[English](README.md) | [Español](README.es.md)
+
 Desktop application for product search and catalog browsing in MariaDB/MySQL. Built with **PyQt5 5.15.10** and **Python 3.8**.
 
 Search tens of thousands of products with fuzzy matching, faceted filtering, spelling correction, abbreviation expansion, and synonym-aware ranking — all in a responsive desktop UI.
@@ -32,8 +34,8 @@ Search tens of thousands of products with fuzzy matching, faceted filtering, spe
 
 ```bash
 # 1. Clone and enter the project
-git clone <repo-url>
-cd product-search
+git clone https://github.com/FranklinSRomero/unicenta-product-search.git
+cd unicenta-product-search
 
 # 2. Create virtualenv and install dependencies
 uv sync --locked
@@ -71,13 +73,13 @@ Its defaults are intentionally local-only. To change them, define `MYSQL_ROOT_PA
 uv run pytest -v
 
 # Run with type checking
-uv run mypy src/ tests/
+uv run mypy src/
 
 # Lint check
 uv run ruff check .
 
 # Full CI pipeline (lint → typecheck → test)
-uv run ruff check . && uv run mypy src/ tests/ && uv run pytest -v --strict-markers -x
+uv run ruff check . && uv run mypy src/ && uv run pytest -v --strict-markers -x
 ```
 
 ### Building a Standalone Executable

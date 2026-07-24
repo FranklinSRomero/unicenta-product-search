@@ -10,7 +10,6 @@ from typing import Generator, Optional
 from unittest.mock import MagicMock, patch
 
 import pytest
-
 from consulta_productos.config.settings import DatabaseConfig
 from consulta_productos.database.connection import DatabaseConnection
 

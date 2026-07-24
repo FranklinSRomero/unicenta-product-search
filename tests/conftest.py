@@ -5,7 +5,6 @@ stubs de SearchEngine, y configuraciones temporales.
 """
 from __future__ import annotations
 
-from datetime import datetime
 from typing import Any
 from unittest.mock import MagicMock
 
@@ -87,11 +86,11 @@ def mock_db() -> MagicMock:
 @pytest.fixture
 def engine_stub(mocker: Any) -> Any:
     """Stub de SearchEngine que devuelve resultados predecibles."""
-    from consulta_productos.domain.search_query import SearchResult as SR
+    from consulta_productos.domain.search_query import SearchResult as SearchResultType
     from consulta_productos.search.engine import SearchEngine
 
     engine = mocker.MagicMock(spec=SearchEngine)
-    engine.search.return_value = SR(
+    engine.search.return_value = SearchResultType(
         session_id="s0001",
         request_version=1,
         catalog_version=1,

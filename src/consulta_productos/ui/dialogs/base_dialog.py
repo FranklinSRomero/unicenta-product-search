@@ -1,16 +1,15 @@
 """Diálogo base compartido por todos los diálogos de la aplicación."""
 from __future__ import annotations
 
-from typing import Any, Dict, List, Optional, Tuple
+from typing import Any, Dict, List, Optional, cast
 
 from PyQt5.QtCore import Qt
 from PyQt5.QtWidgets import (
     QDialog,
     QDialogButtonBox,
     QHBoxLayout,
+    QLabel,
     QPushButton,
-    QSizePolicy,
-    QSpacerItem,
     QVBoxLayout,
     QWidget,
 )
@@ -71,13 +70,10 @@ class _BaseDialog(QDialog):
         else:
             button_box = QDialogButtonBox()
             for spec in buttons:
-                btn = button_box.addButton(
-                    spec["texto"],
-                    spec["rol"],
-                )
-                if "conectado" in spec and spec["conectado"] is not None:
-                    if btn is not None:
-                        btn.clicked.connect(spec["conectado"])
+                btn = cast(QPushButton, button_box.addButton(spec["texto"], spec["rol"]))
+                callback = spec.get("conectado")
+                if callback is not None and btn is not None:
+                    btn.clicked.connect(callback)
         return button_box
 
     def _setup_layout(
@@ -111,11 +107,11 @@ class _BaseDialog(QDialog):
         Returns:
             QWidget conteniendo label + widget en layout horizontal.
         """
-        from PyQt5.QtWidgets import QFormLayout
 
         row = QWidget()
         layout = QHBoxLayout(row)
         layout.setContentsMargins(0, 0, 0, 0)
+        layout.addWidget(QLabel(label))
         layout.addWidget(widget, 1)
         return row
 

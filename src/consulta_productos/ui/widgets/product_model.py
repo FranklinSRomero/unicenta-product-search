@@ -8,6 +8,8 @@ from PyQt5.QtWidgets import QWidget
 
 from consulta_productos.domain.product import Product
 
+_DISPLAY_ROLE = getattr(Qt, "DisplayRole")  # noqa: B009
+
 
 class ProductTableModel(QAbstractTableModel):
     """Modelo de tabla para mostrar lista de Productos.
@@ -61,14 +63,14 @@ class ProductTableModel(QAbstractTableModel):
     def columnCount(self, _parent: QModelIndex = QModelIndex()) -> int:  # noqa: N802
         return len(self.COLUMNS)
 
-    def data(self, index: QModelIndex, role: int = Qt.DisplayRole) -> Any:  # noqa: N802
+    def data(self, index: QModelIndex, role: int = _DISPLAY_ROLE) -> Any:  # noqa: N802
         if not index.isValid():
             return None
 
         product = self._products[index.row()]
         col = index.column()
 
-        if role == Qt.DisplayRole:  # type: ignore[attr-defined]
+        if role == _DISPLAY_ROLE:
             return self._format_column(product, col)
         if role == Qt.TextAlignmentRole:  # type: ignore[attr-defined]
             if col in (self.COL_PRICE, self.COL_STOCK):
@@ -78,8 +80,8 @@ class ProductTableModel(QAbstractTableModel):
             return product
         return None
 
-    def headerData(self, section: int, orientation: Qt.Orientation, role: int = Qt.DisplayRole) -> Any:  # noqa: N802
-        if orientation == Qt.Horizontal and role == Qt.DisplayRole and 0 <= section < len(self.COLUMNS):  # type: ignore[attr-defined]
+    def headerData(self, section: int, orientation: Qt.Orientation, role: int = _DISPLAY_ROLE) -> Any:  # noqa: N802
+        if orientation == Qt.Horizontal and role == _DISPLAY_ROLE and 0 <= section < len(self.COLUMNS):  # type: ignore[attr-defined]
             return self.COLUMNS[section][0]
         return None
 

@@ -1,10 +1,9 @@
 """Pruebas unitarias para tests/helpers.py."""
 from __future__ import annotations
 
-from typing import Any, List
-
 import pytest
 from consulta_productos.domain.product import Product
+
 from tests.helpers import (
     assert_immutable,
     build_catalog,
@@ -83,7 +82,7 @@ class TestBuildCatalog:
                 texttip="",
                 memo_date=None,
                 search_text=f"product {idx}",
-                name_tokens=(f"PRODUCT", f"{idx}"),
+                name_tokens=("PRODUCT", f"{idx}"),
                 search_tokens=("product", str(idx)),
             )
 

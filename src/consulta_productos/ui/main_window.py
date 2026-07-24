@@ -35,14 +35,14 @@ from consulta_productos.search import (
     UseCaseEngine,
 )
 from consulta_productos.search.session_manager import SearchSessionManager
-from consulta_productos.ui.widgets.facet_panel import FacetPanel
-from consulta_productos.ui.widgets.result_view import ResultTableView
 from consulta_productos.ui.dialogs import (
     AboutDialog,
     ConnectionDialog,
     ProductDetailDialog,
     SettingsDialog,
 )
+from consulta_productos.ui.widgets.facet_panel import FacetPanel
+from consulta_productos.ui.widgets.result_view import ResultTableView
 from consulta_productos.ui.widgets.search_bar import SearchBar
 
 logger = logging.getLogger(__name__)

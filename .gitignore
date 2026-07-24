@@ -36,3 +36,6 @@ Thumbs.db
 .ruff_cache/
 .atl/
 analyze.py
+
+# Imported local snapshots and Windows build artifacts
+Fixes/

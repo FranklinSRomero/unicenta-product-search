@@ -20,9 +20,9 @@ The system SHALL include a `packaging/consulta-productos.spec` configured for on
 
 #### Scenario: Version injection
 
-- GIVEN pyproject.toml defines version "0.1.0"
+- GIVEN pyproject.toml defines version "0.1.1"
 - WHEN the .spec is processed
-- THEN the .exe SHALL have VERSIONINFO with FileVersion=0.1.0 and ProductVersion=0.1.0
+- THEN the .exe SHALL have VERSIONINFO with FileVersion=0.1.1 and ProductVersion=0.1.1
 
 ### FR-PKG-02: Inno Setup .iss
 

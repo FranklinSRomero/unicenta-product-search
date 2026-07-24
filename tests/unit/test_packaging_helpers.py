@@ -36,9 +36,9 @@ class TestGetVersion:
 
     @pytest.mark.unit
     def test_returns_known_version(self) -> None:
-        """get_version debe devolver '0.1.0' para el proyecto actual."""
+        """get_version debe devolver '0.1.1' para el proyecto actual."""
         version = get_version()
-        assert version == "0.1.0"
+        assert version == "0.1.1"
 
 
 class TestGetDependenciesSummary:
@@ -76,8 +76,8 @@ class TestGetBuildArtifactName:
     @pytest.mark.unit
     def test_returns_string_with_version(self) -> None:
         """get_build_artifact_name debe incluir la version en el nombre."""
-        name = get_build_artifact_name("0.1.0")
-        assert "0.1.0" in name
+        name = get_build_artifact_name("0.1.1")
+        assert "0.1.1" in name
         assert name.endswith(".exe")
 
     @pytest.mark.unit

@@ -239,4 +239,4 @@ Personal project — not licensed for redistribution.
 
 ---
 
-*Last updated: 2026-07-11 · Version 0.1.0*
+*Last updated: 2026-07-24 · Version 0.1.1*

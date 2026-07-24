@@ -1,11 +1,12 @@
 [project]
 name = "consulta-productos"
-version = "0.1.0"
+version = "0.1.1"
 description = "Aplicación de escritorio para consulta de productos en MariaDB"
 readme = "README.md"
 requires-python = "==3.8.*"
 dependencies = [
     "pyqt5==5.15.10",
+    "pyqt5-qt5==5.15.2",
     "PyMySQL==1.1.0",
     "rapidfuzz==3.9.1",
     "python-dotenv==1.0.1",
@@ -33,10 +34,6 @@ build-backend = "setuptools.build_meta"
 [tool.setuptools.packages.find]
 where = ["src"]
 include = ["consulta_productos*"]
-
-[tool.uv]
-# Windows PyQt5 wheels embed Qt, so its Unix-only companion must not be resolved there.
-override-dependencies = ["pyqt5-qt5; sys_platform != 'win32'"]
 
 [tool.mypy]
 python_version = "3.8"

@@ -3,7 +3,7 @@ from __future__ import annotations
 
 import logging
 import sys
-from typing import Optional
+from typing import List, Optional
 
 from PyQt5.QtCore import QCoreApplication, Qt
 from PyQt5.QtWidgets import QApplication
@@ -21,7 +21,7 @@ class ConsultaProductosApp:
         self._app: Optional[QApplication] = None
         self._main_window: Optional[MainWindow] = None
 
-    def run(self, argv: list[str]) -> int:
+    def run(self, argv: List[str]) -> int:
         """Ejecutar aplicación."""
         # Configurar high DPI antes de crear QApplication
         for attr_name, attr_value in (
@@ -36,7 +36,7 @@ class ConsultaProductosApp:
 
         self._app = QApplication(argv)
         self._app.setApplicationName("ConsultaProductos")
-        self._app.setApplicationVersion("0.1.0")
+        self._app.setApplicationVersion("0.1.1")
         self._app.setOrganizationName("Frank")
         self._app.setOrganizationDomain("consultaproductos.local")
 
@@ -47,7 +47,7 @@ class ConsultaProductosApp:
         # Configurar logging
         setup_logging()
         logger = logging.getLogger(__name__)
-        logger.info("Iniciando ConsultaProductos v0.1.0")
+        logger.info("Iniciando ConsultaProductos v0.1.1")
 
         # Cargar estilos
         self._load_stylesheet()

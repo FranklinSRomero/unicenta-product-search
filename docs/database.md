@@ -201,4 +201,4 @@ The `row_to_product()` function in [`product_repository.py`](../src/consulta_pro
 
 ---
 
-*Last updated: 2026-07-11 · Version 0.1.0*
+*Last updated: 2026-07-24 · Version 0.1.1*

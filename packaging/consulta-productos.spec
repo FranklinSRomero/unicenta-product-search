@@ -12,7 +12,7 @@ import sys
 from pathlib import Path
 
 # --- Rutas del proyecto ---
-_PROJECT_ROOT = Path(__file__).resolve().parent.parent
+_PROJECT_ROOT = Path(SPEC).resolve().parent.parent
 _SRC_DIR = _PROJECT_ROOT / "src"
 _RESOURCES_DIR = _PROJECT_ROOT / "resources"
 
@@ -141,10 +141,9 @@ exe = EXE(
     target_arch=None,
     codesign_identity=None,
     entitlements_file=None,
-    icon=str(_RESOURCES_DIR / "icons" / "app.svg"),
+    icon=str(_RESOURCES_DIR / "icons" / "app.ico"),
     uac_admin=False,  # Sin elevacion de privilegios
     manifest=_WIN7_MANIFEST,
-    version=_version_info,
 )
 
 coll = COLLECT(

@@ -30,6 +30,7 @@ PROJECT_ROOT="$(cd "$SCRIPT_DIR/.." && pwd)"
 DIST_DIR="$PROJECT_ROOT/dist"
 BUILD_DIR="$PROJECT_ROOT/build"
 ONEDIR_NAME="consulta-productos"
+PYTHON=(python3)
 
 # Flags
 DRY_RUN=false
@@ -59,30 +60,29 @@ log_error() { echo -e "${RED}[ERROR]${NC} $*"; }
 validate_tools() {
     log_info "Fase 0: Validando herramientas..."
 
-    # Python 3.8+
-    if ! command -v python3 &>/dev/null; then
+    # Preferir el entorno bloqueado del proyecto cuando uv está disponible.
+    if command -v uv &>/dev/null; then
+        PYTHON=(uv run python)
+        log_ok "uv disponible"
+    elif ! command -v python3 &>/dev/null; then
         log_error "python3 no encontrado"
         return 1
+    else
+        log_warn "uv no encontrado, usando python3 global"
     fi
+
     local py_version
-    py_version=$(python3 -c "import sys; print(f'{sys.version_info.major}.{sys.version_info.minor}')")
+    py_version=$("${PYTHON[@]}" -c "import sys; print(f'{sys.version_info.major}.{sys.version_info.minor}')")
     log_ok "Python $py_version"
 
     # PyInstaller
-    if ! python3 -c "import PyInstaller" 2>/dev/null; then
+    if ! "${PYTHON[@]}" -c "import PyInstaller" 2>/dev/null; then
         log_error "PyInstaller no instalado. Ejecute: uv sync o pip install pyinstaller"
         return 1
     fi
     local pi_version
-    pi_version=$(python3 -c "import PyInstaller; print(PyInstaller.__version__)")
+    pi_version=$("${PYTHON[@]}" -c "import PyInstaller; print(PyInstaller.__version__)")
     log_ok "PyInstaller $pi_version"
-
-    # UV (opcional, fallback a pip)
-    if command -v uv &>/dev/null; then
-        log_ok "uv disponible"
-    else
-        log_warn "uv no encontrado, usando pip"
-    fi
 
     # Inno Setup (solo en Windows para build completo)
     if [ "$SKIP_ISS" = false ] && [ "$DRY_RUN" = false ]; then
@@ -125,12 +125,12 @@ phase_version() {
     log_info "Fase 2: Extrayendo version..."
 
     if [ "$DRY_RUN" = true ]; then
-        VERSION="0.1.0"
+        VERSION="0.1.1"
         log_info "[DRY-RUN] Version: $VERSION"
         return 0
     fi
 
-    VERSION=$(python3 -c "
+    VERSION=$("${PYTHON[@]}" -c "
 import sys
 sys.path.insert(0, '$PROJECT_ROOT')
 from scripts.build_helpers import get_version
@@ -139,7 +139,7 @@ print(get_version())
 
     if [ -z "$VERSION" ]; then
         # Fallback: leer pyproject.toml directamente
-        VERSION=$(python3 -c "
+        VERSION=$("${PYTHON[@]}" -c "
 import re
 with open('$PROJECT_ROOT/pyproject.toml') as f:
     for line in f:
@@ -175,7 +175,7 @@ phase_freeze() {
     log_info "Usando spec: $spec_path"
     cd "$PROJECT_ROOT"
 
-    if python3 -m PyInstaller "$spec_path" --noconfirm --clean; then
+    if "${PYTHON[@]}" -m PyInstaller "$spec_path" --noconfirm --clean; then
         log_ok "PyInstaller completado exitosamente"
     else
         log_error "PyInstaller fallo"

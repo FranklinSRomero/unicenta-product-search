@@ -162,7 +162,7 @@ To create a Windows installer:
 
 1. Install [Inno Setup 6](https://jrsoftware.org/isdl.php) (or later)
 2. Open `packaging/installer.iss` in Inno Setup Compiler
-3. Compile: `iscc packaging\installer.iss` → produces `dist\ConsultaProductos-Setup-0.1.0.exe`
+3. Compile: `iscc packaging\installer.iss` → produces `dist\ConsultaProductos-Setup-0.1.1.exe`
 
 The installer installs to `%ProgramFiles%\ConsultaProductos`, creates Start Menu and Desktop shortcuts, and includes an uninstaller.
 
@@ -220,4 +220,4 @@ Copy [`docs/win7-test-report.md`](win7-test-report.md) and fill in results.
 
 ---
 
-*Last updated: 2026-07-11 · Version 0.1.0*
+*Last updated: 2026-07-24 · Version 0.1.1*

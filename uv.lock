@@ -2,6 +2,9 @@ version = 1
 revision = 3
 requires-python = "==3.8.*"
 
+[manifest]
+overrides = [{ name = "pyqt5-qt5", marker = "sys_platform != 'win32'" }]
+
 [[package]]
 name = "altgraph"
 version = "0.17.5"
@@ -269,7 +272,7 @@ name = "pyqt5"
 version = "5.15.10"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "pyqt5-qt5" },
+    { name = "pyqt5-qt5", marker = "sys_platform != 'win32'" },
     { name = "pyqt5-sip" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/4d/5d/b8b6e26956ec113ad3f566e02abd12ac3a56b103fcc7e0735e27ee4a1df3/PyQt5-5.15.10.tar.gz", hash = "sha256:d46b7804b1b10a4ff91753f8113e5b5580d2b4462f3226288e2d84497334898a", size = 3242654, upload-time = "2023-10-14T10:27:00.553Z" }

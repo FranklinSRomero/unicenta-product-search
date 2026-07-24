@@ -1,0 +1,4 @@
+-- Optional local MariaDB seed file.
+--
+-- Docker Compose starts successfully with this empty file. To import a private
+-- catalog dump, set DB_SEED_FILE to its local path before the first startup.

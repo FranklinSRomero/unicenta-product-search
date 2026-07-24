@@ -1,0 +1,34 @@
+[
+  {
+    "line_number": 184,
+    "original": "-----",
+    "normalized": "-----",
+    "reasons": [
+      "separator"
+    ]
+  },
+  {
+    "line_number": 185,
+    "original": "33333",
+    "normalized": "33333",
+    "reasons": [
+      "numeric_only_short"
+    ]
+  },
+  {
+    "line_number": 500,
+    "original": "AZ",
+    "normalized": "az",
+    "reasons": [
+      "very_short"
+    ]
+  },
+  {
+    "line_number": 4398,
+    "original": "P",
+    "normalized": "p",
+    "reasons": [
+      "very_short"
+    ]
+  }
+]

@@ -5,8 +5,10 @@ from typing import List, Optional
 
 from PyQt5.QtCore import QModelIndex, Qt, pyqtSignal
 from PyQt5.QtGui import QColor, QPainter
+
 from PyQt5.QtWidgets import (
     QAbstractItemView,
+    QStyle,
     QStyledItemDelegate,
     QStyleOptionViewItem,
     QTableView,
@@ -34,12 +36,12 @@ class ProductDelegate(QStyledItemDelegate):
     ) -> None:
         if painter is None:
             return
-        product: Optional[Product] = index.data(Qt.ItemDataRole.UserRole)
+        product: Optional[Product] = index.data(Qt.UserRole)  # type: ignore[attr-defined]
         if product is not None and index.column() == ProductTableModel.COL_STOCK:
             painter.save()
             color = _STOCK_COLORS.get(product.stock_state, QColor("#212121"))
             palette = option.palette
-            if option.state & QStyleOptionViewItem.StateFlag.Selected:
+            if option.state & QStyle.State_Selected:
                 painter.fillRect(option.rect, palette.highlight())
             else:
                 painter.fillRect(option.rect, palette.base())
@@ -48,7 +50,7 @@ class ProductDelegate(QStyledItemDelegate):
             font.setBold(True)
             painter.setFont(font)
             text = str(product.stock_total)
-            painter.drawText(option.rect, Qt.AlignmentFlag.AlignRight | Qt.AlignmentFlag.AlignVCenter, text)
+            painter.drawText(option.rect, Qt.AlignRight | Qt.AlignVCenter, text)  # type: ignore[attr-defined]
             painter.restore()
         else:
             super().paint(painter, option, index)
@@ -67,9 +69,9 @@ class ResultTableView(QTableView):
 
         # Configuración visual
         self.setAlternatingRowColors(True)
-        self.setSelectionBehavior(QAbstractItemView.SelectionBehavior.SelectRows)
-        self.setSelectionMode(QAbstractItemView.SelectionMode.SingleSelection)
-        self.setEditTriggers(QAbstractItemView.EditTrigger.NoEditTriggers)
+        self.setSelectionBehavior(QAbstractItemView.SelectRows)
+        self.setSelectionMode(QAbstractItemView.SingleSelection)
+        self.setEditTriggers(QAbstractItemView.NoEditTriggers)
         vh = self.verticalHeader()
         if vh is not None:
             vh.setVisible(False)

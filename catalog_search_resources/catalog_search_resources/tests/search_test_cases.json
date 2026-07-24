@@ -1,0 +1,1689 @@
+{
+  "version": 1,
+  "cases": [
+    {
+      "query": "adehesivas",
+      "expected_terms": [
+        "adhesivas"
+      ],
+      "forbidden_terms": [],
+      "reason": "Corrección ortográfica aprobada.",
+      "max_rank": 10
+    },
+    {
+      "query": "agrande",
+      "expected_terms": [
+        "grande"
+      ],
+      "forbidden_terms": [],
+      "reason": "Corrección ortográfica aprobada.",
+      "max_rank": 10
+    },
+    {
+      "query": "archicador",
+      "expected_terms": [
+        "archivador"
+      ],
+      "forbidden_terms": [],
+      "reason": "Corrección ortográfica aprobada.",
+      "max_rank": 10
+    },
+    {
+      "query": "archivaodr",
+      "expected_terms": [
+        "archivador"
+      ],
+      "forbidden_terms": [],
+      "reason": "Corrección ortográfica aprobada.",
+      "max_rank": 10
+    },
+    {
+      "query": "archivaro",
+      "expected_terms": [
+        "archivador"
+      ],
+      "forbidden_terms": [],
+      "reason": "Corrección ortográfica aprobada.",
+      "max_rank": 10
+    },
+    {
+      "query": "arcivador",
+      "expected_terms": [
+        "archivador"
+      ],
+      "forbidden_terms": [],
+      "reason": "Corrección ortográfica aprobada.",
+      "max_rank": 10
+    },
+    {
+      "query": "argolllado",
+      "expected_terms": [
+        "argollado"
+      ],
+      "forbidden_terms": [],
+      "reason": "Corrección ortográfica aprobada.",
+      "max_rank": 10
+    },
+    {
+      "query": "arrendamiendo",
+      "expected_terms": [
+        "arrendamiento"
+      ],
+      "forbidden_terms": [],
+      "reason": "Corrección ortográfica aprobada.",
+      "max_rank": 10
+    },
+    {
+      "query": "balanco",
+      "expected_terms": [
+        "blanco"
+      ],
+      "forbidden_terms": [],
+      "reason": "Corrección ortográfica aprobada.",
+      "max_rank": 10
+    },
+    {
+      "query": "biligrafo",
+      "expected_terms": [
+        "boligrafo"
+      ],
+      "forbidden_terms": [],
+      "reason": "Corrección ortográfica aprobada.",
+      "max_rank": 10
+    },
+    {
+      "query": "biligtradfo",
+      "expected_terms": [
+        "boligrafo"
+      ],
+      "forbidden_terms": [],
+      "reason": "Corrección ortográfica aprobada.",
+      "max_rank": 10
+    },
+    {
+      "query": "bistur",
+      "expected_terms": [
+        "bisturi"
+      ],
+      "forbidden_terms": [],
+      "reason": "Corrección ortográfica aprobada.",
+      "max_rank": 10
+    },
+    {
+      "query": "bistury",
+      "expected_terms": [
+        "bisturi"
+      ],
+      "forbidden_terms": [],
+      "reason": "Corrección ortográfica aprobada.",
+      "max_rank": 10
+    },
+    {
+      "query": "bligrafo",
+      "expected_terms": [
+        "boligrafo"
+      ],
+      "forbidden_terms": [],
+      "reason": "Corrección ortográfica aprobada.",
+      "max_rank": 10
+    },
+    {
+      "query": "boligarfo",
+      "expected_terms": [
+        "boligrafo"
+      ],
+      "forbidden_terms": [],
+      "reason": "Corrección ortográfica aprobada.",
+      "max_rank": 10
+    },
+    {
+      "query": "boliggrafo",
+      "expected_terms": [
+        "boligrafo"
+      ],
+      "forbidden_terms": [],
+      "reason": "Corrección ortográfica aprobada.",
+      "max_rank": 10
+    },
+    {
+      "query": "boligtradfo",
+      "expected_terms": [
+        "boligrafo"
+      ],
+      "forbidden_terms": [],
+      "reason": "Corrección ortográfica aprobada.",
+      "max_rank": 10
+    },
+    {
+      "query": "bolifrafor",
+      "expected_terms": [
+        "boligrafo"
+      ],
+      "forbidden_terms": [],
+      "reason": "Corrección ortográfica aprobada.",
+      "max_rank": 10
+    },
+    {
+      "query": "bolifrafo",
+      "expected_terms": [
+        "boligrafo"
+      ],
+      "forbidden_terms": [],
+      "reason": "Corrección ortográfica aprobada.",
+      "max_rank": 10
+    },
+    {
+      "query": "boliografo",
+      "expected_terms": [
+        "boligrafo"
+      ],
+      "forbidden_terms": [],
+      "reason": "Corrección ortográfica aprobada.",
+      "max_rank": 10
+    },
+    {
+      "query": "bolsilo",
+      "expected_terms": [
+        "bolsillo"
+      ],
+      "forbidden_terms": [],
+      "reason": "Corrección ortográfica aprobada.",
+      "max_rank": 10
+    },
+    {
+      "query": "bolsilos",
+      "expected_terms": [
+        "bolsillos"
+      ],
+      "forbidden_terms": [],
+      "reason": "Corrección ortográfica aprobada.",
+      "max_rank": 10
+    },
+    {
+      "query": "borravble",
+      "expected_terms": [
+        "borrable"
+      ],
+      "forbidden_terms": [],
+      "reason": "Corrección ortográfica aprobada.",
+      "max_rank": 10
+    },
+    {
+      "query": "bristiol",
+      "expected_terms": [
+        "bristol"
+      ],
+      "forbidden_terms": [],
+      "reason": "Corrección ortográfica aprobada.",
+      "max_rank": 10
+    },
+    {
+      "query": "caderno",
+      "expected_terms": [
+        "cuaderno"
+      ],
+      "forbidden_terms": [],
+      "reason": "Corrección ortográfica aprobada.",
+      "max_rank": 10
+    },
+    {
+      "query": "caertilla",
+      "expected_terms": [
+        "cartilla"
+      ],
+      "forbidden_terms": [],
+      "reason": "Corrección ortográfica aprobada.",
+      "max_rank": 10
+    },
+    {
+      "query": "catell",
+      "expected_terms": [
+        "castell"
+      ],
+      "forbidden_terms": [],
+      "reason": "Corrección ortográfica aprobada.",
+      "max_rank": 10
+    },
+    {
+      "query": "catlina",
+      "expected_terms": [
+        "cartulina"
+      ],
+      "forbidden_terms": [],
+      "reason": "Corrección ortográfica aprobada.",
+      "max_rank": 10
+    },
+    {
+      "query": "catluna",
+      "expected_terms": [
+        "cartulina"
+      ],
+      "forbidden_terms": [],
+      "reason": "Corrección ortográfica aprobada.",
+      "max_rank": 10
+    },
+    {
+      "query": "catlogo",
+      "expected_terms": [
+        "catalogo"
+      ],
+      "forbidden_terms": [],
+      "reason": "Corrección ortográfica aprobada.",
+      "max_rank": 10
+    },
+    {
+      "query": "catolina",
+      "expected_terms": [
+        "cartulina"
+      ],
+      "forbidden_terms": [],
+      "reason": "Corrección ortográfica aprobada.",
+      "max_rank": 10
+    },
+    {
+      "query": "catulina",
+      "expected_terms": [
+        "cartulina"
+      ],
+      "forbidden_terms": [],
+      "reason": "Corrección ortográfica aprobada.",
+      "max_rank": 10
+    },
+    {
+      "query": "cauderno",
+      "expected_terms": [
+        "cuaderno"
+      ],
+      "forbidden_terms": [],
+      "reason": "Corrección ortográfica aprobada.",
+      "max_rank": 10
+    },
+    {
+      "query": "cepilo",
+      "expected_terms": [
+        "cepillo"
+      ],
+      "forbidden_terms": [],
+      "reason": "Corrección ortográfica aprobada.",
+      "max_rank": 10
+    },
+    {
+      "query": "ceramixca",
+      "expected_terms": [
+        "ceramica"
+      ],
+      "forbidden_terms": [],
+      "reason": "Corrección ortográfica aprobada.",
+      "max_rank": 10
+    },
+    {
+      "query": "colereo",
+      "expected_terms": [
+        "colero"
+      ],
+      "forbidden_terms": [],
+      "reason": "Corrección ortográfica aprobada.",
+      "max_rank": 10
+    },
+    {
+      "query": "cometiquera",
+      "expected_terms": [
+        "cosmetiquera"
+      ],
+      "forbidden_terms": [],
+      "reason": "Corrección ortográfica aprobada.",
+      "max_rank": 10
+    },
+    {
+      "query": "corector",
+      "expected_terms": [
+        "corrector"
+      ],
+      "forbidden_terms": [],
+      "reason": "Corrección ortográfica aprobada.",
+      "max_rank": 10
+    },
+    {
+      "query": "corazson",
+      "expected_terms": [
+        "corazon"
+      ],
+      "forbidden_terms": [],
+      "reason": "Corrección ortográfica aprobada.",
+      "max_rank": 10
+    },
+    {
+      "query": "cosdora",
+      "expected_terms": [
+        "cosedora"
+      ],
+      "forbidden_terms": [],
+      "reason": "Corrección ortográfica aprobada.",
+      "max_rank": 10
+    },
+    {
+      "query": "cosmeriquera",
+      "expected_terms": [
+        "cosmetiquera"
+      ],
+      "forbidden_terms": [],
+      "reason": "Corrección ortográfica aprobada.",
+      "max_rank": 10
+    },
+    {
+      "query": "cotalogo",
+      "expected_terms": [
+        "catalogo"
+      ],
+      "forbidden_terms": [],
+      "reason": "Corrección ortográfica aprobada.",
+      "max_rank": 10
+    },
+    {
+      "query": "cuadeerno",
+      "expected_terms": [
+        "cuaderno"
+      ],
+      "forbidden_terms": [],
+      "reason": "Corrección ortográfica aprobada.",
+      "max_rank": 10
+    },
+    {
+      "query": "cuadeno",
+      "expected_terms": [
+        "cuaderno"
+      ],
+      "forbidden_terms": [],
+      "reason": "Corrección ortográfica aprobada.",
+      "max_rank": 10
+    },
+    {
+      "query": "cuadereno",
+      "expected_terms": [
+        "cuaderno"
+      ],
+      "forbidden_terms": [],
+      "reason": "Corrección ortográfica aprobada.",
+      "max_rank": 10
+    },
+    {
+      "query": "cuaderniullo",
+      "expected_terms": [
+        "cuadernillo"
+      ],
+      "forbidden_terms": [],
+      "reason": "Corrección ortográfica aprobada.",
+      "max_rank": 10
+    },
+    {
+      "query": "cuariculado",
+      "expected_terms": [
+        "cuadriculado"
+      ],
+      "forbidden_terms": [],
+      "reason": "Corrección ortográfica aprobada.",
+      "max_rank": 10
+    },
+    {
+      "query": "cuederno",
+      "expected_terms": [
+        "cuaderno"
+      ],
+      "forbidden_terms": [],
+      "reason": "Corrección ortográfica aprobada.",
+      "max_rank": 10
+    },
+    {
+      "query": "demaquillante",
+      "expected_terms": [
+        "desmaquillante"
+      ],
+      "forbidden_terms": [],
+      "reason": "Corrección ortográfica aprobada.",
+      "max_rank": 10
+    },
+    {
+      "query": "diccionarion",
+      "expected_terms": [
+        "diccionario"
+      ],
+      "forbidden_terms": [],
+      "reason": "Corrección ortográfica aprobada.",
+      "max_rank": 10
+    },
+    {
+      "query": "didacticoo",
+      "expected_terms": [
+        "didactico"
+      ],
+      "forbidden_terms": [],
+      "reason": "Corrección ortográfica aprobada.",
+      "max_rank": 10
+    },
+    {
+      "query": "didactiico",
+      "expected_terms": [
+        "didactico"
+      ],
+      "forbidden_terms": [],
+      "reason": "Corrección ortográfica aprobada.",
+      "max_rank": 10
+    },
+    {
+      "query": "didcatico",
+      "expected_terms": [
+        "didactico"
+      ],
+      "forbidden_terms": [],
+      "reason": "Corrección ortográfica aprobada.",
+      "max_rank": 10
+    },
+    {
+      "query": "didiactico",
+      "expected_terms": [
+        "didactico"
+      ],
+      "forbidden_terms": [],
+      "reason": "Corrección ortográfica aprobada.",
+      "max_rank": 10
+    },
+    {
+      "query": "diedema",
+      "expected_terms": [
+        "diadema"
+      ],
+      "forbidden_terms": [],
+      "reason": "Corrección ortográfica aprobada.",
+      "max_rank": 10
+    },
+    {
+      "query": "didema",
+      "expected_terms": [
+        "diadema"
+      ],
+      "forbidden_terms": [],
+      "reason": "Corrección ortográfica aprobada.",
+      "max_rank": 10
+    },
+    {
+      "query": "dinosuario",
+      "expected_terms": [
+        "dinosaurio"
+      ],
+      "forbidden_terms": [],
+      "reason": "Corrección ortográfica aprobada.",
+      "max_rank": 10
+    },
+    {
+      "query": "dinosaurrio",
+      "expected_terms": [
+        "dinosaurio"
+      ],
+      "forbidden_terms": [],
+      "reason": "Corrección ortográfica aprobada.",
+      "max_rank": 10
+    },
+    {
+      "query": "econmico",
+      "expected_terms": [
+        "economico"
+      ],
+      "forbidden_terms": [],
+      "reason": "Corrección ortográfica aprobada.",
+      "max_rank": 10
+    },
+    {
+      "query": "erscolar",
+      "expected_terms": [
+        "escolar"
+      ],
+      "forbidden_terms": [],
+      "reason": "Corrección ortográfica aprobada.",
+      "max_rank": 10
+    },
+    {
+      "query": "esacarapela",
+      "expected_terms": [
+        "escarapela"
+      ],
+      "forbidden_terms": [],
+      "reason": "Corrección ortográfica aprobada.",
+      "max_rank": 10
+    },
+    {
+      "query": "escarcahado",
+      "expected_terms": [
+        "escarchado"
+      ],
+      "forbidden_terms": [],
+      "reason": "Corrección ortográfica aprobada.",
+      "max_rank": 10
+    },
+    {
+      "query": "espeejo",
+      "expected_terms": [
+        "espejo"
+      ],
+      "forbidden_terms": [],
+      "reason": "Corrección ortográfica aprobada.",
+      "max_rank": 10
+    },
+    {
+      "query": "estamapada",
+      "expected_terms": [
+        "estampada"
+      ],
+      "forbidden_terms": [],
+      "reason": "Corrección ortográfica aprobada.",
+      "max_rank": 10
+    },
+    {
+      "query": "estamapda",
+      "expected_terms": [
+        "estampada"
+      ],
+      "forbidden_terms": [],
+      "reason": "Corrección ortográfica aprobada.",
+      "max_rank": 10
+    },
+    {
+      "query": "estamopada",
+      "expected_terms": [
+        "estampada"
+      ],
+      "forbidden_terms": [],
+      "reason": "Corrección ortográfica aprobada.",
+      "max_rank": 10
+    },
+    {
+      "query": "estiker",
+      "expected_terms": [
+        "sticker"
+      ],
+      "forbidden_terms": [],
+      "reason": "Corrección ortográfica aprobada.",
+      "max_rank": 10
+    },
+    {
+      "query": "ferrocaril",
+      "expected_terms": [
+        "ferrocarril"
+      ],
+      "forbidden_terms": [],
+      "reason": "Corrección ortográfica aprobada.",
+      "max_rank": 10
+    },
+    {
+      "query": "fucsiaa",
+      "expected_terms": [
+        "fucsia"
+      ],
+      "forbidden_terms": [],
+      "reason": "Corrección ortográfica aprobada.",
+      "max_rank": 10
+    },
+    {
+      "query": "fuccia",
+      "expected_terms": [
+        "fucsia"
+      ],
+      "forbidden_terms": [],
+      "reason": "Corrección ortográfica aprobada.",
+      "max_rank": 10
+    },
+    {
+      "query": "garnade",
+      "expected_terms": [
+        "grande"
+      ],
+      "forbidden_terms": [],
+      "reason": "Corrección ortográfica aprobada.",
+      "max_rank": 10
+    },
+    {
+      "query": "garnde",
+      "expected_terms": [
+        "grande"
+      ],
+      "forbidden_terms": [],
+      "reason": "Corrección ortográfica aprobada.",
+      "max_rank": 10
+    },
+    {
+      "query": "grandea",
+      "expected_terms": [
+        "grande"
+      ],
+      "forbidden_terms": [],
+      "reason": "Corrección ortográfica aprobada.",
+      "max_rank": 10
+    },
+    {
+      "query": "grandre",
+      "expected_terms": [
+        "grande"
+      ],
+      "forbidden_terms": [],
+      "reason": "Corrección ortográfica aprobada.",
+      "max_rank": 10
+    },
+    {
+      "query": "gramaos",
+      "expected_terms": [
+        "gramos"
+      ],
+      "forbidden_terms": [],
+      "reason": "Corrección ortográfica aprobada.",
+      "max_rank": 10
+    },
+    {
+      "query": "hologramda",
+      "expected_terms": [
+        "hologramada"
+      ],
+      "forbidden_terms": [],
+      "reason": "Corrección ortográfica aprobada.",
+      "max_rank": 10
+    },
+    {
+      "query": "holoramica",
+      "expected_terms": [
+        "holografica"
+      ],
+      "forbidden_terms": [],
+      "reason": "Corrección ortográfica aprobada.",
+      "max_rank": 10
+    },
+    {
+      "query": "hombrete",
+      "expected_terms": [
+        "hombre"
+      ],
+      "forbidden_terms": [],
+      "reason": "Corrección ortográfica aprobada.",
+      "max_rank": 10
+    },
+    {
+      "query": "hombrte",
+      "expected_terms": [
+        "hombre"
+      ],
+      "forbidden_terms": [],
+      "reason": "Corrección ortográfica aprobada.",
+      "max_rank": 10
+    },
+    {
+      "query": "icpor",
+      "expected_terms": [
+        "icopor"
+      ],
+      "forbidden_terms": [],
+      "reason": "Corrección ortográfica aprobada.",
+      "max_rank": 10
+    },
+    {
+      "query": "esfero gel negro",
+      "expected_terms": [
+        "boligrafo",
+        "gel",
+        "negro"
+      ],
+      "forbidden_terms": [],
+      "reason": "Sinónimo o equivalencia comercial.",
+      "max_rank": 10
+    },
+    {
+      "query": "lapicero azul",
+      "expected_terms": [
+        "boligrafo",
+        "azul"
+      ],
+      "forbidden_terms": [],
+      "reason": "Sinónimo o equivalencia comercial.",
+      "max_rank": 10
+    },
+    {
+      "query": "sacapuntas",
+      "expected_terms": [
+        "tajalapiz"
+      ],
+      "forbidden_terms": [],
+      "reason": "Sinónimo o equivalencia comercial.",
+      "max_rank": 10
+    },
+    {
+      "query": "cosedora",
+      "expected_terms": [
+        "grapadora",
+        "cosedora"
+      ],
+      "forbidden_terms": [],
+      "reason": "Sinónimo o equivalencia comercial.",
+      "max_rank": 10
+    },
+    {
+      "query": "gancho de cosedora",
+      "expected_terms": [
+        "gancho",
+        "cosedora"
+      ],
+      "forbidden_terms": [],
+      "reason": "Sinónimo o equivalencia comercial.",
+      "max_rank": 10
+    },
+    {
+      "query": "cinta doble cara",
+      "expected_terms": [
+        "cinta",
+        "doble"
+      ],
+      "forbidden_terms": [],
+      "reason": "Sinónimo o equivalencia comercial.",
+      "max_rank": 10
+    },
+    {
+      "query": "post it",
+      "expected_terms": [
+        "notas",
+        "adhesivas"
+      ],
+      "forbidden_terms": [],
+      "reason": "Sinónimo o equivalencia comercial.",
+      "max_rank": 10
+    },
+    {
+      "query": "puzzle dinosaurio",
+      "expected_terms": [
+        "rompecabezas",
+        "dinosaurio"
+      ],
+      "forbidden_terms": [],
+      "reason": "Sinónimo o equivalencia comercial.",
+      "max_rank": 10
+    },
+    {
+      "query": "pendrive 16gb",
+      "expected_terms": [
+        "memoria",
+        "usb",
+        "16gb"
+      ],
+      "forbidden_terms": [],
+      "reason": "Sinónimo o equivalencia comercial.",
+      "max_rank": 10
+    },
+    {
+      "query": "auriculares",
+      "expected_terms": [
+        "audifono"
+      ],
+      "forbidden_terms": [],
+      "reason": "Sinónimo o equivalencia comercial.",
+      "max_rank": 10
+    },
+    {
+      "query": "globo feliz cumpleaños",
+      "expected_terms": [
+        "bomba",
+        "cumple"
+      ],
+      "forbidden_terms": [],
+      "reason": "Sinónimo o equivalencia comercial.",
+      "max_rank": 10
+    },
+    {
+      "query": "gloss rosado",
+      "expected_terms": [
+        "brillo",
+        "labial",
+        "rosado"
+      ],
+      "forbidden_terms": [],
+      "reason": "Sinónimo o equivalencia comercial.",
+      "max_rank": 10
+    },
+    {
+      "query": "blush",
+      "expected_terms": [
+        "rubor"
+      ],
+      "forbidden_terms": [],
+      "reason": "Sinónimo o equivalencia comercial.",
+      "max_rank": 10
+    },
+    {
+      "query": "rizador de pestañas",
+      "expected_terms": [
+        "encrespador"
+      ],
+      "forbidden_terms": [],
+      "reason": "Sinónimo o equivalencia comercial.",
+      "max_rank": 10
+    },
+    {
+      "query": "goma eva",
+      "expected_terms": [
+        "foamy"
+      ],
+      "forbidden_terms": [],
+      "reason": "Sinónimo o equivalencia comercial.",
+      "max_rank": 10
+    },
+    {
+      "query": "poliestireno",
+      "expected_terms": [
+        "icopor"
+      ],
+      "forbidden_terms": [],
+      "reason": "Sinónimo o equivalencia comercial.",
+      "max_rank": 10
+    },
+    {
+      "query": "para escribir",
+      "expected_terms": [
+        "boligrafo",
+        "esfero",
+        "lapiz"
+      ],
+      "forbidden_terms": [],
+      "reason": "Consulta por intención o uso.",
+      "max_rank": 15
+    },
+    {
+      "query": "para borrar lapiz",
+      "expected_terms": [
+        "borrador",
+        "goma de borrar"
+      ],
+      "forbidden_terms": [],
+      "reason": "Consulta por intención o uso.",
+      "max_rank": 15
+    },
+    {
+      "query": "para pegar",
+      "expected_terms": [
+        "pegante",
+        "adhesivo",
+        "silicona"
+      ],
+      "forbidden_terms": [],
+      "reason": "Consulta por intención o uso.",
+      "max_rank": 15
+    },
+    {
+      "query": "pegar icopor",
+      "expected_terms": [
+        "pegante icopor",
+        "adhesivo para poliestireno"
+      ],
+      "forbidden_terms": [],
+      "reason": "Consulta por intención o uso.",
+      "max_rank": 15
+    },
+    {
+      "query": "cortar papel",
+      "expected_terms": [
+        "tijera",
+        "bisturi",
+        "cortador"
+      ],
+      "forbidden_terms": [],
+      "reason": "Consulta por intención o uso.",
+      "max_rank": 15
+    },
+    {
+      "query": "para subrayar",
+      "expected_terms": [
+        "resaltador",
+        "marcador fluorescente"
+      ],
+      "forbidden_terms": [],
+      "reason": "Consulta por intención o uso.",
+      "max_rank": 15
+    },
+    {
+      "query": "no se borra",
+      "expected_terms": [
+        "marcador permanente",
+        "marcador indeleble"
+      ],
+      "forbidden_terms": [],
+      "reason": "Consulta por intención o uso.",
+      "max_rank": 15
+    },
+    {
+      "query": "para pintar",
+      "expected_terms": [
+        "tempera",
+        "acuarela",
+        "acrilico"
+      ],
+      "forbidden_terms": [],
+      "reason": "Consulta por intención o uso.",
+      "max_rank": 15
+    },
+    {
+      "query": "para maqueta",
+      "expected_terms": [
+        "icopor",
+        "balso",
+        "foamy"
+      ],
+      "forbidden_terms": [],
+      "reason": "Consulta por intención o uso.",
+      "max_rank": 15
+    },
+    {
+      "query": "papel para diploma",
+      "expected_terms": [
+        "opalina",
+        "pergamino",
+        "cartulina"
+      ],
+      "forbidden_terms": [],
+      "reason": "Consulta por intención o uso.",
+      "max_rank": 15
+    },
+    {
+      "query": "papel para cartel",
+      "expected_terms": [
+        "cartulina",
+        "papel kraft",
+        "papel bond"
+      ],
+      "forbidden_terms": [],
+      "reason": "Consulta por intención o uso.",
+      "max_rank": 15
+    },
+    {
+      "query": "para archivar",
+      "expected_terms": [
+        "carpeta",
+        "archivador",
+        "az"
+      ],
+      "forbidden_terms": [],
+      "reason": "Consulta por intención o uso.",
+      "max_rank": 15
+    },
+    {
+      "query": "para grapar",
+      "expected_terms": [
+        "grapadora",
+        "cosedora",
+        "grapas"
+      ],
+      "forbidden_terms": [],
+      "reason": "Consulta por intención o uso.",
+      "max_rank": 15
+    },
+    {
+      "query": "dibujo tecnico",
+      "expected_terms": [
+        "regla",
+        "escuadra",
+        "compas"
+      ],
+      "forbidden_terms": [],
+      "reason": "Consulta por intención o uso.",
+      "max_rank": 15
+    },
+    {
+      "query": "imprimir fotos",
+      "expected_terms": [
+        "papel fotografico"
+      ],
+      "forbidden_terms": [],
+      "reason": "Consulta por intención o uso.",
+      "max_rank": 15
+    },
+    {
+      "query": "envolver regalo",
+      "expected_terms": [
+        "papel regalo",
+        "bolsa regalo",
+        "caja regalo"
+      ],
+      "forbidden_terms": [],
+      "reason": "Consulta por intención o uso.",
+      "max_rank": 15
+    },
+    {
+      "query": "decorar cumpleaños",
+      "expected_terms": [
+        "globos",
+        "bombas",
+        "banderines"
+      ],
+      "forbidden_terms": [],
+      "reason": "Consulta por intención o uso.",
+      "max_rank": 15
+    },
+    {
+      "query": "para el cabello",
+      "expected_terms": [
+        "balaca",
+        "diadema",
+        "caiman"
+      ],
+      "forbidden_terms": [],
+      "reason": "Consulta por intención o uso.",
+      "max_rank": 15
+    },
+    {
+      "query": "maquillaje para labios",
+      "expected_terms": [
+        "brillo labial",
+        "gloss",
+        "labial"
+      ],
+      "forbidden_terms": [],
+      "reason": "Consulta por intención o uso.",
+      "max_rank": 15
+    },
+    {
+      "query": "maquillaje para ojos",
+      "expected_terms": [
+        "sombra",
+        "delineador",
+        "pestanina"
+      ],
+      "forbidden_terms": [],
+      "reason": "Consulta por intención o uso.",
+      "max_rank": 15
+    },
+    {
+      "query": "maquillaje para rostro",
+      "expected_terms": [
+        "base de maquillaje",
+        "polvo",
+        "rubor"
+      ],
+      "forbidden_terms": [],
+      "reason": "Consulta por intención o uso.",
+      "max_rank": 15
+    },
+    {
+      "query": "Kit Piel Mistic Face Ref KMF2247",
+      "expected_terms": [
+        "kit",
+        "piel",
+        "mistic",
+        "face"
+      ],
+      "forbidden_terms": [],
+      "reason": "Nombre exacto del catálogo.",
+      "max_rank": 1
+    },
+    {
+      "query": "Kit Piel Mistic Face Ref KMF2247",
+      "expected_terms": [
+        "kit",
+        "piel",
+        "mistic",
+        "face"
+      ],
+      "forbidden_terms": [],
+      "reason": "Nombre exacto del catálogo.",
+      "max_rank": 1
+    },
+    {
+      "query": "Primer Masmelo Trendy REF PM02",
+      "expected_terms": [
+        "primer",
+        "masmelo",
+        "trendy",
+        "ref"
+      ],
+      "forbidden_terms": [],
+      "reason": "Nombre exacto del catálogo.",
+      "max_rank": 1
+    },
+    {
+      "query": "Contorno En Crema Bronzer Stamp Ref BET1496",
+      "expected_terms": [
+        "contorno",
+        "en",
+        "crema",
+        "bronzer"
+      ],
+      "forbidden_terms": [],
+      "reason": "Nombre exacto del catálogo.",
+      "max_rank": 1
+    },
+    {
+      "query": "Kit Corporal Stitch Dy2376",
+      "expected_terms": [
+        "kit",
+        "corporal",
+        "stitch",
+        "dy2376"
+      ],
+      "forbidden_terms": [],
+      "reason": "Nombre exacto del catálogo.",
+      "max_rank": 1
+    },
+    {
+      "query": "Kit Rubor y Gloss Pinky News Ref KPN2248",
+      "expected_terms": [
+        "kit",
+        "rubor",
+        "y",
+        "gloss"
+      ],
+      "forbidden_terms": [],
+      "reason": "Nombre exacto del catálogo.",
+      "max_rank": 1
+    },
+    {
+      "query": "Kit Rubor y Gloss Pinky News Ref KPN2248",
+      "expected_terms": [
+        "kit",
+        "rubor",
+        "y",
+        "gloss"
+      ],
+      "forbidden_terms": [],
+      "reason": "Nombre exacto del catálogo.",
+      "max_rank": 1
+    },
+    {
+      "query": "Polvos Sueltos Osito Teddy Ref PST1590",
+      "expected_terms": [
+        "polvos",
+        "sueltos",
+        "osito",
+        "teddy"
+      ],
+      "forbidden_terms": [],
+      "reason": "Nombre exacto del catálogo.",
+      "max_rank": 1
+    },
+    {
+      "query": "Brillo Llavero Hippie Chic Ref BHC2273",
+      "expected_terms": [
+        "brillo",
+        "llavero",
+        "hippie",
+        "chic"
+      ],
+      "forbidden_terms": [],
+      "reason": "Nombre exacto del catálogo.",
+      "max_rank": 1
+    },
+    {
+      "query": "Corrector Doble Super Cool Ref SP98",
+      "expected_terms": [
+        "corrector",
+        "doble",
+        "super",
+        "cool"
+      ],
+      "forbidden_terms": [],
+      "reason": "Nombre exacto del catálogo.",
+      "max_rank": 1
+    },
+    {
+      "query": "Encrespador Profesional Oro Rosa Ref ET01/edt660",
+      "expected_terms": [
+        "encrespador",
+        "profesional",
+        "oro",
+        "rosa"
+      ],
+      "forbidden_terms": [],
+      "reason": "Nombre exacto del catálogo.",
+      "max_rank": 1
+    },
+    {
+      "query": "Gel Fijador Cejas Barbie Vaquera Ref MT2380",
+      "expected_terms": [
+        "gel",
+        "fijador",
+        "cejas",
+        "barbie"
+      ],
+      "forbidden_terms": [],
+      "reason": "Nombre exacto del catálogo.",
+      "max_rank": 1
+    },
+    {
+      "query": "Polvos Sueltos Master Touch Ref PMT1741",
+      "expected_terms": [
+        "polvos",
+        "sueltos",
+        "master",
+        "touch"
+      ],
+      "forbidden_terms": [],
+      "reason": "Nombre exacto del catálogo.",
+      "max_rank": 1
+    },
+    {
+      "query": "Rubor En Barra Barbie Vaquera Ref MT2381",
+      "expected_terms": [
+        "rubor",
+        "en",
+        "barra",
+        "barbie"
+      ],
+      "forbidden_terms": [],
+      "reason": "Nombre exacto del catálogo.",
+      "max_rank": 1
+    },
+    {
+      "query": "Rubor En Crema Star Ref RCS2205",
+      "expected_terms": [
+        "rubor",
+        "en",
+        "crema",
+        "star"
+      ],
+      "forbidden_terms": [],
+      "reason": "Nombre exacto del catálogo.",
+      "max_rank": 1
+    },
+    {
+      "query": "Brillo De Labios Aura Ref BAT1878",
+      "expected_terms": [
+        "brillo",
+        "de",
+        "labios",
+        "aura"
+      ],
+      "forbidden_terms": [],
+      "reason": "Nombre exacto del catálogo.",
+      "max_rank": 1
+    },
+    {
+      "query": "CUADERNO SCRIBE IN BLACK",
+      "expected_terms": [
+        "cuaderno",
+        "scribe",
+        "in",
+        "black"
+      ],
+      "forbidden_terms": [],
+      "reason": "Nombre exacto del catálogo.",
+      "max_rank": 1
+    },
+    {
+      "query": "Desmaquillante Bifásico Ref DBT1926",
+      "expected_terms": [
+        "desmaquillante",
+        "bifasico",
+        "ref",
+        "dbt1926"
+      ],
+      "forbidden_terms": [],
+      "reason": "Nombre exacto del catálogo.",
+      "max_rank": 1
+    },
+    {
+      "query": "Kit Brochas X 4 Brown Ref Kbb2568",
+      "expected_terms": [
+        "kit",
+        "brochas",
+        "x",
+        "4"
+      ],
+      "forbidden_terms": [],
+      "reason": "Nombre exacto del catálogo.",
+      "max_rank": 1
+    },
+    {
+      "query": "Kit Pelo Fabulosa Ref Kfp2288",
+      "expected_terms": [
+        "kit",
+        "pelo",
+        "fabulosa",
+        "ref"
+      ],
+      "forbidden_terms": [],
+      "reason": "Nombre exacto del catálogo.",
+      "max_rank": 1
+    },
+    {
+      "query": "LOVEBOLSO  NIÑA",
+      "expected_terms": [
+        "lovebolso",
+        "nina"
+      ],
+      "forbidden_terms": [],
+      "reason": "Nombre exacto del catálogo.",
+      "max_rank": 1
+    },
+    {
+      "query": "PINCEL PUNTA  PINCEL UNCICOLOR DEL 1AL6",
+      "expected_terms": [
+        "pincel",
+        "punta",
+        "pincel",
+        "uncicolor"
+      ],
+      "forbidden_terms": [],
+      "reason": "Nombre exacto del catálogo.",
+      "max_rank": 1
+    },
+    {
+      "query": "AJEDREZ MAGNETICO 5 EN 161289",
+      "expected_terms": [
+        "ajedrez",
+        "magnetico",
+        "5",
+        "en"
+      ],
+      "forbidden_terms": [],
+      "reason": "Nombre exacto del catálogo.",
+      "max_rank": 1
+    },
+    {
+      "query": "ARMATODO FAIRLY LAND",
+      "expected_terms": [
+        "armatodo",
+        "fairly",
+        "land"
+      ],
+      "forbidden_terms": [],
+      "reason": "Nombre exacto del catálogo.",
+      "max_rank": 1
+    },
+    {
+      "query": "ARMO CITY BUILDING 11027B",
+      "expected_terms": [
+        "armo",
+        "city",
+        "building",
+        "11027b"
+      ],
+      "forbidden_terms": [],
+      "reason": "Nombre exacto del catálogo.",
+      "max_rank": 1
+    },
+    {
+      "query": "AUTOBUS 137 DIDACTICO  MUSICAL",
+      "expected_terms": [
+        "autobus",
+        "137",
+        "didactico",
+        "musical"
+      ],
+      "forbidden_terms": [],
+      "reason": "Nombre exacto del catálogo.",
+      "max_rank": 1
+    },
+    {
+      "query": "BALACA turbante  balaca  A72 y A93",
+      "expected_terms": [
+        "balaca",
+        "turbante",
+        "balaca",
+        "a72"
+      ],
+      "forbidden_terms": [],
+      "reason": "Nombre exacto del catálogo.",
+      "max_rank": 1
+    },
+    {
+      "query": "BANDA DE CAUCHO",
+      "expected_terms": [
+        "banda",
+        "de",
+        "caucho"
+      ],
+      "forbidden_terms": [],
+      "reason": "Nombre exacto del catálogo.",
+      "max_rank": 1
+    },
+    {
+      "query": "BEAUTY BLENDER /2200",
+      "expected_terms": [
+        "beauty",
+        "blender",
+        "2200"
+      ],
+      "forbidden_terms": [],
+      "reason": "Nombre exacto del catálogo.",
+      "max_rank": 1
+    },
+    {
+      "query": "BEBE RISITAS",
+      "expected_terms": [
+        "bebe",
+        "risitas"
+      ],
+      "forbidden_terms": [],
+      "reason": "Nombre exacto del catálogo.",
+      "max_rank": 1
+    },
+    {
+      "query": "BLOCK BLANCO OFICIO Q NOTA",
+      "expected_terms": [
+        "block",
+        "blanco",
+        "oficio",
+        "q"
+      ],
+      "forbidden_terms": [],
+      "reason": "Nombre exacto del catálogo.",
+      "max_rank": 1
+    },
+    {
+      "query": "BLOCK DIN A3",
+      "expected_terms": [
+        "block",
+        "din",
+        "a3"
+      ],
+      "forbidden_terms": [],
+      "reason": "Nombre exacto del catálogo.",
+      "max_rank": 1
+    },
+    {
+      "query": "BOLIGRAFO  PILOT  BLANCO GEL",
+      "expected_terms": [
+        "boligrafo",
+        "pilot",
+        "blanco",
+        "gel"
+      ],
+      "forbidden_terms": [],
+      "reason": "Nombre exacto del catálogo.",
+      "max_rank": 1
+    },
+    {
+      "query": "BOLIGRAFO BIC CRISTAL ROJO POR CAJA",
+      "expected_terms": [
+        "boligrafo",
+        "bic",
+        "cristal",
+        "rojo"
+      ],
+      "forbidden_terms": [],
+      "reason": "Nombre exacto del catálogo.",
+      "max_rank": 1
+    },
+    {
+      "query": "BOLIGRAFO GEL  CUTE WB ANIMALES",
+      "expected_terms": [
+        "boligrafo",
+        "gel",
+        "cute",
+        "wb"
+      ],
+      "forbidden_terms": [],
+      "reason": "Nombre exacto del catálogo.",
+      "max_rank": 1
+    },
+    {
+      "query": "BOLIGRAFO KILOMETRICO P/FINA  AZUL 0.7 UNIDAD",
+      "expected_terms": [
+        "boligrafo",
+        "kilometrico",
+        "p/fina",
+        "azul"
+      ],
+      "forbidden_terms": [],
+      "reason": "Nombre exacto del catálogo.",
+      "max_rank": 1
+    },
+    {
+      "query": "BOLIGRAFO LUZ MARIPOSA",
+      "expected_terms": [
+        "boligrafo",
+        "luz",
+        "mariposa"
+      ],
+      "forbidden_terms": [],
+      "reason": "Nombre exacto del catálogo.",
+      "max_rank": 1
+    },
+    {
+      "query": "BOLIGRAFO ROLLER OE-022",
+      "expected_terms": [
+        "boligrafo",
+        "roller",
+        "oe-022"
+      ],
+      "forbidden_terms": [],
+      "reason": "Nombre exacto del catálogo.",
+      "max_rank": 1
+    },
+    {
+      "query": "BOLSA DE REGAQLO PEQUEÑA PRIMAVERA NIÑA",
+      "expected_terms": [
+        "bolsa",
+        "de",
+        "regaqlo",
+        "pequena"
+      ],
+      "forbidden_terms": [],
+      "reason": "Nombre exacto del catálogo.",
+      "max_rank": 1
+    },
+    {
+      "query": "BOLSA REGALO L NIÑA",
+      "expected_terms": [
+        "bolsa",
+        "regalo",
+        "l",
+        "nina"
+      ],
+      "forbidden_terms": [],
+      "reason": "Nombre exacto del catálogo.",
+      "max_rank": 1
+    },
+    {
+      "query": "BOLSA REGALO NAVIDAD 23Y503",
+      "expected_terms": [
+        "bolsa",
+        "regalo",
+        "navidad",
+        "23y503"
+      ],
+      "forbidden_terms": [],
+      "reason": "Nombre exacto del catálogo.",
+      "max_rank": 1
+    },
+    {
+      "query": "BOMBA TODO FIESTAS FELIZ CUMPLE",
+      "expected_terms": [
+        "bomba",
+        "todo",
+        "fiestas",
+        "feliz"
+      ],
+      "forbidden_terms": [],
+      "reason": "Nombre exacto del catálogo.",
+      "max_rank": 1
+    },
+    {
+      "query": "BORRADOR  PERSONAJES",
+      "expected_terms": [
+        "borrador",
+        "personajes"
+      ],
+      "forbidden_terms": [],
+      "reason": "Nombre exacto del catálogo.",
+      "max_rank": 1
+    },
+    {
+      "query": "BORRADOR  PERSONAJES",
+      "expected_terms": [
+        "borrador",
+        "personajes"
+      ],
+      "forbidden_terms": [],
+      "reason": "Nombre exacto del catálogo.",
+      "max_rank": 1
+    },
+    {
+      "query": "BORRADOR  PERSONAJES",
+      "expected_terms": [
+        "borrador",
+        "personajes"
+      ],
+      "forbidden_terms": [],
+      "reason": "Nombre exacto del catálogo.",
+      "max_rank": 1
+    },
+    {
+      "query": "BRILLO LIP MAGIC",
+      "expected_terms": [
+        "brillo",
+        "lip",
+        "magic"
+      ],
+      "forbidden_terms": [],
+      "reason": "Nombre exacto del catálogo.",
+      "max_rank": 1
+    },
+    {
+      "query": "BROCHAS Y PINCELES SZ385",
+      "expected_terms": [
+        "brochas",
+        "y",
+        "pinceles",
+        "sz385"
+      ],
+      "forbidden_terms": [],
+      "reason": "Nombre exacto del catálogo.",
+      "max_rank": 1
+    },
+    {
+      "query": "Brillo Candy en Barra REF HCG1283",
+      "expected_terms": [
+        "brillo",
+        "candy",
+        "en",
+        "barra"
+      ],
+      "forbidden_terms": [],
+      "reason": "Nombre exacto del catálogo.",
+      "max_rank": 1
+    },
+    {
+      "query": "CAIMAN *2 JCS/230",
+      "expected_terms": [
+        "caiman",
+        "2",
+        "jcs/230"
+      ],
+      "forbidden_terms": [],
+      "reason": "Nombre exacto del catálogo.",
+      "max_rank": 1
+    },
+    {
+      "query": "CAJA ECOLOGICA MED VENTANA",
+      "expected_terms": [
+        "caja",
+        "ecologica",
+        "med",
+        "ventana"
+      ],
+      "forbidden_terms": [],
+      "reason": "Nombre exacto del catálogo.",
+      "max_rank": 1
+    }
+  ]
+}

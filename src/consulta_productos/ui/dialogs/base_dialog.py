@@ -30,7 +30,7 @@ class _BaseDialog(QDialog):
 
     def __init__(self, parent: Optional[QWidget] = None) -> None:
         super().__init__(parent)
-        self.setWindowFlags(self.windowFlags() | Qt.Dialog)
+        self.setWindowFlags(self.windowFlags() | Qt.Dialog)  # type: ignore[attr-defined]
         self.setModal(True)
         self.setAttribute(Qt.WidgetAttribute.WA_DeleteOnClose)
 
@@ -64,7 +64,7 @@ class _BaseDialog(QDialog):
         """
         if buttons is None:
             button_box = QDialogButtonBox(
-                QDialogButtonBox.StandardButton.Ok | QDialogButtonBox.StandardButton.Cancel,
+                QDialogButtonBox.Ok | QDialogButtonBox.Cancel,
             )
             button_box.accepted.connect(self.accept)
             button_box.rejected.connect(self.reject)
@@ -76,7 +76,8 @@ class _BaseDialog(QDialog):
                     spec["rol"],
                 )
                 if "conectado" in spec and spec["conectado"] is not None:
-                    btn.clicked.connect(spec["conectado"])
+                    if btn is not None:
+                        btn.clicked.connect(spec["conectado"])
         return button_box
 
     def _setup_layout(
@@ -117,3 +118,11 @@ class _BaseDialog(QDialog):
         layout.setContentsMargins(0, 0, 0, 0)
         layout.addWidget(widget, 1)
         return row
+
+    def _setup_standard_buttons(self) -> QDialogButtonBox:
+        """Crear botones estándar Ok + Cancel.
+
+        Returns:
+            QDialogButtonBox con botones Ok y Cancel conectados.
+        """
+        return self._setup_buttons()

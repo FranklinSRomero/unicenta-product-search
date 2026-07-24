@@ -1,12 +1,14 @@
 """Pruebas unitarias para fixtures compartidos (conftest + mock_db)."""
 from __future__ import annotations
 
+from pathlib import Path
 from typing import Any
 
 import pytest
 from consulta_productos.config.settings import AppConfig, DatabaseConfig
 from consulta_productos.domain.catalog import CatalogSnapshot
 from consulta_productos.domain.search_query import SearchRequest, SearchResult
+
 from tests.fixtures.mock_db import (
     create_mock_db_connection,
     patch_database_connection,
@@ -33,6 +35,29 @@ class TestTempConfig:
         temp_config.max_search_results = 100
         assert temp_config.max_search_results == 100
 
+    @pytest.mark.unit
+    def test_load_applies_database_environment_overrides(self, monkeypatch: pytest.MonkeyPatch, tmp_path: Path) -> None:
+        """Las variables de entorno permiten configurar una instalación sin guardar secretos."""
+        monkeypatch.setattr(AppConfig, "config_file", tmp_path / "missing-config.json")
+        monkeypatch.setenv("DB_HOST", "database.example.test")
+        monkeypatch.setenv("DB_PORT", "3307")
+        monkeypatch.setenv("DB_NAME", "catalog")
+        monkeypatch.setenv("DB_USER", "reader")
+        monkeypatch.setenv("DB_PASSWORD", "from-environment")
+        monkeypatch.setenv("LOCATION_ID", "4")
+
+        config = AppConfig()
+        config.load()
+
+        assert config.database == DatabaseConfig(
+            host="database.example.test",
+            port=3307,
+            database="catalog",
+            user="reader",
+            password="from-environment",
+            location_id="4",
+        )
+
 
 class TestMockDb:
     """Pruebas para mock_db fixture y helpers."""
@@ -57,8 +82,6 @@ class TestMockDb:
     def test_patch_database_connection_context(self) -> None:
         """patch_database_connection debe parchear DatabaseConnection."""
         with patch_database_connection() as mock_conn:
-            from consulta_productos.database.connection import DatabaseConnection
-
             assert mock_conn.test_connection() is True
 
     @pytest.mark.unit
@@ -93,14 +116,12 @@ class TestSharedFixtures:
     @pytest.mark.unit
     def test_engine_stub_fixture(self, engine_stub: Any) -> None:
         """engine_stub debe ser un mock de SearchEngine."""
-        from consulta_productos.search.engine import SearchEngine
-
         # Debe tener _catalog con version
         assert engine_stub._catalog.version == 1
 
         # search() debe devolver SearchResult
-        from consulta_productos.domain.search_query import SearchResult as SR
+        from consulta_productos.domain.search_query import SearchResult as SearchResultType
 
         result = engine_stub.search()
-        assert isinstance(result, SR)
+        assert isinstance(result, SearchResultType)
         assert result.total_count == 1

@@ -24,3 +24,15 @@ Thumbs.db
 *.log
 .env
 *.local
+
+# Local data and distribution artifacts
+*.sql
+!database/seed.sql
+*.zip
+*.exe
+*.msi
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.atl/
+analyze.py

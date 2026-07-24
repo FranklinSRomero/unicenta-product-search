@@ -1,0 +1,243 @@
+{
+  "version": 1,
+  "colors": [
+    {
+      "canonical": "negro",
+      "aliases": [
+        "negra",
+        "black"
+      ],
+      "observed_product_count": 180
+    },
+    {
+      "canonical": "azul",
+      "aliases": [
+        "blue"
+      ],
+      "observed_product_count": 109
+    },
+    {
+      "canonical": "rojo",
+      "aliases": [
+        "roja",
+        "red"
+      ],
+      "observed_product_count": 101
+    },
+    {
+      "canonical": "blanco",
+      "aliases": [
+        "blanca",
+        "white"
+      ],
+      "observed_product_count": 99
+    },
+    {
+      "canonical": "metalizado",
+      "aliases": [
+        "metalica",
+        "metalico"
+      ],
+      "observed_product_count": 89
+    },
+    {
+      "canonical": "pastel",
+      "aliases": [
+        "tonos pastel"
+      ],
+      "observed_product_count": 75
+    },
+    {
+      "canonical": "verde",
+      "aliases": [
+        "green"
+      ],
+      "observed_product_count": 59
+    },
+    {
+      "canonical": "surtido",
+      "aliases": [
+        "colores surtidos"
+      ],
+      "observed_product_count": 41
+    },
+    {
+      "canonical": "rosado",
+      "aliases": [
+        "rosada",
+        "rosa",
+        "pink"
+      ],
+      "observed_product_count": 36
+    },
+    {
+      "canonical": "dorado",
+      "aliases": [
+        "oro",
+        "gold"
+      ],
+      "observed_product_count": 32
+    },
+    {
+      "canonical": "amarillo",
+      "aliases": [
+        "amarilla",
+        "yellow"
+      ],
+      "observed_product_count": 30
+    },
+    {
+      "canonical": "neon",
+      "aliases": [
+        "fluorescente"
+      ],
+      "observed_product_count": 28
+    },
+    {
+      "canonical": "cafe",
+      "aliases": [
+        "marron",
+        "brown"
+      ],
+      "observed_product_count": 21
+    },
+    {
+      "canonical": "transparente",
+      "aliases": [
+        "trasparente"
+      ],
+      "observed_product_count": 20
+    },
+    {
+      "canonical": "fucsia",
+      "aliases": [
+        "fuccia",
+        "fuchsia"
+      ],
+      "observed_product_count": 19
+    },
+    {
+      "canonical": "naranja",
+      "aliases": [
+        "orange"
+      ],
+      "observed_product_count": 19
+    },
+    {
+      "canonical": "holografico",
+      "aliases": [
+        "hologramado",
+        "hologramada"
+      ],
+      "observed_product_count": 17
+    },
+    {
+      "canonical": "morado",
+      "aliases": [
+        "morada",
+        "purple"
+      ],
+      "observed_product_count": 17
+    },
+    {
+      "canonical": "gris",
+      "aliases": [
+        "gray",
+        "grey"
+      ],
+      "observed_product_count": 11
+    },
+    {
+      "canonical": "plateado",
+      "aliases": [
+        "plata",
+        "silver"
+      ],
+      "observed_product_count": 11
+    },
+    {
+      "canonical": "piel",
+      "aliases": [
+        "nude"
+      ],
+      "observed_product_count": 9
+    },
+    {
+      "canonical": "turquesa",
+      "aliases": [
+        "azul turquesa"
+      ],
+      "observed_product_count": 8
+    },
+    {
+      "canonical": "violeta",
+      "aliases": [
+        "violet"
+      ],
+      "observed_product_count": 7
+    },
+    {
+      "canonical": "lila",
+      "aliases": [],
+      "observed_product_count": 5
+    },
+    {
+      "canonical": "magenta",
+      "aliases": [],
+      "observed_product_count": 5
+    },
+    {
+      "canonical": "oliva",
+      "aliases": [
+        "verde oliva"
+      ],
+      "observed_product_count": 5
+    },
+    {
+      "canonical": "cobre",
+      "aliases": [
+        "copper"
+      ],
+      "observed_product_count": 3
+    },
+    {
+      "canonical": "menta",
+      "aliases": [
+        "verde menta"
+      ],
+      "observed_product_count": 2
+    },
+    {
+      "canonical": "ocre",
+      "aliases": [],
+      "observed_product_count": 2
+    },
+    {
+      "canonical": "carmin",
+      "aliases": [],
+      "observed_product_count": 1
+    },
+    {
+      "canonical": "esmeralda",
+      "aliases": [
+        "verde esmeralda"
+      ],
+      "observed_product_count": 1
+    },
+    {
+      "canonical": "mostaza",
+      "aliases": [],
+      "observed_product_count": 1
+    },
+    {
+      "canonical": "beige",
+      "aliases": [],
+      "observed_product_count": 0
+    },
+    {
+      "canonical": "coral",
+      "aliases": [],
+      "observed_product_count": 0
+    }
+  ]
+}

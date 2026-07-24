@@ -1,0 +1,23 @@
+{
+  "generated_at_utc": "2026-07-11T05:51:48.443633+00:00",
+  "source_file": "nombres_productos.txt",
+  "non_empty_rows": 7344,
+  "exact_unique_names": 7037,
+  "normalized_unique_names": 6972,
+  "exact_duplicate_occurrences": 307,
+  "normalized_duplicate_occurrences": 372,
+  "unique_tokens": 5758,
+  "protected_identifier_tokens": 1332,
+  "active_spelling_aliases": 149,
+  "automatic_spelling_candidates": 370,
+  "semantic_synonym_groups": 42,
+  "search_test_cases": 167,
+  "noise_records_flagged": 4,
+  "principles": [
+    "MariaDB sigue siendo la fuente oficial del catálogo.",
+    "No deduplicar productos por nombre.",
+    "No activar candidatos automáticos sin revisión.",
+    "Proteger códigos, referencias, medidas y marcas de la corrección difusa.",
+    "Aplicar sinónimos y relaciones de uso con menor peso que coincidencias literales."
+  ]
+}

@@ -90,7 +90,7 @@ class ConnectionDialog(_BaseDialog):
         # Campos del formulario
         form = QFormLayout()
         form.setLabelAlignment(
-            Qt.AlignmentFlag.AlignRight | Qt.AlignmentFlag.AlignVCenter,
+            Qt.AlignRight | Qt.AlignVCenter,  # type: ignore[attr-defined]
         )
 
         self.host_edit = QLineEdit(self._config.host)
@@ -111,7 +111,7 @@ class ConnectionDialog(_BaseDialog):
         form.addRow("Usuario:", self.user_edit)
 
         self.password_edit = QLineEdit(self._config.password)
-        self.password_edit.setEchoMode(QLineEdit.EchoMode.Password)
+        self.password_edit.setEchoMode(QLineEdit.Password)
         self.password_edit.setPlaceholderText("contraseña")
         form.addRow("Contraseña:", self.password_edit)
 
@@ -139,12 +139,14 @@ class ConnectionDialog(_BaseDialog):
         self._button_box = QDialogButtonBox()
         self._connect_btn = self._button_box.addButton(
             "Conectar",
-            QDialogButtonBox.ButtonRole.AcceptRole,
+            QDialogButtonBox.AcceptRole,
         )
         self._cancel_btn = self._button_box.addButton(
             "Cancelar",
-            QDialogButtonBox.ButtonRole.RejectRole,
+            QDialogButtonBox.RejectRole,
         )
+        assert self._connect_btn is not None
+        assert self._cancel_btn is not None
 
         self._connect_btn.clicked.connect(self._on_connect)
         self._cancel_btn.clicked.connect(self.reject)
@@ -169,8 +171,8 @@ class ConnectionDialog(_BaseDialog):
             return
 
         self._testing = True
-        self._connect_btn.setEnabled(False)
-        self._cancel_btn.setEnabled(False)
+        self._connect_btn.setEnabled(False)  # type: ignore[union-attr]
+        self._cancel_btn.setEnabled(False)  # type: ignore[union-attr]
         self._status_label.setText("Conectando...")
 
         self._thread = QThread(self)
@@ -188,8 +190,8 @@ class ConnectionDialog(_BaseDialog):
     def _on_connection_result(self, success: bool, error_msg: str) -> None:
         """Manejar resultado de la prueba de conexión."""
         self._testing = False
-        self._connect_btn.setEnabled(True)
-        self._cancel_btn.setEnabled(True)
+        self._connect_btn.setEnabled(True)  # type: ignore[union-attr]
+        self._cancel_btn.setEnabled(True)  # type: ignore[union-attr]
 
         if success:
             self._status_label.setText("Conectado exitosamente")

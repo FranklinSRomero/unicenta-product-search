@@ -2,8 +2,8 @@
 from __future__ import annotations
 
 import json
+from pathlib import Path
 
-from consulta_productos.config import DatabaseConfig
 from consulta_productos.database import DatabaseConnection, ProductRepository
 from consulta_productos.domain.search_query import FilterState, SearchRequest
 from consulta_productos.search.abbrev import AbbreviationExpander
@@ -15,7 +15,9 @@ from consulta_productos.search.stopwords import StopwordFilter
 from consulta_productos.search.synonyms import SynonymEngine
 from consulta_productos.search.use_cases import UseCaseEngine
 
-TEST_CASES_PATH = "/home/steven/dev/frank/product-search/catalog_search_resources/catalog_search_resources/tests/search_test_cases.json"
+from tests.manual_database import load_database_config
+
+TEST_CASES_PATH = Path(__file__).resolve().parents[1] / "catalog_search_resources" / "catalog_search_resources" / "tests" / "search_test_cases.json"
 
 PASS = 0
 FAIL = 0
@@ -24,11 +26,7 @@ FAIL = 0
 def main() -> None:
     global PASS, FAIL
 
-    config = DatabaseConfig(
-        host="localhost", port=3306, user="unicenta",
-        password="local-development-password", database="unicentica",
-    )
-    conn = DatabaseConnection(config)
+    conn = DatabaseConnection(load_database_config())
     repo = ProductRepository(conn, location_id="0")
     catalog = repo.build_catalog(version=1)
     print(f"Catalog: {catalog.count} products")

@@ -61,25 +61,25 @@ class ProductTableModel(QAbstractTableModel):
     def columnCount(self, _parent: QModelIndex = QModelIndex()) -> int:  # noqa: N802
         return len(self.COLUMNS)
 
-    def data(self, index: QModelIndex, role: int = Qt.ItemDataRole.DisplayRole) -> Any:  # noqa: N802
+    def data(self, index: QModelIndex, role: int = Qt.DisplayRole) -> Any:  # noqa: N802
         if not index.isValid():
             return None
 
         product = self._products[index.row()]
         col = index.column()
 
-        if role == Qt.ItemDataRole.DisplayRole:
+        if role == Qt.DisplayRole:  # type: ignore[attr-defined]
             return self._format_column(product, col)
-        if role == Qt.ItemDataRole.TextAlignmentRole:
+        if role == Qt.TextAlignmentRole:  # type: ignore[attr-defined]
             if col in (self.COL_PRICE, self.COL_STOCK):
-                return Qt.AlignmentFlag.AlignRight | Qt.AlignmentFlag.AlignVCenter
-            return Qt.AlignmentFlag.AlignLeft | Qt.AlignmentFlag.AlignVCenter
-        if role == Qt.ItemDataRole.UserRole:
+                return Qt.AlignRight | Qt.AlignVCenter  # type: ignore[attr-defined]
+            return Qt.AlignLeft | Qt.AlignVCenter  # type: ignore[attr-defined]
+        if role == Qt.UserRole:  # type: ignore[attr-defined]
             return product
         return None
 
-    def headerData(self, section: int, orientation: Qt.Orientation, role: int = Qt.ItemDataRole.DisplayRole) -> Any:  # noqa: N802
-        if orientation == Qt.Orientation.Horizontal and role == Qt.ItemDataRole.DisplayRole and 0 <= section < len(self.COLUMNS):
+    def headerData(self, section: int, orientation: Qt.Orientation, role: int = Qt.DisplayRole) -> Any:  # noqa: N802
+        if orientation == Qt.Horizontal and role == Qt.DisplayRole and 0 <= section < len(self.COLUMNS):  # type: ignore[attr-defined]
             return self.COLUMNS[section][0]
         return None
 

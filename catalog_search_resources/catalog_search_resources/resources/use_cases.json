@@ -1,0 +1,293 @@
+{
+  "version": 1,
+  "policy": "Intent expansions are fallback signals, not literal synonyms.",
+  "use_cases": [
+    {
+      "intent": "escribir",
+      "phrases": [
+        "para escribir",
+        "con que escribir"
+      ],
+      "expand_to": [
+        "boligrafo",
+        "esfero",
+        "lapiz",
+        "marcador"
+      ],
+      "weight": 0.55
+    },
+    {
+      "intent": "borrar_lapiz",
+      "phrases": [
+        "para borrar lapiz",
+        "borrar grafito"
+      ],
+      "expand_to": [
+        "borrador",
+        "goma de borrar"
+      ],
+      "weight": 0.75
+    },
+    {
+      "intent": "pegar",
+      "phrases": [
+        "para pegar",
+        "algo para pegar"
+      ],
+      "expand_to": [
+        "pegante",
+        "adhesivo",
+        "silicona",
+        "cinta adhesiva"
+      ],
+      "weight": 0.55
+    },
+    {
+      "intent": "pegar_icopor",
+      "phrases": [
+        "pegar icopor",
+        "pegante para icopor"
+      ],
+      "expand_to": [
+        "pegante icopor",
+        "adhesivo para poliestireno"
+      ],
+      "weight": 0.85
+    },
+    {
+      "intent": "cortar_papel",
+      "phrases": [
+        "cortar papel",
+        "para recortar"
+      ],
+      "expand_to": [
+        "tijera",
+        "bisturi",
+        "cortador"
+      ],
+      "weight": 0.65
+    },
+    {
+      "intent": "subrayar",
+      "phrases": [
+        "para subrayar",
+        "marcar texto"
+      ],
+      "expand_to": [
+        "resaltador",
+        "marcador fluorescente"
+      ],
+      "weight": 0.8
+    },
+    {
+      "intent": "no_se_borra",
+      "phrases": [
+        "no se borra",
+        "tinta que no se borra"
+      ],
+      "expand_to": [
+        "marcador permanente",
+        "marcador indeleble"
+      ],
+      "weight": 0.8
+    },
+    {
+      "intent": "pintar",
+      "phrases": [
+        "para pintar",
+        "pintura escolar"
+      ],
+      "expand_to": [
+        "tempera",
+        "acuarela",
+        "acrilico",
+        "pincel"
+      ],
+      "weight": 0.55
+    },
+    {
+      "intent": "maquetas",
+      "phrases": [
+        "para maqueta",
+        "hacer maquetas"
+      ],
+      "expand_to": [
+        "icopor",
+        "balso",
+        "foamy",
+        "cartulina",
+        "pegante",
+        "silicona"
+      ],
+      "weight": 0.55
+    },
+    {
+      "intent": "diploma",
+      "phrases": [
+        "papel para diploma",
+        "imprimir diploma"
+      ],
+      "expand_to": [
+        "opalina",
+        "pergamino",
+        "cartulina"
+      ],
+      "weight": 0.7
+    },
+    {
+      "intent": "cartel",
+      "phrases": [
+        "papel para cartel",
+        "hacer cartel",
+        "cartelera"
+      ],
+      "expand_to": [
+        "cartulina",
+        "papel kraft",
+        "papel bond",
+        "marcador"
+      ],
+      "weight": 0.65
+    },
+    {
+      "intent": "archivar",
+      "phrases": [
+        "para archivar",
+        "guardar documentos"
+      ],
+      "expand_to": [
+        "carpeta",
+        "archivador",
+        "az",
+        "legajador"
+      ],
+      "weight": 0.65
+    },
+    {
+      "intent": "grapar",
+      "phrases": [
+        "para grapar",
+        "coser hojas"
+      ],
+      "expand_to": [
+        "grapadora",
+        "cosedora",
+        "grapas",
+        "gancho cosedora"
+      ],
+      "weight": 0.75
+    },
+    {
+      "intent": "dibujo_tecnico",
+      "phrases": [
+        "dibujo tecnico",
+        "geometria"
+      ],
+      "expand_to": [
+        "regla",
+        "escuadra",
+        "compas",
+        "transportador",
+        "block din"
+      ],
+      "weight": 0.65
+    },
+    {
+      "intent": "imprimir_fotos",
+      "phrases": [
+        "imprimir fotos",
+        "papel para fotos"
+      ],
+      "expand_to": [
+        "papel fotografico"
+      ],
+      "weight": 0.9
+    },
+    {
+      "intent": "envolver_regalo",
+      "phrases": [
+        "envolver regalo",
+        "empacar regalo"
+      ],
+      "expand_to": [
+        "papel regalo",
+        "bolsa regalo",
+        "caja regalo",
+        "cinta regalo",
+        "moña"
+      ],
+      "weight": 0.65
+    },
+    {
+      "intent": "cumpleanos",
+      "phrases": [
+        "decorar cumpleaños",
+        "fiesta de cumpleaños"
+      ],
+      "expand_to": [
+        "globos",
+        "bombas",
+        "banderines",
+        "velas",
+        "feliz cumple"
+      ],
+      "weight": 0.65
+    },
+    {
+      "intent": "cabello",
+      "phrases": [
+        "para el cabello",
+        "recoger cabello"
+      ],
+      "expand_to": [
+        "balaca",
+        "diadema",
+        "caiman",
+        "pinza",
+        "bamba",
+        "colero"
+      ],
+      "weight": 0.55
+    },
+    {
+      "intent": "maquillaje_labios",
+      "phrases": [
+        "maquillaje para labios",
+        "brillo para labios"
+      ],
+      "expand_to": [
+        "brillo labial",
+        "gloss",
+        "labial"
+      ],
+      "weight": 0.8
+    },
+    {
+      "intent": "maquillaje_ojos",
+      "phrases": [
+        "maquillaje para ojos"
+      ],
+      "expand_to": [
+        "sombra",
+        "delineador",
+        "pestanina"
+      ],
+      "weight": 0.7
+    },
+    {
+      "intent": "maquillaje_rostro",
+      "phrases": [
+        "maquillaje para rostro",
+        "maquillaje facial"
+      ],
+      "expand_to": [
+        "base de maquillaje",
+        "polvo",
+        "rubor",
+        "iluminador",
+        "corrector"
+      ],
+      "weight": 0.65
+    }
+  ]
+}

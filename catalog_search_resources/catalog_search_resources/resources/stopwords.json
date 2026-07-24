@@ -1,0 +1,37 @@
+{
+  "search_stopwords": [
+    "de",
+    "del",
+    "la",
+    "el",
+    "los",
+    "las",
+    "un",
+    "una",
+    "unos",
+    "unas",
+    "y",
+    "o",
+    "con",
+    "para",
+    "por",
+    "en",
+    "al"
+  ],
+  "low_weight_catalog_terms": [
+    "ref",
+    "referencia",
+    "modelo",
+    "unidad",
+    "unidades",
+    "surtido",
+    "surtidos",
+    "economico",
+    "economica",
+    "importado",
+    "importada"
+  ],
+  "never_drop_from_identifier_search": [
+    "ref"
+  ]
+}

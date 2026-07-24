@@ -99,7 +99,7 @@ class MainWindow(QMainWindow):
         main_layout.addWidget(self._search_bar)
 
         # Splitter: facetas | resultados
-        splitter = QSplitter(Qt.Orientation.Horizontal)
+        splitter = QSplitter(Qt.Horizontal)  # type: ignore[attr-defined]
         splitter.addWidget(self._facet_panel)
         splitter.addWidget(self._result_view)
         splitter.setStretchFactor(0, 0)

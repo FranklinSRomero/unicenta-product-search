@@ -1,0 +1,18 @@
+services:
+  mariadb:
+    image: mariadb:10.1
+    container_name: unicentica-db
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:-local-root-password}
+      MYSQL_DATABASE: ${MYSQL_DATABASE:-unicentica}
+      MYSQL_USER: ${MYSQL_USER:-unicenta}
+      MYSQL_PASSWORD: ${MYSQL_PASSWORD:-local-development-password}
+    ports:
+      - "3306:3306"
+    volumes:
+      - mariadb_data:/var/lib/mysql
+      - ${DB_SEED_FILE:-./database/seed.sql}:/docker-entrypoint-initdb.d/01-init.sql:ro
+
+volumes:
+  mariadb_data:

@@ -7,6 +7,8 @@ from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Any, Dict, Optional, Tuple
 
+from dotenv import load_dotenv
+
 
 @dataclass
 class DatabaseConfig:
@@ -64,7 +66,8 @@ class AppConfig:
         return Path(base) / "ConsultaProductos" / "logs"
 
     def load(self) -> None:
-        """Cargar configuración desde archivo."""
+        """Cargar configuración desde archivo y variables de entorno."""
+        load_dotenv()
         if self.config_file.exists():
             try:
                 with open(self.config_file, encoding="utf-8") as f:
@@ -72,6 +75,16 @@ class AppConfig:
                 self._apply_dict(data)
             except Exception:
                 pass  # Silenciar errores, usar defaults
+
+        database = self.database
+        database.host = os.environ.get("DB_HOST", database.host)
+        database.database = os.environ.get("DB_NAME", database.database)
+        database.user = os.environ.get("DB_USER", database.user)
+        database.password = os.environ.get("DB_PASSWORD", database.password)
+        database.location_id = os.environ.get("LOCATION_ID", database.location_id)
+        env_port = os.environ.get("DB_PORT")
+        if env_port and env_port.isdigit():
+            database.port = int(env_port)
 
     def save(self) -> None:
         """Guardar configuración (sin contraseña)."""

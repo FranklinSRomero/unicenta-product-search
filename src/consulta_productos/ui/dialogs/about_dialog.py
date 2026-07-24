@@ -41,11 +41,11 @@ class AboutDialog(_BaseDialog):
         title_font.setPointSize(16)
         title_font.setBold(True)
         title.setFont(title_font)
-        title.setAlignment(Qt.AlignmentFlag.AlignCenter)
+        title.setAlignment(Qt.AlignCenter)  # type: ignore[attr-defined]
 
         # Versión
         version_label = QLabel(f"Versión {app_version}")
-        version_label.setAlignment(Qt.AlignmentFlag.AlignCenter)
+        version_label.setAlignment(Qt.AlignCenter)  # type: ignore[attr-defined]
         self.version_label = version_label
 
         # Información del sistema
@@ -54,11 +54,11 @@ class AboutDialog(_BaseDialog):
             f"PyQt5 {QT_VERSION_STR}\n"
             f"Plataforma: {sys.platform}",
         )
-        info.setAlignment(Qt.AlignmentFlag.AlignCenter)
+        info.setAlignment(Qt.AlignCenter)  # type: ignore[attr-defined]
         info.setWordWrap(True)
 
         # Botón Cerrar
-        button_box = QDialogButtonBox(QDialogButtonBox.StandardButton.Close)
+        button_box = QDialogButtonBox(QDialogButtonBox.Close)
         button_box.rejected.connect(self._close_dialog)
 
         # Layout

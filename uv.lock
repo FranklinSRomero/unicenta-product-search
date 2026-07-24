@@ -26,6 +26,8 @@ version = "0.1.0"
 source = { editable = "." }
 dependencies = [
     { name = "packaging" },
+    { name = "pyinstaller" },
+    { name = "pyinstaller-hooks-contrib" },
     { name = "pymysql" },
     { name = "pyqt5" },
     { name = "python-dotenv" },
@@ -36,7 +38,6 @@ dependencies = [
 [package.optional-dependencies]
 dev = [
     { name = "mypy" },
-    { name = "pyinstaller" },
     { name = "pytest" },
     { name = "pytest-cov" },
     { name = "pytest-qt" },
@@ -60,7 +61,8 @@ dev = [
 requires-dist = [
     { name = "mypy", marker = "extra == 'dev'", specifier = "==1.8.0" },
     { name = "packaging", specifier = "==23.2" },
-    { name = "pyinstaller", marker = "extra == 'dev'", specifier = "==6.3.0" },
+    { name = "pyinstaller", specifier = "==6.3.0" },
+    { name = "pyinstaller-hooks-contrib", specifier = "==2024.0" },
     { name = "pymysql", specifier = "==1.1.0" },
     { name = "pyqt5", specifier = "==5.15.10" },
     { name = "pytest", marker = "extra == 'dev'", specifier = "==7.4.4" },
@@ -241,15 +243,16 @@ wheels = [
 
 [[package]]
 name = "pyinstaller-hooks-contrib"
-version = "2026.6"
+version = "2024.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "importlib-metadata" },
     { name = "packaging" },
+    { name = "setuptools" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/94/5b/c9fe0db5e83ee1c39b2258fa21d23b15e1a60786b6c5990ee5074ead8bb6/pyinstaller_hooks_contrib-2026.6.tar.gz", hash = "sha256:bef5002c32f4f50bd55b005da12cff64eca8783e7eaf86a06a62410164bab725", size = 173354, upload-time = "2026-06-08T22:37:16.152Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/c3/50/1e182508d7ccc2560467fc72e99ee669a7496bd160972a07496dfeb827c2/pyinstaller-hooks-contrib-2024.0.tar.gz", hash = "sha256:a7118c1a5c9788595e5c43ad058a7a5b7b6d59e1eceb42362f6ec1f0b61986b0", size = 121144, upload-time = "2024-01-18T21:41:18.13Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/e7/31/f2d7343d8ed5f7c4678377886f6ce533e6eaaa131b252ce950114c2a7efa/pyinstaller_hooks_contrib-2026.6-py3-none-any.whl", hash = "sha256:fd13b8ac126b35361175edacd41a0d97080b75dd5f4b594ecefefff969509dd3", size = 457159, upload-time = "2026-06-08T22:37:14.722Z" },
+    { url = "https://files.pythonhosted.org/packages/80/7a/00aac9e2db19df940adc5681a1f0cde0ed3aab3655a84279106db7ef0275/pyinstaller_hooks_contrib-2024.0-py2.py3-none-any.whl", hash = "sha256:469b5690df53223e2e8abffb2e44d6ee596e7d79d4b1eed9465123b67439875a", size = 326826, upload-time = "2024-01-18T21:41:16.162Z" },
 ]
 
 [[package]]

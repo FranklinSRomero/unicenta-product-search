@@ -33,12 +33,12 @@ Search tens of thousands of products with fuzzy matching, faceted filtering, spe
 ```bash
 # 1. Clone and enter the project
 git clone <repo-url>
-cd consulta-productos
+cd product-search
 
 # 2. Create virtualenv and install dependencies
 uv sync --locked
 
-# 3. Configure database connection
+# 3. Configure a database connection (optional if configured from the UI)
 cp .env.example .env
 # Edit .env with your MariaDB/MySQL credentials
 
@@ -53,6 +53,16 @@ uv run python -m consulta_productos
 ```
 
 The main window opens. The app loads the catalog from the database on startup (this may take a few seconds for large catalogs).
+
+### Local MariaDB with Docker
+
+Docker Compose provides an empty local MariaDB instance without requiring a `.env` file:
+
+```bash
+docker compose up -d
+```
+
+Its defaults are intentionally local-only. To change them, define `MYSQL_ROOT_PASSWORD`, `MYSQL_DATABASE`, `MYSQL_USER`, or `MYSQL_PASSWORD` in `.env`. To initialize it from a private catalog dump, set `DB_SEED_FILE` to that local file before the first startup. Database dumps are ignored by Git and must never be committed.
 
 ### Testing
 
@@ -73,6 +83,8 @@ uv run ruff check . && uv run mypy src/ tests/ && uv run pytest -v --strict-mark
 ### Building a Standalone Executable
 
 See [docs/windows7-build.md](docs/windows7-build.md) for the full build guide, including PyInstaller onedir creation and Inno Setup installer.
+
+The generated Windows executable and installer are self-signed rather than signed by a publicly trusted certificate authority. Windows SmartScreen or antivirus software can therefore show a warning. Build artifacts are published only for personal use; verify their source and hash before running them.
 
 Quick build (Linux/macOS validation only; real build requires Windows):
 
@@ -142,7 +154,7 @@ See [docs/database.md](docs/database.md) for the full `CATALOG_QUERY`, column re
 ## Project Structure
 
 ```
-consulta-productos/
+product-search/
 ├── .github/workflows/ci.yml    # CI pipeline (ruff → mypy → pytest)
 ├── docs/                        # Design documentation
 │   ├── architecture.md
@@ -164,6 +176,10 @@ consulta-productos/
 │   └── styles.qss
 ├── scripts/                     # Build helper scripts
 │   └── build_helpers.py
+├── database/seed.sql             # Empty local Docker seed placeholder
+├── docker-compose.yml            # Optional local MariaDB service
+├── openspec/                     # Product specifications and archived changes
+├── catalog_search_resources/     # Search vocabulary and evaluation resources
 ├── src/
 │   └── consulta_productos/      # Main application package
 │       ├── config/              # App config, paths, settings
@@ -217,7 +233,7 @@ Persistent settings (columns, window geometry, preferences) are saved to `%APPDA
 
 ## License
 
-Internal tool — not licensed for redistribution.
+Personal project — not licensed for redistribution.
 
 ---
 

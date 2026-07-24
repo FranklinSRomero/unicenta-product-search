@@ -56,7 +56,7 @@ class ProductDetailDialog(_BaseDialog):
         form_widget = QWidget()
         form = QFormLayout(form_widget)
         form.setLabelAlignment(
-            Qt.AlignmentFlag.AlignRight | Qt.AlignmentFlag.AlignVCenter,  # type: ignore[arg-type]
+            Qt.AlignRight | Qt.AlignVCenter,  # type: ignore[attr-defined]
         )
 
         fields_spec: List[Tuple[str, str]] = [
@@ -76,7 +76,7 @@ class ProductDetailDialog(_BaseDialog):
         for label, value in fields_spec:
             value_label = QLabel(value)
             value_label.setTextInteractionFlags(
-                Qt.TextInteractionFlag.TextSelectableByMouse,
+                Qt.TextSelectableByMouse,  # type: ignore[attr-defined]
             )
             value_label.setWordWrap(True)
             form.addRow(label, value_label)
@@ -97,7 +97,7 @@ class ProductDetailDialog(_BaseDialog):
         layout.addSpacing(8)
         layout.addWidget(scroll, 1)
         layout.addSpacing(8)
-        layout.addWidget(close_btn, alignment=Qt.AlignmentFlag.AlignRight)
+        layout.addWidget(close_btn, alignment=Qt.AlignRight)  # type: ignore[attr-defined]
         self.setLayout(layout)
 
     def _on_close(self) -> None:

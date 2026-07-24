@@ -48,7 +48,7 @@ class FacetPanel(QFrame):
         # Scroll area para facetas
         scroll = QScrollArea()
         scroll.setWidgetResizable(True)
-        scroll.setFrameShape(QFrame.Shape.NoFrame)
+        scroll.setFrameShape(QFrame.NoFrame)
         self._facet_container = QWidget()
         self._facet_layout = QVBoxLayout(self._facet_container)
         self._facet_layout.setContentsMargins(8, 0, 8, 0)

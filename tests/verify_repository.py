@@ -1,15 +1,9 @@
 """Verificación del ProductRepository con DB real."""
-from consulta_productos.config import DatabaseConfig
 from consulta_productos.database import DatabaseConnection, ProductRepository
 
-config = DatabaseConfig(
-    host="localhost",
-    port=3306,
-    user="unicenta",
-    password="local-development-password",
-    database="unicentica",
-)
-conn = DatabaseConnection(config)
+from tests.manual_database import load_database_config
+
+conn = DatabaseConnection(load_database_config())
 repo = ProductRepository(conn, location_id="0")
 
 catalog = repo.build_catalog(version=1)

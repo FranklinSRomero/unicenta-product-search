@@ -1,0 +1,2026 @@
+{
+  "version": 1,
+  "synonyms": [
+    {
+      "canonical": "boligrafo",
+      "aliases": [
+        "esfero",
+        "lapicero"
+      ],
+      "scope": "papeleria",
+      "notes": "Equivalentes coloquiales para instrumento de escritura con tinta."
+    },
+    {
+      "canonical": "tajalapiz",
+      "aliases": [
+        "sacapuntas",
+        "afilalapiz"
+      ],
+      "scope": "papeleria",
+      "notes": "No confundir con afilaminas especializado para portaminas."
+    },
+    {
+      "canonical": "grapadora",
+      "aliases": [
+        "cosedora"
+      ],
+      "scope": "oficina",
+      "notes": "Uso colombiano frecuente."
+    },
+    {
+      "canonical": "grapa",
+      "aliases": [
+        "gancho de cosedora",
+        "gancho cosedora"
+      ],
+      "scope": "oficina",
+      "notes": "No expandir la palabra gancho sin contexto."
+    },
+    {
+      "canonical": "cinta adhesiva",
+      "aliases": [
+        "cinta pegante"
+      ],
+      "scope": "papeleria",
+      "notes": "Equivalencia de uso común."
+    },
+    {
+      "canonical": "cinta doble cara",
+      "aliases": [
+        "cinta doble faz"
+      ],
+      "scope": "papeleria",
+      "notes": "Equivalencia comercial."
+    },
+    {
+      "canonical": "cinta de enmascarar",
+      "aliases": [
+        "masking tape",
+        "cinta masking"
+      ],
+      "scope": "papeleria",
+      "notes": "Aplicar como frase, no token aislado."
+    },
+    {
+      "canonical": "pegante",
+      "aliases": [
+        "adhesivo",
+        "pegamento",
+        "colbon"
+      ],
+      "scope": "papeleria",
+      "notes": "Colbón puede ser marca o uso genérico; aplicar con peso secundario."
+    },
+    {
+      "canonical": "resaltador",
+      "aliases": [
+        "marcador fluorescente",
+        "highlighter"
+      ],
+      "scope": "papeleria",
+      "notes": "Highlighter también puede significar iluminador de maquillaje; usar contexto."
+    },
+    {
+      "canonical": "marcador permanente",
+      "aliases": [
+        "marcador indeleble",
+        "plumon permanente",
+        "no se borra"
+      ],
+      "scope": "papeleria",
+      "notes": "La frase 'no se borra' es una relación de intención."
+    },
+    {
+      "canonical": "corrector",
+      "aliases": [
+        "corrector liquido",
+        "liquid paper"
+      ],
+      "scope": "papeleria",
+      "notes": "No confundir con corrector cosmético cuando hay contexto de maquillaje."
+    },
+    {
+      "canonical": "bisturi",
+      "aliases": [
+        "cutter",
+        "cuter",
+        "cuchilla de precision"
+      ],
+      "scope": "papeleria",
+      "notes": "En papelería colombiana se usa bisturí para cuchilla de corte."
+    },
+    {
+      "canonical": "portaminas",
+      "aliases": [
+        "lapiz mecanico"
+      ],
+      "scope": "papeleria",
+      "notes": "No convertir lápiz común en portaminas."
+    },
+    {
+      "canonical": "notas adhesivas",
+      "aliases": [
+        "post it",
+        "post-it",
+        "peganotas"
+      ],
+      "scope": "papeleria",
+      "notes": "Post-it es marca usada de forma genérica."
+    },
+    {
+      "canonical": "foamy",
+      "aliases": [
+        "fomi",
+        "foami",
+        "goma eva",
+        "eva"
+      ],
+      "scope": "manualidades",
+      "notes": "Mantener FOAMY como forma principal por presencia en el catálogo."
+    },
+    {
+      "canonical": "icopor",
+      "aliases": [
+        "poliestireno expandido",
+        "espuma de poliestireno"
+      ],
+      "scope": "manualidades",
+      "notes": "Uso colombiano."
+    },
+    {
+      "canonical": "armotodo",
+      "aliases": [
+        "bloques de construccion",
+        "bloques armables"
+      ],
+      "scope": "juguetes",
+      "notes": "LEGO debe tratarse como marca, no sinónimo exacto."
+    },
+    {
+      "canonical": "rompecabezas",
+      "aliases": [
+        "puzzle"
+      ],
+      "scope": "juguetes",
+      "notes": "Equivalencia directa."
+    },
+    {
+      "canonical": "audifonos",
+      "aliases": [
+        "auriculares",
+        "headphones"
+      ],
+      "scope": "tecnologia",
+      "notes": "Equivalencia de búsqueda."
+    },
+    {
+      "canonical": "memoria usb",
+      "aliases": [
+        "pendrive",
+        "usb flash",
+        "flash drive"
+      ],
+      "scope": "tecnologia",
+      "notes": "USB aislado no siempre significa memoria."
+    },
+    {
+      "canonical": "mouse",
+      "aliases": [
+        "raton",
+        "mause"
+      ],
+      "scope": "tecnologia",
+      "notes": "Mause también se registra como error ortográfico frecuente."
+    },
+    {
+      "canonical": "globo",
+      "aliases": [
+        "bomba"
+      ],
+      "scope": "fiestas",
+      "notes": "Uso colombiano; aplicar cuando el contexto sea fiesta o decoración."
+    },
+    {
+      "canonical": "bolsa de regalo",
+      "aliases": [
+        "bolsa regalo",
+        "bolsa para obsequio",
+        "gift bag"
+      ],
+      "scope": "regalos",
+      "notes": "Equivalencia de intención."
+    },
+    {
+      "canonical": "papel de regalo",
+      "aliases": [
+        "papel regalo",
+        "papel para envolver"
+      ],
+      "scope": "regalos",
+      "notes": "Equivalencia de intención."
+    },
+    {
+      "canonical": "balaca",
+      "aliases": [
+        "diadema para cabello"
+      ],
+      "scope": "accesorios",
+      "notes": "No mezclar con diadema de audio."
+    },
+    {
+      "canonical": "caiman",
+      "aliases": [
+        "pinza para cabello",
+        "gancho caiman"
+      ],
+      "scope": "accesorios",
+      "notes": "Caimán aislado puede tener otros significados; usar contexto."
+    },
+    {
+      "canonical": "encrespador",
+      "aliases": [
+        "rizador de pestanas"
+      ],
+      "scope": "maquillaje",
+      "notes": "Equivalencia directa."
+    },
+    {
+      "canonical": "brillo labial",
+      "aliases": [
+        "gloss",
+        "lip gloss"
+      ],
+      "scope": "maquillaje",
+      "notes": "Equivalencia directa."
+    },
+    {
+      "canonical": "rubor",
+      "aliases": [
+        "blush"
+      ],
+      "scope": "maquillaje",
+      "notes": "Equivalencia directa."
+    },
+    {
+      "canonical": "base de maquillaje",
+      "aliases": [
+        "foundation",
+        "base facial"
+      ],
+      "scope": "maquillaje",
+      "notes": "No expandir la palabra base sin contexto."
+    },
+    {
+      "canonical": "pestanina",
+      "aliases": [
+        "mascara de pestanas",
+        "rimel"
+      ],
+      "scope": "maquillaje",
+      "notes": "Rímel puede ser marca o uso genérico."
+    },
+    {
+      "canonical": "delineador",
+      "aliases": [
+        "eyeliner"
+      ],
+      "scope": "maquillaje",
+      "notes": "Equivalencia directa."
+    },
+    {
+      "canonical": "iluminador",
+      "aliases": [
+        "highlighter de maquillaje"
+      ],
+      "scope": "maquillaje",
+      "notes": "No mezclar con resaltador de papelería sin contexto."
+    },
+    {
+      "canonical": "masa moldeable",
+      "aliases": [
+        "plastilina",
+        "masa para modelar"
+      ],
+      "scope": "manualidades",
+      "notes": "Relación cercana, no equivalencia universal; usar peso secundario."
+    },
+    {
+      "canonical": "agenda",
+      "aliases": [
+        "planner",
+        "planeador"
+      ],
+      "scope": "papeleria",
+      "notes": "Relación funcional; no todos los productos son idénticos."
+    },
+    {
+      "canonical": "archivador az",
+      "aliases": [
+        "carpeta az",
+        "folder az"
+      ],
+      "scope": "archivo",
+      "notes": "Aplicar como frase."
+    },
+    {
+      "canonical": "carpeta",
+      "aliases": [
+        "folder"
+      ],
+      "scope": "archivo",
+      "notes": "No fusionar automáticamente archivador y carpeta."
+    },
+    {
+      "canonical": "acetato",
+      "aliases": [
+        "transparencia para impresora",
+        "hoja de acetato"
+      ],
+      "scope": "papeleria",
+      "notes": "Equivalencia de uso."
+    },
+    {
+      "canonical": "papel fotografico",
+      "aliases": [
+        "papel para fotos",
+        "photo paper"
+      ],
+      "scope": "papeleria",
+      "notes": "Equivalencia de intención."
+    },
+    {
+      "canonical": "papel mantequilla",
+      "aliases": [
+        "papel vegetal"
+      ],
+      "scope": "papeleria",
+      "notes": "Usar con peso secundario porque pueden existir diferencias comerciales."
+    },
+    {
+      "canonical": "opalina",
+      "aliases": [
+        "papel para diploma",
+        "cartulina para diploma"
+      ],
+      "scope": "papeleria",
+      "notes": "Relación de uso, no sinónimo literal."
+    },
+    {
+      "canonical": "cartulina",
+      "aliases": [
+        "papel grueso para cartel"
+      ],
+      "scope": "papeleria",
+      "notes": "Relación de uso."
+    }
+  ],
+  "spelling_aliases": {
+    "adehesivas": "adhesivas",
+    "agrande": "grande",
+    "archicador": "archivador",
+    "archivaodr": "archivador",
+    "archivaro": "archivador",
+    "arcivador": "archivador",
+    "argolllado": "argollado",
+    "arrendamiendo": "arrendamiento",
+    "balanco": "blanco",
+    "biligrafo": "boligrafo",
+    "biligtradfo": "boligrafo",
+    "bistur": "bisturi",
+    "bistury": "bisturi",
+    "bligrafo": "boligrafo",
+    "bolifrafo": "boligrafo",
+    "bolifrafor": "boligrafo",
+    "boligarfo": "boligrafo",
+    "boliggrafo": "boligrafo",
+    "boligtradfo": "boligrafo",
+    "boliografo": "boligrafo",
+    "bolsilo": "bolsillo",
+    "bolsilos": "bolsillos",
+    "borravble": "borrable",
+    "bristiol": "bristol",
+    "caderno": "cuaderno",
+    "caertilla": "cartilla",
+    "catell": "castell",
+    "catlina": "cartulina",
+    "catlogo": "catalogo",
+    "catluna": "cartulina",
+    "catolina": "cartulina",
+    "catulina": "cartulina",
+    "cauderno": "cuaderno",
+    "cepilo": "cepillo",
+    "ceramixca": "ceramica",
+    "colereo": "colero",
+    "cometiquera": "cosmetiquera",
+    "corazson": "corazon",
+    "corector": "corrector",
+    "cosdora": "cosedora",
+    "cosmeriquera": "cosmetiquera",
+    "cotalogo": "catalogo",
+    "cuadeerno": "cuaderno",
+    "cuadeno": "cuaderno",
+    "cuadereno": "cuaderno",
+    "cuaderniullo": "cuadernillo",
+    "cuariculado": "cuadriculado",
+    "cuederno": "cuaderno",
+    "demaquillante": "desmaquillante",
+    "diccionarion": "diccionario",
+    "didacticoo": "didactico",
+    "didactiico": "didactico",
+    "didcatico": "didactico",
+    "didema": "diadema",
+    "didiactico": "didactico",
+    "diedema": "diadema",
+    "dinosaurrio": "dinosaurio",
+    "dinosuario": "dinosaurio",
+    "econmico": "economico",
+    "erscolar": "escolar",
+    "esacarapela": "escarapela",
+    "escarcahado": "escarchado",
+    "espeejo": "espejo",
+    "estamapada": "estampada",
+    "estamapda": "estampada",
+    "estamopada": "estampada",
+    "estiker": "sticker",
+    "ferrocaril": "ferrocarril",
+    "fuccia": "fucsia",
+    "fucsiaa": "fucsia",
+    "garnade": "grande",
+    "garnde": "grande",
+    "gramaos": "gramos",
+    "grandea": "grande",
+    "grandre": "grande",
+    "hologramda": "hologramada",
+    "holoramica": "holografica",
+    "hombrete": "hombre",
+    "hombrte": "hombre",
+    "icpor": "icopor",
+    "impresio": "impresion",
+    "inhalambrico": "inalambrico",
+    "legajdor": "legajador",
+    "macador": "marcador",
+    "maercador": "marcador",
+    "maquieta": "maqueta",
+    "maracador": "marcador",
+    "maracdor": "marcador",
+    "marfill": "marfil",
+    "mateias": "materias",
+    "mause": "mouse",
+    "memeoria": "memoria",
+    "naranaja": "naranja",
+    "novidad": "navidad",
+    "nuemero": "numero",
+    "orimavera": "primavera",
+    "paquerte": "paquete",
+    "paqueten": "paquete",
+    "paqute": "paquete",
+    "paytasito": "payasito",
+    "pelika": "pelikan",
+    "permanenmte": "permanente",
+    "plasticoo": "plastico",
+    "plastrico": "plastico",
+    "platico": "plastico",
+    "platilina": "plastilina",
+    "plieglo": "pliego",
+    "poiner": "pointer",
+    "policica": "policia",
+    "pquena": "pequena",
+    "pqueno": "pequeno",
+    "primaver": "primavera",
+    "prinavera": "primavera",
+    "privamera": "primavera",
+    "prmavera": "primavera",
+    "reaglo": "regalo",
+    "rectracil": "retractil",
+    "rectractil": "retractil",
+    "rectrail": "retractil",
+    "rectratil": "retractil",
+    "regaqlo": "regalo",
+    "rompecabrazas": "rompecabezas",
+    "rompecabzas": "rompecabezas",
+    "scrbire": "scribe",
+    "scrbre": "scribe",
+    "separdor": "separador",
+    "seprador": "separador",
+    "srtido": "surtido",
+    "stitsch": "stitch",
+    "suirtidos": "surtidos",
+    "surtdio": "surtido",
+    "surtifo": "surtido",
+    "sutido": "surtido",
+    "sutidos": "surtidos",
+    "tajaalapiz": "tajalapiz",
+    "talonmario": "talonario",
+    "temepera": "tempera",
+    "trasnformer": "transformer",
+    "trasnparente": "transparente",
+    "trasparente": "transparente",
+    "trnsparente": "transparente",
+    "uinidad": "unidad",
+    "uncicolor": "unicolor",
+    "unicolr": "unicolor",
+    "unicooolor": "unicolor",
+    "unversal": "universal",
+    "verical": "vertical",
+    "verttical": "vertical",
+    "xpresarte": "expresarte"
+  },
+  "abbreviations": {
+    "global": {
+      "und": "unidad",
+      "unds": "unidades",
+      "unid": "unidad",
+      "uni": "unidad",
+      "pqte": "paquete",
+      "paqte": "paquete",
+      "pqt": "paquete",
+      "pza": "pieza",
+      "pzas": "piezas",
+      "pcs": "piezas",
+      "hj": "hoja",
+      "hjs": "hojas",
+      "gr": "gramos",
+      "grs": "gramos",
+      "gms": "gramos",
+      "kg": "kilogramos",
+      "ml": "mililitros",
+      "lt": "litros",
+      "lts": "litros",
+      "mm": "milimetros",
+      "cm": "centimetros",
+      "mts": "metros",
+      "pulg": "pulgadas",
+      "caja x": "caja por",
+      "paq x": "paquete por"
+    },
+    "context_sensitive": {
+      "pq": {
+        "possible_expansions": [
+          "pequeno",
+          "paquete"
+        ],
+        "rule": "No expandir sin contexto. Si está junto a cantidad o asterisco, preferir paquete; si modifica tamaño, preferir pequeño."
+      },
+      "med": {
+        "possible_expansions": [
+          "mediano",
+          "mediana"
+        ],
+        "rule": "Resolver por el sustantivo o tratar como raíz 'median'."
+      },
+      "grd": {
+        "possible_expansions": [
+          "grande"
+        ],
+        "rule": "Expansión segura en nombres de producto."
+      },
+      "ref": {
+        "possible_expansions": [
+          "referencia"
+        ],
+        "rule": "Marcador de identificador; asignar peso bajo y proteger el token siguiente."
+      },
+      "p": {
+        "possible_expansions": [
+          "paquete",
+          "precio",
+          "pagina"
+        ],
+        "rule": "No expandir globalmente."
+      },
+      "c": {
+        "possible_expansions": [
+          "caja",
+          "con"
+        ],
+        "rule": "No expandir globalmente."
+      },
+      "m": {
+        "possible_expansions": [
+          "metros",
+          "mediano",
+          "materias"
+        ],
+        "rule": "Resolver solo mediante patrón o contexto."
+      }
+    }
+  },
+  "stopwords": {
+    "search_stopwords": [
+      "de",
+      "del",
+      "la",
+      "el",
+      "los",
+      "las",
+      "un",
+      "una",
+      "unos",
+      "unas",
+      "y",
+      "o",
+      "con",
+      "para",
+      "por",
+      "en",
+      "al"
+    ],
+    "low_weight_catalog_terms": [
+      "ref",
+      "referencia",
+      "modelo",
+      "unidad",
+      "unidades",
+      "surtido",
+      "surtidos",
+      "economico",
+      "economica",
+      "importado",
+      "importada"
+    ],
+    "never_drop_from_identifier_search": [
+      "ref"
+    ]
+  },
+  "brands": [
+    {
+      "canonical": "Offi-Esco",
+      "aliases": [
+        "offi-esco",
+        "offiesco",
+        "oe"
+      ],
+      "observed_product_count": 474,
+      "protected": true
+    },
+    {
+      "canonical": "Primavera",
+      "aliases": [
+        "primavera",
+        "primaver"
+      ],
+      "observed_product_count": 243,
+      "protected": true
+    },
+    {
+      "canonical": "Faber-Castell",
+      "aliases": [
+        "faber castell",
+        "faber",
+        "castell",
+        "castel"
+      ],
+      "observed_product_count": 126,
+      "protected": true
+    },
+    {
+      "canonical": "Norma",
+      "aliases": [
+        "norma"
+      ],
+      "observed_product_count": 98,
+      "protected": true
+    },
+    {
+      "canonical": "Pelikan",
+      "aliases": [
+        "pelikan",
+        "pelika"
+      ],
+      "observed_product_count": 98,
+      "protected": true
+    },
+    {
+      "canonical": "Trendy",
+      "aliases": [
+        "trendy"
+      ],
+      "observed_product_count": 83,
+      "protected": true
+    },
+    {
+      "canonical": "Scribe",
+      "aliases": [
+        "scribe",
+        "scrib",
+        "scribre"
+      ],
+      "observed_product_count": 63,
+      "protected": true
+    },
+    {
+      "canonical": "Klip",
+      "aliases": [
+        "klip",
+        "klipp"
+      ],
+      "observed_product_count": 60,
+      "protected": true
+    },
+    {
+      "canonical": "Kilométrico",
+      "aliases": [
+        "kilometrico",
+        "kilom",
+        "kilome"
+      ],
+      "observed_product_count": 54,
+      "protected": true
+    },
+    {
+      "canonical": "Maped",
+      "aliases": [
+        "maped",
+        "mape"
+      ],
+      "observed_product_count": 46,
+      "protected": true
+    },
+    {
+      "canonical": "Unicolor",
+      "aliases": [
+        "unicolor"
+      ],
+      "observed_product_count": 41,
+      "protected": true
+    },
+    {
+      "canonical": "Pointer",
+      "aliases": [
+        "pointer",
+        "poiner"
+      ],
+      "observed_product_count": 37,
+      "protected": true
+    },
+    {
+      "canonical": "Kores",
+      "aliases": [
+        "kores"
+      ],
+      "observed_product_count": 35,
+      "protected": true
+    },
+    {
+      "canonical": "Lukis",
+      "aliases": [
+        "lukis"
+      ],
+      "observed_product_count": 27,
+      "protected": true
+    },
+    {
+      "canonical": "Botero",
+      "aliases": [
+        "botero"
+      ],
+      "observed_product_count": 24,
+      "protected": true
+    },
+    {
+      "canonical": "Triton",
+      "aliases": [
+        "triton"
+      ],
+      "observed_product_count": 23,
+      "protected": true
+    },
+    {
+      "canonical": "BIC",
+      "aliases": [
+        "bic"
+      ],
+      "observed_product_count": 22,
+      "protected": true
+    },
+    {
+      "canonical": "Edding",
+      "aliases": [
+        "edding"
+      ],
+      "observed_product_count": 21,
+      "protected": true
+    },
+    {
+      "canonical": "Kiut",
+      "aliases": [
+        "kiut",
+        "kiutt"
+      ],
+      "observed_product_count": 20,
+      "protected": true
+    },
+    {
+      "canonical": "Sharpie",
+      "aliases": [
+        "sharpie"
+      ],
+      "observed_product_count": 20,
+      "protected": true
+    },
+    {
+      "canonical": "Engol",
+      "aliases": [
+        "engol"
+      ],
+      "observed_product_count": 19,
+      "protected": true
+    },
+    {
+      "canonical": "Q Nota",
+      "aliases": [
+        "q nota"
+      ],
+      "observed_product_count": 19,
+      "protected": true
+    },
+    {
+      "canonical": "Expresarte",
+      "aliases": [
+        "expresarte",
+        "xpresarte"
+      ],
+      "observed_product_count": 18,
+      "protected": true
+    },
+    {
+      "canonical": "Karité",
+      "aliases": [
+        "karite"
+      ],
+      "observed_product_count": 14,
+      "protected": true
+    },
+    {
+      "canonical": "Maxell",
+      "aliases": [
+        "maxell"
+      ],
+      "observed_product_count": 13,
+      "protected": true
+    },
+    {
+      "canonical": "Pilot",
+      "aliases": [
+        "pilot"
+      ],
+      "observed_product_count": 13,
+      "protected": true
+    },
+    {
+      "canonical": "Rumatex",
+      "aliases": [
+        "rumatex"
+      ],
+      "observed_product_count": 10,
+      "protected": true
+    },
+    {
+      "canonical": "Sempertex",
+      "aliases": [
+        "sempertex"
+      ],
+      "observed_product_count": 9,
+      "protected": true
+    },
+    {
+      "canonical": "Jean Book",
+      "aliases": [
+        "jean book"
+      ],
+      "observed_product_count": 8,
+      "protected": true
+    },
+    {
+      "canonical": "Nessan",
+      "aliases": [
+        "nessan"
+      ],
+      "observed_product_count": 8,
+      "protected": true
+    },
+    {
+      "canonical": "Paper Mate",
+      "aliases": [
+        "paper mate"
+      ],
+      "observed_product_count": 8,
+      "protected": true
+    },
+    {
+      "canonical": "Fabrifolder",
+      "aliases": [
+        "fabrifolder"
+      ],
+      "observed_product_count": 7,
+      "protected": true
+    },
+    {
+      "canonical": "Belpapel",
+      "aliases": [
+        "belpapel",
+        "belpa"
+      ],
+      "observed_product_count": 5,
+      "protected": true
+    },
+    {
+      "canonical": "M&G",
+      "aliases": [
+        "m&g",
+        "m/g"
+      ],
+      "observed_product_count": 5,
+      "protected": true
+    },
+    {
+      "canonical": "Rairan",
+      "aliases": [
+        "rairan"
+      ],
+      "observed_product_count": 5,
+      "protected": true
+    },
+    {
+      "canonical": "Romano",
+      "aliases": [
+        "romano"
+      ],
+      "observed_product_count": 4,
+      "protected": true
+    },
+    {
+      "canonical": "Artesco",
+      "aliases": [
+        "artesco"
+      ],
+      "observed_product_count": 3,
+      "protected": true
+    },
+    {
+      "canonical": "Mistic Face",
+      "aliases": [
+        "mistic face"
+      ],
+      "observed_product_count": 3,
+      "protected": true
+    },
+    {
+      "canonical": "Master Touch",
+      "aliases": [
+        "master touch"
+      ],
+      "observed_product_count": 2,
+      "protected": true
+    },
+    {
+      "canonical": "Princó",
+      "aliases": [
+        "princo"
+      ],
+      "observed_product_count": 2,
+      "protected": true
+    },
+    {
+      "canonical": "Tris",
+      "aliases": [
+        "tris",
+        "tr1s"
+      ],
+      "observed_product_count": 2,
+      "protected": true
+    },
+    {
+      "canonical": "Calderón",
+      "aliases": [
+        "calderon"
+      ],
+      "observed_product_count": 1,
+      "protected": true
+    },
+    {
+      "canonical": "Fulton's",
+      "aliases": [
+        "fulton's",
+        "fulton"
+      ],
+      "observed_product_count": 1,
+      "protected": true
+    },
+    {
+      "canonical": "Samsung",
+      "aliases": [
+        "samsung"
+      ],
+      "observed_product_count": 1,
+      "protected": true
+    },
+    {
+      "canonical": "Staedtler",
+      "aliases": [
+        "staedtler"
+      ],
+      "observed_product_count": 1,
+      "protected": true
+    }
+  ],
+  "colors": [
+    {
+      "canonical": "negro",
+      "aliases": [
+        "negra",
+        "black"
+      ],
+      "observed_product_count": 180
+    },
+    {
+      "canonical": "azul",
+      "aliases": [
+        "blue"
+      ],
+      "observed_product_count": 109
+    },
+    {
+      "canonical": "rojo",
+      "aliases": [
+        "roja",
+        "red"
+      ],
+      "observed_product_count": 101
+    },
+    {
+      "canonical": "blanco",
+      "aliases": [
+        "blanca",
+        "white"
+      ],
+      "observed_product_count": 99
+    },
+    {
+      "canonical": "metalizado",
+      "aliases": [
+        "metalica",
+        "metalico"
+      ],
+      "observed_product_count": 89
+    },
+    {
+      "canonical": "pastel",
+      "aliases": [
+        "tonos pastel"
+      ],
+      "observed_product_count": 75
+    },
+    {
+      "canonical": "verde",
+      "aliases": [
+        "green"
+      ],
+      "observed_product_count": 59
+    },
+    {
+      "canonical": "surtido",
+      "aliases": [
+        "colores surtidos"
+      ],
+      "observed_product_count": 41
+    },
+    {
+      "canonical": "rosado",
+      "aliases": [
+        "rosada",
+        "rosa",
+        "pink"
+      ],
+      "observed_product_count": 36
+    },
+    {
+      "canonical": "dorado",
+      "aliases": [
+        "oro",
+        "gold"
+      ],
+      "observed_product_count": 32
+    },
+    {
+      "canonical": "amarillo",
+      "aliases": [
+        "amarilla",
+        "yellow"
+      ],
+      "observed_product_count": 30
+    },
+    {
+      "canonical": "neon",
+      "aliases": [
+        "fluorescente"
+      ],
+      "observed_product_count": 28
+    },
+    {
+      "canonical": "cafe",
+      "aliases": [
+        "marron",
+        "brown"
+      ],
+      "observed_product_count": 21
+    },
+    {
+      "canonical": "transparente",
+      "aliases": [
+        "trasparente"
+      ],
+      "observed_product_count": 20
+    },
+    {
+      "canonical": "fucsia",
+      "aliases": [
+        "fuccia",
+        "fuchsia"
+      ],
+      "observed_product_count": 19
+    },
+    {
+      "canonical": "naranja",
+      "aliases": [
+        "orange"
+      ],
+      "observed_product_count": 19
+    },
+    {
+      "canonical": "holografico",
+      "aliases": [
+        "hologramado",
+        "hologramada"
+      ],
+      "observed_product_count": 17
+    },
+    {
+      "canonical": "morado",
+      "aliases": [
+        "morada",
+        "purple"
+      ],
+      "observed_product_count": 17
+    },
+    {
+      "canonical": "gris",
+      "aliases": [
+        "gray",
+        "grey"
+      ],
+      "observed_product_count": 11
+    },
+    {
+      "canonical": "plateado",
+      "aliases": [
+        "plata",
+        "silver"
+      ],
+      "observed_product_count": 11
+    },
+    {
+      "canonical": "piel",
+      "aliases": [
+        "nude"
+      ],
+      "observed_product_count": 9
+    },
+    {
+      "canonical": "turquesa",
+      "aliases": [
+        "azul turquesa"
+      ],
+      "observed_product_count": 8
+    },
+    {
+      "canonical": "violeta",
+      "aliases": [
+        "violet"
+      ],
+      "observed_product_count": 7
+    },
+    {
+      "canonical": "lila",
+      "aliases": [],
+      "observed_product_count": 5
+    },
+    {
+      "canonical": "magenta",
+      "aliases": [],
+      "observed_product_count": 5
+    },
+    {
+      "canonical": "oliva",
+      "aliases": [
+        "verde oliva"
+      ],
+      "observed_product_count": 5
+    },
+    {
+      "canonical": "cobre",
+      "aliases": [
+        "copper"
+      ],
+      "observed_product_count": 3
+    },
+    {
+      "canonical": "menta",
+      "aliases": [
+        "verde menta"
+      ],
+      "observed_product_count": 2
+    },
+    {
+      "canonical": "ocre",
+      "aliases": [],
+      "observed_product_count": 2
+    },
+    {
+      "canonical": "carmin",
+      "aliases": [],
+      "observed_product_count": 1
+    },
+    {
+      "canonical": "esmeralda",
+      "aliases": [
+        "verde esmeralda"
+      ],
+      "observed_product_count": 1
+    },
+    {
+      "canonical": "mostaza",
+      "aliases": [],
+      "observed_product_count": 1
+    },
+    {
+      "canonical": "beige",
+      "aliases": [],
+      "observed_product_count": 0
+    },
+    {
+      "canonical": "coral",
+      "aliases": [],
+      "observed_product_count": 0
+    }
+  ],
+  "presentations": [
+    {
+      "canonical": "caja",
+      "aliases": [
+        "box"
+      ],
+      "observed_product_count": 338
+    },
+    {
+      "canonical": "set",
+      "aliases": [
+        "juego"
+      ],
+      "observed_product_count": 199
+    },
+    {
+      "canonical": "unidad",
+      "aliases": [
+        "und",
+        "unid",
+        "uni"
+      ],
+      "observed_product_count": 185
+    },
+    {
+      "canonical": "paquete",
+      "aliases": [
+        "pqte",
+        "paqte",
+        "pack"
+      ],
+      "observed_product_count": 150
+    },
+    {
+      "canonical": "bolsa",
+      "aliases": [
+        "bag"
+      ],
+      "observed_product_count": 132
+    },
+    {
+      "canonical": "block",
+      "aliases": [
+        "bloc"
+      ],
+      "observed_product_count": 128
+    },
+    {
+      "canonical": "hojas",
+      "aliases": [
+        "hjs"
+      ],
+      "observed_product_count": 68
+    },
+    {
+      "canonical": "kit",
+      "aliases": [],
+      "observed_product_count": 66
+    },
+    {
+      "canonical": "gramos",
+      "aliases": [
+        "gr",
+        "grs"
+      ],
+      "observed_product_count": 55
+    },
+    {
+      "canonical": "milimetros",
+      "aliases": [
+        "mm"
+      ],
+      "observed_product_count": 55
+    },
+    {
+      "canonical": "sobre",
+      "aliases": [],
+      "observed_product_count": 54
+    },
+    {
+      "canonical": "hoja",
+      "aliases": [
+        "hj"
+      ],
+      "observed_product_count": 43
+    },
+    {
+      "canonical": "pliego",
+      "aliases": [],
+      "observed_product_count": 43
+    },
+    {
+      "canonical": "centimetros",
+      "aliases": [
+        "cm"
+      ],
+      "observed_product_count": 37
+    },
+    {
+      "canonical": "blister",
+      "aliases": [
+        "blíster"
+      ],
+      "observed_product_count": 31
+    },
+    {
+      "canonical": "estuche",
+      "aliases": [
+        "case"
+      ],
+      "observed_product_count": 31
+    },
+    {
+      "canonical": "metros",
+      "aliases": [
+        "mt",
+        "mts"
+      ],
+      "observed_product_count": 26
+    },
+    {
+      "canonical": "piezas",
+      "aliases": [
+        "pcs",
+        "pza",
+        "pzas"
+      ],
+      "observed_product_count": 20
+    },
+    {
+      "canonical": "rollo",
+      "aliases": [
+        "roll"
+      ],
+      "observed_product_count": 20
+    },
+    {
+      "canonical": "mililitros",
+      "aliases": [
+        "ml"
+      ],
+      "observed_product_count": 19
+    },
+    {
+      "canonical": "resma",
+      "aliases": [],
+      "observed_product_count": 15
+    },
+    {
+      "canonical": "tarro",
+      "aliases": [],
+      "observed_product_count": 11
+    },
+    {
+      "canonical": "botella",
+      "aliases": [],
+      "observed_product_count": 9
+    },
+    {
+      "canonical": "combo",
+      "aliases": [],
+      "observed_product_count": 6
+    },
+    {
+      "canonical": "tubo",
+      "aliases": [],
+      "observed_product_count": 5
+    },
+    {
+      "canonical": "docena",
+      "aliases": [
+        "12 unidades"
+      ],
+      "observed_product_count": 4
+    },
+    {
+      "canonical": "frasco",
+      "aliases": [],
+      "observed_product_count": 4
+    },
+    {
+      "canonical": "par",
+      "aliases": [
+        "pareja"
+      ],
+      "observed_product_count": 3
+    },
+    {
+      "canonical": "libra",
+      "aliases": [
+        "lb"
+      ],
+      "observed_product_count": 2
+    },
+    {
+      "canonical": "litros",
+      "aliases": [
+        "lt",
+        "lts"
+      ],
+      "observed_product_count": 0
+    }
+  ],
+  "product_families": [
+    {
+      "id": "escritura",
+      "label": "Escritura",
+      "terms": [
+        "boligrafo",
+        "esfero",
+        "lapicero",
+        "lapiz",
+        "portaminas",
+        "marcador",
+        "micropunta",
+        "plumon",
+        "resaltador",
+        "corrector"
+      ]
+    },
+    {
+      "id": "papel_cuadernos",
+      "label": "Papel y cuadernos",
+      "terms": [
+        "cuaderno",
+        "agenda",
+        "libreta",
+        "block",
+        "bloc",
+        "papel",
+        "cartulina",
+        "cartilla",
+        "cuadernillo",
+        "hoja"
+      ]
+    },
+    {
+      "id": "archivo",
+      "label": "Archivo y organización",
+      "terms": [
+        "carpeta",
+        "archivador",
+        "az",
+        "legajador",
+        "catalogo",
+        "bolsillo catalogo",
+        "planillero",
+        "sobre"
+      ]
+    },
+    {
+      "id": "adhesivos",
+      "label": "Adhesivos",
+      "terms": [
+        "pegante",
+        "adhesivo",
+        "pegamento",
+        "silicona",
+        "cinta",
+        "colbon"
+      ]
+    },
+    {
+      "id": "corte_medicion",
+      "label": "Corte y medición",
+      "terms": [
+        "tijera",
+        "bisturi",
+        "cutter",
+        "regla",
+        "escuadra",
+        "compas",
+        "transportador",
+        "cortador"
+      ]
+    },
+    {
+      "id": "oficina",
+      "label": "Accesorios de oficina",
+      "terms": [
+        "grapadora",
+        "cosedora",
+        "grapa",
+        "gancho cosedora",
+        "perforadora",
+        "sacaganchos",
+        "clip",
+        "chinche"
+      ]
+    },
+    {
+      "id": "arte",
+      "label": "Arte y pintura",
+      "terms": [
+        "acrilico",
+        "acritela",
+        "tempera",
+        "acuarela",
+        "oleo",
+        "pincel",
+        "brocha",
+        "lienzo",
+        "paleta"
+      ]
+    },
+    {
+      "id": "manualidades",
+      "label": "Manualidades y maquetas",
+      "terms": [
+        "foamy",
+        "fomi",
+        "icopor",
+        "balso",
+        "carton",
+        "arcilla",
+        "aserrin",
+        "maqueta",
+        "plastilina",
+        "masa moldeable"
+      ]
+    },
+    {
+      "id": "juguetes",
+      "label": "Juguetes",
+      "terms": [
+        "carro",
+        "muneca",
+        "rompecabezas",
+        "puzzle",
+        "armotodo",
+        "bloques",
+        "peluche",
+        "robot",
+        "piano",
+        "xilofono"
+      ]
+    },
+    {
+      "id": "didacticos",
+      "label": "Didácticos y lectura",
+      "terms": [
+        "abaco",
+        "billete didactico",
+        "cartilla",
+        "cuento",
+        "atlas",
+        "diccionario",
+        "libro",
+        "tabla periodica"
+      ]
+    },
+    {
+      "id": "fiestas_regalos",
+      "label": "Fiestas y regalos",
+      "terms": [
+        "globo",
+        "bomba",
+        "banderin",
+        "vela",
+        "bolsa regalo",
+        "caja regalo",
+        "papel regalo",
+        "moña",
+        "cinta regalo",
+        "tarjeta"
+      ]
+    },
+    {
+      "id": "cabello_accesorios",
+      "label": "Cabello y accesorios",
+      "terms": [
+        "balaca",
+        "diadema",
+        "caiman",
+        "pinza",
+        "bamba",
+        "colero",
+        "moña",
+        "arete",
+        "collar",
+        "pulsera"
+      ]
+    },
+    {
+      "id": "maquillaje",
+      "label": "Maquillaje",
+      "terms": [
+        "brillo labial",
+        "gloss",
+        "rubor",
+        "base",
+        "corrector",
+        "sombra",
+        "delineador",
+        "pestanina",
+        "iluminador",
+        "polvo",
+        "brocha maquillaje"
+      ]
+    },
+    {
+      "id": "tecnologia",
+      "label": "Tecnología y accesorios",
+      "terms": [
+        "memoria usb",
+        "mouse",
+        "teclado",
+        "audifonos",
+        "cable",
+        "cargador",
+        "adaptador",
+        "wifi"
+      ]
+    }
+  ],
+  "use_cases": [
+    {
+      "intent": "escribir",
+      "phrases": [
+        "para escribir",
+        "con que escribir"
+      ],
+      "expand_to": [
+        "boligrafo",
+        "esfero",
+        "lapiz",
+        "marcador"
+      ],
+      "weight": 0.55
+    },
+    {
+      "intent": "borrar_lapiz",
+      "phrases": [
+        "para borrar lapiz",
+        "borrar grafito"
+      ],
+      "expand_to": [
+        "borrador",
+        "goma de borrar"
+      ],
+      "weight": 0.75
+    },
+    {
+      "intent": "pegar",
+      "phrases": [
+        "para pegar",
+        "algo para pegar"
+      ],
+      "expand_to": [
+        "pegante",
+        "adhesivo",
+        "silicona",
+        "cinta adhesiva"
+      ],
+      "weight": 0.55
+    },
+    {
+      "intent": "pegar_icopor",
+      "phrases": [
+        "pegar icopor",
+        "pegante para icopor"
+      ],
+      "expand_to": [
+        "pegante icopor",
+        "adhesivo para poliestireno"
+      ],
+      "weight": 0.85
+    },
+    {
+      "intent": "cortar_papel",
+      "phrases": [
+        "cortar papel",
+        "para recortar"
+      ],
+      "expand_to": [
+        "tijera",
+        "bisturi",
+        "cortador"
+      ],
+      "weight": 0.65
+    },
+    {
+      "intent": "subrayar",
+      "phrases": [
+        "para subrayar",
+        "marcar texto"
+      ],
+      "expand_to": [
+        "resaltador",
+        "marcador fluorescente"
+      ],
+      "weight": 0.8
+    },
+    {
+      "intent": "no_se_borra",
+      "phrases": [
+        "no se borra",
+        "tinta que no se borra"
+      ],
+      "expand_to": [
+        "marcador permanente",
+        "marcador indeleble"
+      ],
+      "weight": 0.8
+    },
+    {
+      "intent": "pintar",
+      "phrases": [
+        "para pintar",
+        "pintura escolar"
+      ],
+      "expand_to": [
+        "tempera",
+        "acuarela",
+        "acrilico",
+        "pincel"
+      ],
+      "weight": 0.55
+    },
+    {
+      "intent": "maquetas",
+      "phrases": [
+        "para maqueta",
+        "hacer maquetas"
+      ],
+      "expand_to": [
+        "icopor",
+        "balso",
+        "foamy",
+        "cartulina",
+        "pegante",
+        "silicona"
+      ],
+      "weight": 0.55
+    },
+    {
+      "intent": "diploma",
+      "phrases": [
+        "papel para diploma",
+        "imprimir diploma"
+      ],
+      "expand_to": [
+        "opalina",
+        "pergamino",
+        "cartulina"
+      ],
+      "weight": 0.7
+    },
+    {
+      "intent": "cartel",
+      "phrases": [
+        "papel para cartel",
+        "hacer cartel",
+        "cartelera"
+      ],
+      "expand_to": [
+        "cartulina",
+        "papel kraft",
+        "papel bond",
+        "marcador"
+      ],
+      "weight": 0.65
+    },
+    {
+      "intent": "archivar",
+      "phrases": [
+        "para archivar",
+        "guardar documentos"
+      ],
+      "expand_to": [
+        "carpeta",
+        "archivador",
+        "az",
+        "legajador"
+      ],
+      "weight": 0.65
+    },
+    {
+      "intent": "grapar",
+      "phrases": [
+        "para grapar",
+        "coser hojas"
+      ],
+      "expand_to": [
+        "grapadora",
+        "cosedora",
+        "grapas",
+        "gancho cosedora"
+      ],
+      "weight": 0.75
+    },
+    {
+      "intent": "dibujo_tecnico",
+      "phrases": [
+        "dibujo tecnico",
+        "geometria"
+      ],
+      "expand_to": [
+        "regla",
+        "escuadra",
+        "compas",
+        "transportador",
+        "block din"
+      ],
+      "weight": 0.65
+    },
+    {
+      "intent": "imprimir_fotos",
+      "phrases": [
+        "imprimir fotos",
+        "papel para fotos"
+      ],
+      "expand_to": [
+        "papel fotografico"
+      ],
+      "weight": 0.9
+    },
+    {
+      "intent": "envolver_regalo",
+      "phrases": [
+        "envolver regalo",
+        "empacar regalo"
+      ],
+      "expand_to": [
+        "papel regalo",
+        "bolsa regalo",
+        "caja regalo",
+        "cinta regalo",
+        "moña"
+      ],
+      "weight": 0.65
+    },
+    {
+      "intent": "cumpleanos",
+      "phrases": [
+        "decorar cumpleaños",
+        "fiesta de cumpleaños"
+      ],
+      "expand_to": [
+        "globos",
+        "bombas",
+        "banderines",
+        "velas",
+        "feliz cumple"
+      ],
+      "weight": 0.65
+    },
+    {
+      "intent": "cabello",
+      "phrases": [
+        "para el cabello",
+        "recoger cabello"
+      ],
+      "expand_to": [
+        "balaca",
+        "diadema",
+        "caiman",
+        "pinza",
+        "bamba",
+        "colero"
+      ],
+      "weight": 0.55
+    },
+    {
+      "intent": "maquillaje_labios",
+      "phrases": [
+        "maquillaje para labios",
+        "brillo para labios"
+      ],
+      "expand_to": [
+        "brillo labial",
+        "gloss",
+        "labial"
+      ],
+      "weight": 0.8
+    },
+    {
+      "intent": "maquillaje_ojos",
+      "phrases": [
+        "maquillaje para ojos"
+      ],
+      "expand_to": [
+        "sombra",
+        "delineador",
+        "pestanina"
+      ],
+      "weight": 0.7
+    },
+    {
+      "intent": "maquillaje_rostro",
+      "phrases": [
+        "maquillaje para rostro",
+        "maquillaje facial"
+      ],
+      "expand_to": [
+        "base de maquillaje",
+        "polvo",
+        "rubor",
+        "iluminador",
+        "corrector"
+      ],
+      "weight": 0.65
+    }
+  ],
+  "protected_patterns": {
+    "patterns": [
+      {
+        "id": "ean_or_numeric_code",
+        "regex": "^\\d{8,14}$",
+        "action": "exact_or_prefix_only",
+        "description": "Código de barras EAN u otro código numérico largo."
+      },
+      {
+        "id": "mixed_reference",
+        "regex": "^(?=.*[a-zA-Z])(?=.*\\d)[a-zA-Z0-9][a-zA-Z0-9._/-]{2,}$",
+        "action": "protect_from_fuzzy",
+        "description": "Referencia alfanumérica."
+      },
+      {
+        "id": "decimal_measurement",
+        "regex": "^\\d+(?:[.,]\\d+)?(?:mm|cm|m|ml|g|gr|grs|kg|gb|mb)$",
+        "action": "normalize_unit_only",
+        "description": "Medida o capacidad."
+      },
+      {
+        "id": "pack_quantity",
+        "regex": "^(?:x|\\*)\\d+$",
+        "action": "parse_quantity",
+        "description": "Cantidad de empaque."
+      },
+      {
+        "id": "reference_marker",
+        "regex": "^(?:ref|referencia)$",
+        "action": "protect_next_token",
+        "description": "El token siguiente debe tratarse como identificador."
+      }
+    ]
+  },
+  "ranking_policy": {
+    "code_exact": 1000,
+    "reference_exact": 950,
+    "code_prefix": 880,
+    "reference_prefix": 850,
+    "name_exact": 800,
+    "name_prefix": 750,
+    "full_phrase_in_name": 700,
+    "all_terms_in_name": 600,
+    "name_and_category": 500,
+    "name_and_supplier": 450,
+    "literal_synonym": 350,
+    "use_case_expansion": 300,
+    "fuzzy_match_min": 200,
+    "fuzzy_match_max": 299,
+    "penalties": {
+      "missing_query_term": -120,
+      "fuzzy_edit": -35,
+      "only_description_match": -80
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "patterns": [
+    {
+      "id": "ean_or_numeric_code",
+      "regex": "^\\d{8,14}$",
+      "action": "exact_or_prefix_only",
+      "description": "Código de barras EAN u otro código numérico largo."
+    },
+    {
+      "id": "mixed_reference",
+      "regex": "^(?=.*[a-zA-Z])(?=.*\\d)[a-zA-Z0-9][a-zA-Z0-9._/-]{2,}$",
+      "action": "protect_from_fuzzy",
+      "description": "Referencia alfanumérica."
+    },
+    {
+      "id": "decimal_measurement",
+      "regex": "^\\d+(?:[.,]\\d+)?(?:mm|cm|m|ml|g|gr|grs|kg|gb|mb)$",
+      "action": "normalize_unit_only",
+      "description": "Medida o capacidad."
+    },
+    {
+      "id": "pack_quantity",
+      "regex": "^(?:x|\\*)\\d+$",
+      "action": "parse_quantity",
+      "description": "Cantidad de empaque."
+    },
+    {
+      "id": "reference_marker",
+      "regex": "^(?:ref|referencia)$",
+      "action": "protect_next_token",
+      "description": "El token siguiente debe tratarse como identificador."
+    }
+  ]
+}
